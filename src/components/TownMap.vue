@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import { whyClosed } from '@/city/mapAbout'
 import { MARKER_SIZE, type MapMarker, type MapPicture } from '@/city/mapPicture'
 
 // The town from above, all in pictures: tap a building or a district's stop and the bicycle rides there. Nothing here
-// needs reading; the voice is App's.
+// needs reading; the voice is App's. A pointer resting on a picture (a mouse, the TV remote's pointer) shows what the
+// place is and why it is shut, for whoever reads; a finger rides there at once, as before.
 const props = defineProps<{
   picture: MapPicture
   /** Where she is */
@@ -56,6 +58,37 @@ const priceStars = (m: MapMarker) => Math.min(Math.max(m.cost ?? 1, 1), 5)
 /** The price row fits inside the marker, however many stars, so it never covers the picture next to it */
 const priceSize = (m: MapMarker) => metres((MARKER_SIZE * 0.8) / (priceStars(m) * 1.2))
 
+/** The picture a pointer rests on (or the keyboard is on), whose tooltip shows */
+const pointed = ref<MapMarker | null>(null)
+function onEnter(e: PointerEvent, m: MapMarker) {
+  if (e.pointerType !== 'touch') pointed.value = m
+}
+function onLeave(m: MapMarker) {
+  if (pointed.value?.id === m.id) pointed.value = null
+}
+/**
+ * The tooltip by its picture: above it, or below near the top edge; sliding sideways with the picture's place, so it
+ * leans right on the left edge and left on the right edge and never leaves the map
+ */
+const tip = computed(() => {
+  const m = pointed.value
+  if (!m) return null
+  const fx = (m.pin.x - box.value.minX) / width.value
+  const fz = (m.pin.z - box.value.minZ) / height.value
+  const below = fz < 0.35
+  const gap = metres(MARKER_SIZE / 2 + 1)
+  return {
+    marker: m,
+    why: whyClosed(m.state, m.cost),
+    below,
+    style: {
+      left: `${fx * 100}%`,
+      top: below ? `calc(${fz * 100}% + ${gap})` : `calc(${fz * 100}% - ${gap})`,
+      transform: `translate(${-fx * 100}%, ${below ? 0 : -100}%)`,
+    },
+  }
+})
+
 function onKey(e: KeyboardEvent) {
   if (e.code === 'Escape' || e.key === 'Escape') emit('close')
 }
@@ -94,13 +127,20 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
       <button
         v-for="m in picture.markers" :key="m.id" class="marker" :data-test="`map-marker-${m.id}`" :data-state="m.state"
         :aria-label="m.name" :style="{ ...place(m.pin.x, m.pin.z), width: metres(MARKER_SIZE) }"
-        @pointerdown.stop="emit('choose', m)"
+        @pointerdown.stop="emit('choose', m)" @pointerenter="onEnter($event, m)" @pointerleave="onLeave(m)"
+        @focus="pointed = m" @blur="onLeave(m)"
       >
         <span class="icon">{{ m.icon }}</span>
         <span v-if="CLOSED_SIGN[m.state]" class="closed-sign">{{ CLOSED_SIGN[m.state] }}</span>
         <span v-if="m.state === 'soon'" class="soon-sign">Bald</span>
         <span v-if="m.state === 'poor'" class="price" :style="{ fontSize: priceSize(m) }">{{ '⭐'.repeat(priceStars(m)) }}</span>
       </button>
+
+      <div v-if="tip" class="tip" data-test="map-tip" role="tooltip" :data-below="tip.below" :style="tip.style">
+        <strong>{{ tip.marker.icon }} {{ tip.marker.name }}</strong>
+        <span v-if="tip.marker.about">{{ tip.marker.about }}</span>
+        <span v-if="tip.why" class="why">{{ tip.why }}</span>
+      </div>
 
       <span class="her" data-test="map-her" aria-hidden="true" :style="{ ...place(her.x, her.z), background: color }" />
     </div>
@@ -166,6 +206,25 @@ svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .closed-sign { position: absolute; right: -14%; top: -14%; font-size: 2.6cqw; line-height: 1; }
 /* Inside the marker along its bottom, and not a target of its own: a tap there is a tap on this marker only */
 .price { position: absolute; bottom: 6%; left: 50%; transform: translateX(-50%); white-space: nowrap; line-height: 1; pointer-events: none; }
+
+/* What a place is, by its picture; never in the way of a tap */
+.tip {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  gap: 0.3em;
+  width: max-content;
+  max-width: min(34cqw, 340px);
+  padding: 0.6em 0.85em;
+  border-radius: 14px;
+  background: #fffdf5;
+  box-shadow: 0 4px 0 rgb(0 0 0 / 18%), 0 0 0 2px #ffd93d;
+  color: #4a3b1f;
+  font: 500 clamp(13px, 1.5cqw, 22px)/1.3 system-ui, sans-serif;
+  pointer-events: none;
+}
+.tip strong { font-weight: 800; }
+.tip .why { color: #8a5a00; font-weight: 600; }
 
 /* Her: a small dot in her colour, over the pictures but small enough not to hide the one she stands by, and a ripple
    that keeps opening out from it so she finds herself */

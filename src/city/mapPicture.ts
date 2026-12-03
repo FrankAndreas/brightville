@@ -2,6 +2,7 @@ import type { DoorState } from '@/core/access'
 import { SETBACK, footprint, type DoorSpot, type Footprint } from './doors'
 import type { Area, DistrictId, StopId } from './districts/types'
 import { ALL_STREETS, BOUNDS, DISTRICTS, HILLS, LAKE, PLAZA, STOPS, type Hill, type Street } from './map'
+import { aboutStop } from './mapAbout'
 
 /**
  * The town from above for the map (`components/TownMap.vue`), drawn from the map data so it stays true as the town
@@ -17,6 +18,8 @@ export interface MapMarker {
   icon: string
   /** Its German name, for the button's label */
   name: string
+  /** What it is, one line in German, for the tooltip (`mapAbout.ts`); left out: nothing to say */
+  about?: string
   /** Where the ride goes: the door spot, or the stop */
   x: number
   z: number
@@ -91,7 +94,7 @@ function spread(pins: Point[], inside: Footprint, keep: ((p: Point) => void)[]):
 
 /** The map of the town with these buildings on it; those this device can never go into are left out */
 export function mapPicture(
-  buildings: { id: string; icon: string; name: string; door: DoorSpot; state: DoorState; cost?: number }[],
+  buildings: { id: string; icon: string; name: string; about?: string; door: DoorSpot; state: DoorState; cost?: number }[],
 ): MapPicture {
   const box: Footprint = {
     minX: BOUNDS.minX - MARGIN, maxX: BOUNDS.maxX + MARGIN, minZ: BOUNDS.minZ - BAND - MARGIN, maxZ: BOUNDS.maxZ + MARGIN,
@@ -100,12 +103,12 @@ export function mapPicture(
     ...buildings.filter(b => b.state !== 'unavailable').map((b): MapMarker => {
       const f = footprint(b.door)
       return {
-        kind: 'building', id: b.id, icon: b.icon, name: b.name, x: b.door.x, z: b.door.z, state: b.state, cost: b.cost,
+        kind: 'building', id: b.id, icon: b.icon, name: b.name, about: b.about, x: b.door.x, z: b.door.z, state: b.state, cost: b.cost,
         pin: { x: (f.minX + f.maxX) / 2, z: (f.minZ + f.maxZ) / 2 },
       }
     }),
     ...STOPS.map((s): MapMarker => ({
-      kind: 'stop', id: s.id, icon: s.icon, name: STOP_NAMES[s.id], x: s.x, z: s.z, state: 'stop',
+      kind: 'stop', id: s.id, icon: s.icon, name: STOP_NAMES[s.id], about: aboutStop(s.id), x: s.x, z: s.z, state: 'stop',
       pin: { x: s.x + LANDMARK_AHEAD * Math.sin(s.face), z: s.z + LANDMARK_AHEAD * Math.cos(s.face) },
     })),
   ]

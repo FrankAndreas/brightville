@@ -4,8 +4,8 @@ import { mapPicture } from '@/city/mapPicture'
 import TownMap from './TownMap.vue'
 
 const picture = mapPicture([
-  { id: 'school', icon: '🔢', name: 'Schule', door: { x: 3.5, z: -13, side: 'right' }, state: 'open' },
-  { id: 'arcade', icon: '🃏', name: 'Spielhalle', door: { x: -3.5, z: -13, side: 'left' }, state: 'locked' },
+  { id: 'school', icon: '🔢', name: 'Schule', about: 'Zählen und Rechnen.', door: { x: 3.5, z: -13, side: 'right' }, state: 'open' },
+  { id: 'arcade', icon: '🃏', name: 'Spielhalle', about: 'Memory.', door: { x: -3.5, z: -13, side: 'left' }, state: 'locked' },
 ])
 const mountMap = () => mount(TownMap, { props: { picture, her: { x: 0, z: 5 }, color: '#e91e63' }, attachTo: document.body })
 
@@ -40,6 +40,32 @@ describe('TownMap', () => {
     expect(price.text()).toBe('⭐⭐⭐')
     expect(arcade.find('.closed-sign').exists()).toBe(false)
     expect(arcade.text()).not.toContain('🔒')
+    w.unmount()
+  })
+
+  it('tells what a place is and why it is shut while a pointer rests on it', async () => {
+    const w = mountMap()
+    const arcade = w.find('[data-test="map-marker-arcade"]')
+    await arcade.trigger('pointerenter', { pointerType: 'mouse' })
+    const tip = w.find('[data-test="map-tip"]')
+    expect(tip.text()).toContain('Spielhalle')
+    expect(tip.text()).toContain('Memory.')
+    expect(tip.text()).toContain('Erst nach dem Lernen')
+    await w.find('[data-test="map-marker-school"]').trigger('pointerenter', { pointerType: 'mouse' })
+    expect(w.find('[data-test="map-tip"]').text()).toContain('Zählen und Rechnen.')
+    expect(w.find('[data-test="map-tip"]').text()).not.toContain('🔒')
+    await w.find('[data-test="map-marker-school"]').trigger('pointerleave')
+    expect(w.find('[data-test="map-tip"]').exists()).toBe(false)
+    // A stop says what is there too
+    await w.find('[data-test="map-marker-wald"]').trigger('pointerenter', { pointerType: 'mouse' })
+    expect(w.find('[data-test="map-tip"]').text()).toContain('Rehen')
+    w.unmount()
+  })
+
+  it('shows no tooltip for a finger: it rides at once', async () => {
+    const w = mountMap()
+    await w.find('[data-test="map-marker-school"]').trigger('pointerenter', { pointerType: 'touch' })
+    expect(w.find('[data-test="map-tip"]').exists()).toBe(false)
     w.unmount()
   })
 
