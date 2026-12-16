@@ -84,8 +84,14 @@ Also copy the new `scripts/nas-update.sh` (below): the old one knows only one co
 - **Every night** `nas-update.sh` (below) copies the database to `db-backups/` when it changed since the last copy, through SQLite's online backup, so the copy is consistent even while children play. It keeps the newest 5 copies and every copy younger than 7 days.
 - **On another disk**: back up the whole folder `/volume1/docker/brightville` with **Hyper Backup**, as for the other family apps.
 
-To restore by hand: stop the backend, then
-`sudo sh -c 'gunzip -c db-backups/brightville-<stamp>.sqlite.gz > data/brightville.db'`, `sudo chown 1031:100 data/brightville.db`, and start again.
+To restore by hand: stop the backend, run this in the app folder, and start again. The backup is unpacked next to the database and replaces it only if it is whole: after an error from gunzip the database is as it was; take an older backup then. Files that a killed container left beside the database go too: SQLite would apply them to the restored one.
+
+```bash
+sudo sh -c 'cp -p data/brightville.db data/restored.db &&
+    gunzip -c db-backups/brightville-<stamp>.sqlite.gz > data/restored.db &&
+    rm -f data/brightville.db-journal data/brightville.db-wal data/brightville.db-shm &&
+    mv data/restored.db data/brightville.db'
+```
 
 ## Automatic updates
 
