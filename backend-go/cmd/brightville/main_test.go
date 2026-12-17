@@ -7,6 +7,7 @@ import (
 	"net/http"
 	"os"
 	"path/filepath"
+	"strconv"
 	"strings"
 	"sync/atomic"
 	"testing"
@@ -80,6 +81,31 @@ func TestServeAddr(t *testing.T) {
 		if _, err := serveAddr(bad); err == nil {
 			t.Errorf("serveAddr(%v) accepted", bad)
 		}
+	}
+}
+
+// The health check asks the port serve was given.
+func TestTheHealthCheckAsksTheSamePortAsServe(t *testing.T) {
+	listener, err := net.Listen("tcp", "127.0.0.1:0")
+	if err != nil {
+		t.Fatal(err)
+	}
+	srv := &http.Server{Handler: http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Path != "/health" {
+			w.WriteHeader(http.StatusNotFound)
+		}
+	})}
+	go srv.Serve(listener)
+	defer srv.Close()
+	port := listener.Addr().(*net.TCPAddr).Port
+	if err := healthcheck([]string{"--port", strconv.Itoa(port)}); err != nil {
+		t.Errorf("the server on port %d is healthy: %v", port, err)
+	}
+	if err := healthcheck([]string{"--port=" + strconv.Itoa(port) + "0"}); err == nil && port*10 < 65536 {
+		t.Error("another port answered")
+	}
+	if err := healthcheck([]string{"extra"}); err == nil {
+		t.Error("an argument was accepted")
 	}
 }
 

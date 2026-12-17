@@ -198,3 +198,22 @@ func TestTheHubNeedsNoLoginUrlWhenItsPublicAddressIsMissing(t *testing.T) {
 	apitest.EqualJSON(t, w.Browser().Get("/api/me").Body,
 		`{"detail": {"code": "not_logged_in", "login_url": "http://hub.test:8086/?next="}}`)
 }
+
+// A fault of the app is answered as Starlette does: the plain text "Internal Server Error", nothing of what went wrong.
+func TestAnUnexpectedErrorIsPlainText(t *testing.T) {
+	w := apitest.New(t)
+	mia := w.As("Mia")
+	assertStatus(t, mia.Get("/api/state"), 200)
+	// A broken database
+	if _, err := w.DB.Exec("DROP TABLE people"); err != nil {
+		t.Fatal(err)
+	}
+	answer := mia.Get("/api/state", apitest.Headers{"Accept": "application/json"})
+	assertStatus(t, answer, 500)
+	if string(answer.Body) != "Internal Server Error" {
+		t.Errorf("body %q", answer.Body)
+	}
+	if got := answer.Header.Get("Content-Type"); got != "text/plain; charset=utf-8" {
+		t.Errorf("content type %q", got)
+	}
+}

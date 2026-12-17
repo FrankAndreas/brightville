@@ -11,6 +11,7 @@ import (
 	"github.com/danielgtaylor/huma/v2"
 	"github.com/danielgtaylor/huma/v2/adapters/humago"
 
+	"github.com/frankandreas/brightville/backend-go/internal/apierr"
 	"github.com/frankandreas/brightville/backend-go/internal/auth"
 	"github.com/frankandreas/brightville/backend-go/internal/config"
 	"github.com/frankandreas/brightville/backend-go/internal/room"
@@ -65,6 +66,8 @@ func newConfig() huma.Config {
 	cfg.OpenAPIPath, cfg.DocsPath, cfg.SchemasPath = "", "", ""
 	// No "$schema" property in response bodies: the answers are plain JSON
 	cfg.CreateHooks = nil
+	// A fault answers as Starlette does: the text "Internal Server Error"
+	cfg.Formats[apierr.PlainFormatName] = apierr.PlainFormat
 	return cfg
 }
 

@@ -35,7 +35,7 @@ func main() {
 		defer stop()
 		err = serve(ctx, os.Args[2:])
 	case "healthcheck":
-		err = healthcheck()
+		err = healthcheck(os.Args[2:])
 	default:
 		err = fmt.Errorf("unknown command %q (serve, healthcheck)", cmd)
 	}
@@ -136,10 +136,15 @@ func serveAddr(args []string) (string, error) {
 	return fmt.Sprintf(":%d", *port), nil
 }
 
-// healthcheck exits 0 when the running server answers /health (for the compose healthcheck).
-func healthcheck() error {
+// healthcheck exits 0 when the running server answers /health (for the compose healthcheck). It takes serve's options, so
+// the same --port asks the server that serve started.
+func healthcheck(args []string) error {
+	addr, err := serveAddr(args)
+	if err != nil {
+		return err
+	}
 	client := &http.Client{Timeout: 5 * time.Second}
-	resp, err := client.Get("http://localhost:8000/health")
+	resp, err := client.Get("http://localhost" + addr + "/health")
 	if err != nil {
 		return err
 	}

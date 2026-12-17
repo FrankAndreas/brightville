@@ -7,6 +7,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"io"
 	"log/slog"
 	"net/http"
 	"strconv"
@@ -94,6 +95,25 @@ type ValidationItem struct {
 	Msg  string `json:"msg"`
 }
 
+// serverFault is what Starlette answers when a handler fails: the plain text "Internal Server Error", whatever went wrong.
+type serverFault struct{}
+
+func (serverFault) Error() string             { return http.StatusText(http.StatusInternalServerError) }
+func (serverFault) GetStatus() int            { return http.StatusInternalServerError }
+func (serverFault) ContentType(string) string { return PlainType }
+
+// PlainType is the content type of a 500's answer.
+const PlainType = "text/plain; charset=utf-8"
+
+// PlainFormat is how a 500's answer is written (Config.Formats[PlainFormatName]).
+var PlainFormat = huma.Format{Marshal: func(w io.Writer, v any) error {
+	_, err := io.WriteString(w, http.StatusText(http.StatusInternalServerError))
+	return err
+}}
+
+// PlainFormatName is the name Huma looks the format up by (the type without its parameters).
+const PlainFormatName = "text/plain"
+
 func init() {
 	// Huma's own failures (validation, an unreadable body, ...) answer in the contract's shape
 	huma.NewError = newError
@@ -118,6 +138,9 @@ func newError(status int, msg string, errs ...error) huma.StatusError {
 		} else {
 			slog.Error(msg, attrs...)
 		}
+	}
+	if status == http.StatusInternalServerError {
+		return serverFault{}
 	}
 	// Huma answers a body that isn't JSON, or is missing, with 400; here that is a 422, too
 	switch {
