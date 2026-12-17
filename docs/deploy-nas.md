@@ -107,14 +107,39 @@ A version that doesn't get healthy within 5 minutes is rolled back at once, also
 
 ### Rolling back by hand
 
-First **disable the scheduled task**, otherwise the next night installs the same version again. Then:
+Only needed when the script says so (its own rollback failed too, and `db-backups/UNDO-FAILED.txt` exists). First
+**disable the scheduled task**, otherwise the next night installs the same version again. The failure message names the
+image ids from before the update and the database backup. The image from before is always kept as
+`<the image named in compose.yaml>:previous`: during the Go trial that is `…/backend-go:previous`, even when it is the
+Python image.
 
 ```bash
 cd /volume1/docker/brightville
-sudo docker tag ghcr.io/frankandreas/brightville/backend:previous ghcr.io/frankandreas/brightville/backend:latest
-sudo docker tag ghcr.io/frankandreas/brightville/frontend:previous ghcr.io/frankandreas/brightville/frontend:latest
-sudo docker-compose up -d
 ```
+
+1. If the update was the switch to Go (or back), first put the `image` line of the `backend` part back to what it was
+   before, so compose names the image you are going back to.
+2. Give the images from before the names compose.yaml uses. Take the ids from the message, or the `:previous` names
+   (use the backend name as compose.yaml now says it):
+   ```bash
+   sudo docker tag <backend image id from the message> ghcr.io/frankandreas/brightville/backend:latest
+   sudo docker tag <frontend image id from the message> ghcr.io/frankandreas/brightville/frontend:latest
+   ```
+3. Only if the message says the database must come back: stop the backend, then put the named backup back through the
+   Go image (it has the `restore` command; it refuses a file that isn't a Brightville database). It works for both
+   backends, as they share the file. Use the PUID:PGID from `.env`:
+   ```bash
+   sudo docker-compose stop backend
+   gzip -dc db-backups/<the backup from the message> | sudo docker run --rm -i -u <PUID>:<PGID> \
+       -v "$PWD/data:/srv/backend/data" --entrypoint brightville \
+       ghcr.io/frankandreas/brightville/backend-go:latest restore -
+   ```
+4. Start, then delete the marker so the script runs again:
+   ```bash
+   sudo docker-compose up -d
+   sudo rm db-backups/UNDO-FAILED.txt
+   ```
+5. Enable the scheduled task again only once the `image` line names the version you want every night.
 
 ### Deploying from your computer
 
@@ -155,7 +180,9 @@ On the NAS, in this order. **Disable the scheduled task first** and enable it ag
    ```bash
    sudo /volume1/docker/brightville/nas-update.sh     # "Update complete, backend healthy"
    ```
-6. Enable the scheduled task again, and go through the checklist:
+6. If the script ended with "rolled back to the previous version", put the Python `image` line back before going on,
+   or the scheduled task tries Go again every night (a short outage and a failure mail each time). Otherwise enable
+   the scheduled task again, and go through the checklist:
    - [ ] Log in through the hub (at home and from outside).
    - [ ] A visit with Stars: the Stars arrive, and the same on the second device.
    - [ ] Buy something in a shop.

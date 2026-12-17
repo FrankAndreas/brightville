@@ -110,7 +110,7 @@ jobs:
   # Dockerfile is caught before merging; a push to main publishes them as :latest.
   image:
     name: Build image (${{ matrix.image }})
-    needs: [test, backend, backend-go]
+    needs: [test, backend, backend-go, nas-update]
     runs-on: ubuntu-latest
     strategy:
       matrix:
