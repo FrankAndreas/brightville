@@ -1,0 +1,6 @@
+
+CREATE TABLE films (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    youtube_id TEXT NOT NULL UNIQUE,
+    title TEXT NOT NULL DEFAULT ''
+);

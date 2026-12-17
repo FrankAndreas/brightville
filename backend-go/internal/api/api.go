@@ -1,0 +1,80 @@
+// Package api builds the HTTP handler: Brightville's routes, served with Huma on net/http, and the edge in front of
+// them (edge.go).
+package api
+
+import (
+	"context"
+	"database/sql"
+	"net/http"
+
+	"github.com/danielgtaylor/huma/v2"
+	"github.com/danielgtaylor/huma/v2/adapters/humago"
+
+	"github.com/frankandreas/brightville/backend-go/internal/auth"
+	"github.com/frankandreas/brightville/backend-go/internal/config"
+)
+
+// Deps is what the handlers need. Its fields come with the parts that use them.
+type Deps struct {
+	DB *sql.DB
+	// Auth says who is playing (nil: a new one for DB, asked of the hub as the HUB_* settings say).
+	Auth *auth.Auth
+}
+
+type server struct {
+	Deps
+	api huma.API
+}
+
+// New returns the API handler, with everything main.py puts around the routes. It fails when ALLOWED_HOSTS has a name
+// Starlette's TrustedHostMiddleware refuses (a wildcard anywhere but at the start, as "*.example.com").
+func New(deps Deps) (http.Handler, error) {
+	if deps.Auth == nil {
+		deps.Auth = auth.New(deps.DB, newClient())
+	}
+	mux := http.NewServeMux()
+	s := &server{Deps: deps, api: humago.New(mux, newConfig())}
+	s.api.UseMiddleware(keepRequest, s.onlyKnownKeys)
+	s.registerHealth()
+	s.registerLogin()
+	return edge(unrouted(mux), config.AllowedHosts())
+}
+
+func newConfig() huma.Config {
+	cfg := huma.DefaultConfig("Brightville", "0.1.0")
+	// The Python app has no API document either, and no docs page
+	cfg.OpenAPIPath, cfg.DocsPath, cfg.SchemasPath = "", "", ""
+	// No "$schema" property in response bodies: the answers are plain JSON
+	cfg.CreateHooks = nil
+	return cfg
+}
+
+// behind adds the login to an operation: the person must be logged in (and, with parentOnly, a parent: 403
+// parents_only). The handler reads them with auth.PersonFrom.
+func (s *server) behind(op huma.Operation, parentOnly bool) huma.Operation {
+	op.Middlewares = append(op.Middlewares, s.Auth.Middleware(s.api, parentOnly))
+	return op
+}
+
+// register adds a route. A change that has begun is finished, also when the client hangs up: its handler's context
+// doesn't end with the request.
+func register[I, O any](s *server, op huma.Operation, handler func(context.Context, *I) (*O, error)) {
+	if op.Method != http.MethodGet {
+		change := handler
+		handler = func(ctx context.Context, in *I) (*O, error) { return change(context.WithoutCancel(ctx), in) }
+	}
+	huma.Register(s.api, op, handler)
+}
+
+type healthOutput struct {
+	Body map[string]string
+}
+
+// registerHealth adds /health: no login, for Docker's health check and the update script.
+func (s *server) registerHealth() {
+	register(s, huma.Operation{
+		OperationID: "health", Method: http.MethodGet, Path: "/health",
+	}, func(ctx context.Context, _ *struct{}) (*healthOutput, error) {
+		return &healthOutput{map[string]string{"status": "ok"}}, nil
+	})
+}

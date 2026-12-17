@@ -1,0 +1,293 @@
+-- index sqlite_autoindex_dates_keys_1 on dates_keys
+NULL
+-- index sqlite_autoindex_dates_progress_1 on dates_progress
+NULL
+-- index sqlite_autoindex_events_1 on events
+NULL
+-- index sqlite_autoindex_films_1 on films
+NULL
+-- index sqlite_autoindex_furniture_1 on furniture
+NULL
+-- index sqlite_autoindex_goal_days_1 on goal_days
+NULL
+-- index sqlite_autoindex_grammar_keys_1 on grammar_keys
+NULL
+-- index sqlite_autoindex_grammar_progress_1 on grammar_progress
+NULL
+-- index sqlite_autoindex_listen_keys_1 on listen_keys
+NULL
+-- index sqlite_autoindex_listen_progress_1 on listen_progress
+NULL
+-- index sqlite_autoindex_outfits_1 on outfits
+NULL
+-- index sqlite_autoindex_paintings_1 on paintings
+NULL
+-- index sqlite_autoindex_reading_keys_1 on reading_keys
+NULL
+-- index sqlite_autoindex_reading_progress_1 on reading_progress
+NULL
+-- index sqlite_autoindex_school_keys_1 on school_keys
+NULL
+-- index sqlite_autoindex_school_ladders_1 on school_ladders
+NULL
+-- index sqlite_autoindex_settings_1 on settings
+NULL
+-- index sqlite_autoindex_speak_keys_1 on speak_keys
+NULL
+-- index sqlite_autoindex_speak_progress_1 on speak_progress
+NULL
+-- index sqlite_autoindex_stickers_1 on stickers
+NULL
+-- index sqlite_autoindex_vocab_keys_1 on vocab_keys
+NULL
+-- index sqlite_autoindex_vocab_progress_1 on vocab_progress
+NULL
+-- index sqlite_autoindex_vocab_words_1 on vocab_words
+NULL
+-- index sqlite_autoindex_writing_keys_1 on writing_keys
+NULL
+-- index sqlite_autoindex_writing_letters_1 on writing_letters
+NULL
+-- index sqlite_autoindex_writing_texts_1 on writing_texts
+NULL
+-- table dates_keys on dates_keys
+CREATE TABLE dates_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    day TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table dates_progress on dates_progress
+CREATE TABLE dates_progress (
+    person_id INTEGER NOT NULL,
+    kind TEXT NOT NULL,
+    recent TEXT NOT NULL,
+    PRIMARY KEY (person_id, kind)
+)
+-- table events on events
+CREATE TABLE events (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    building TEXT NOT NULL,
+    stars INTEGER NOT NULL,
+    at TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table films on films
+CREATE TABLE "films" (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    youtube_id TEXT NOT NULL,
+    title TEXT NOT NULL DEFAULT '',
+    level TEXT NOT NULL DEFAULT 'kindergarten',
+    UNIQUE (youtube_id, level)
+)
+-- table furniture on furniture
+CREATE TABLE furniture (
+    person_id INTEGER NOT NULL,
+    item_id TEXT NOT NULL,
+    got_at TEXT NOT NULL,
+    PRIMARY KEY (person_id, item_id)
+)
+-- table goal_days on goal_days
+CREATE TABLE goal_days (
+    person_id INTEGER NOT NULL,
+    day TEXT NOT NULL,
+    goal INTEGER NOT NULL,
+    PRIMARY KEY (person_id, day)
+)
+-- table grammar_keys on grammar_keys
+CREATE TABLE grammar_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    day TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table grammar_progress on grammar_progress
+CREATE TABLE grammar_progress (
+    person_id INTEGER NOT NULL,
+    topic TEXT NOT NULL,
+    recent TEXT NOT NULL,
+    missed TEXT NOT NULL,
+    PRIMARY KEY (person_id, topic)
+)
+-- table listen_keys on listen_keys
+CREATE TABLE listen_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    day TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table listen_progress on listen_progress
+CREATE TABLE listen_progress (
+    person_id INTEGER NOT NULL,
+    scene TEXT NOT NULL,
+    right_count INTEGER NOT NULL,
+    last_right TEXT,
+    last_asked TEXT NOT NULL,
+    PRIMARY KEY (person_id, scene)
+)
+-- table looks on looks
+CREATE TABLE looks (
+    person_id INTEGER PRIMARY KEY,
+    look TEXT NOT NULL,
+    worn TEXT NOT NULL DEFAULT '{}'
+)
+-- table outfits on outfits
+CREATE TABLE outfits (
+    person_id INTEGER NOT NULL,
+    item_id TEXT NOT NULL,
+    how TEXT NOT NULL,
+    got_at TEXT NOT NULL,
+    PRIMARY KEY (person_id, item_id)
+)
+-- table paintings on paintings
+CREATE TABLE paintings (
+    person_id INTEGER NOT NULL,
+    id TEXT NOT NULL,
+    image BLOB NOT NULL,
+    image_type TEXT NOT NULL,
+    thumb BLOB NOT NULL,
+    thumb_type TEXT NOT NULL,
+    updated INTEGER NOT NULL,
+    PRIMARY KEY (person_id, id)
+)
+-- table people on people
+CREATE TABLE people (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL,
+    role TEXT NOT NULL,
+    color TEXT,
+    active INTEGER NOT NULL DEFAULT 1
+)
+-- table players on players
+CREATE TABLE players (
+    person_id INTEGER PRIMARY KEY,
+    stars INTEGER NOT NULL DEFAULT 0,
+    day TEXT NOT NULL DEFAULT '',
+    visits INTEGER NOT NULL DEFAULT 0,
+    play_seconds INTEGER NOT NULL DEFAULT 0,
+    daily_goal INTEGER NOT NULL DEFAULT 2,
+    play_minutes INTEGER
+, savings INTEGER NOT NULL DEFAULT 0, level TEXT NOT NULL DEFAULT 'kindergarten')
+-- table reading_keys on reading_keys
+CREATE TABLE reading_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    day TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table reading_progress on reading_progress
+CREATE TABLE reading_progress (
+    person_id INTEGER NOT NULL,
+    text TEXT NOT NULL,
+    reads INTEGER NOT NULL,
+    last_read TEXT NOT NULL,
+    last_right INTEGER NOT NULL,
+    PRIMARY KEY (person_id, text)
+)
+-- table rooms on rooms
+CREATE TABLE rooms (
+    person_id INTEGER PRIMARY KEY,
+    placed TEXT NOT NULL DEFAULT '{}'
+)
+-- table school_keys on school_keys
+CREATE TABLE school_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    day TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table school_ladders on school_ladders
+CREATE TABLE school_ladders (
+    person_id INTEGER NOT NULL,
+    ladder TEXT NOT NULL,
+    step INTEGER NOT NULL,
+    recent TEXT NOT NULL DEFAULT '[]',
+    PRIMARY KEY (person_id, ladder)
+)
+-- table settings on settings
+CREATE TABLE settings (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL
+)
+-- table speak_keys on speak_keys
+CREATE TABLE speak_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    day TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table speak_progress on speak_progress
+CREATE TABLE speak_progress (
+    person_id INTEGER NOT NULL,
+    item TEXT NOT NULL,
+    right_count INTEGER NOT NULL,
+    last_right TEXT,
+    last_asked TEXT NOT NULL,
+    PRIMARY KEY (person_id, item)
+)
+-- table sqlite_sequence on sqlite_sequence
+CREATE TABLE sqlite_sequence(name,seq)
+-- table stickers on stickers
+CREATE TABLE stickers (
+    person_id INTEGER NOT NULL,
+    sticker_id TEXT NOT NULL,
+    earned_at TEXT NOT NULL,
+    seen INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (person_id, sticker_id)
+)
+-- table vocab_keys on vocab_keys
+CREATE TABLE vocab_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL,
+    day TEXT NOT NULL,
+    PRIMARY KEY (person_id, key)
+)
+-- table vocab_lists on vocab_lists
+CREATE TABLE vocab_lists (
+    id INTEGER PRIMARY KEY,
+    person_id INTEGER NOT NULL,
+    lang TEXT NOT NULL,
+    name TEXT NOT NULL
+)
+-- table vocab_progress on vocab_progress
+CREATE TABLE vocab_progress (
+    person_id INTEGER NOT NULL,
+    word TEXT NOT NULL,
+    box INTEGER NOT NULL,
+    due TEXT NOT NULL,
+    PRIMARY KEY (person_id, word)
+)
+-- table vocab_words on vocab_words
+CREATE TABLE vocab_words (
+    list_id INTEGER NOT NULL,
+    position INTEGER NOT NULL,
+    de TEXT NOT NULL,
+    foreign_ TEXT NOT NULL,
+    PRIMARY KEY (list_id, position)
+)
+-- table writing_keys on writing_keys
+CREATE TABLE writing_keys (
+    person_id INTEGER NOT NULL,
+    key TEXT NOT NULL, day TEXT NOT NULL DEFAULT '',
+    PRIMARY KEY (person_id, key)
+)
+-- table writing_letters on writing_letters
+CREATE TABLE writing_letters (
+    person_id INTEGER NOT NULL,
+    glyph TEXT NOT NULL,
+    level INTEGER NOT NULL,
+    streak INTEGER NOT NULL DEFAULT 0,
+    practised_at TEXT,
+    introduced_on TEXT NOT NULL,
+    PRIMARY KEY (person_id, glyph)
+)
+-- table writing_texts on writing_texts
+CREATE TABLE writing_texts (
+    person_id INTEGER NOT NULL,
+    position INTEGER NOT NULL,
+    text TEXT NOT NULL,
+    PRIMARY KEY (person_id, position)
+)
+-- user_version 19
