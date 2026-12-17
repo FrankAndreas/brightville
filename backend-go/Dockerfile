@@ -23,6 +23,8 @@ RUN groupadd -r -g 999 appgroup && useradd -r -u 999 -g appgroup appuser && \
     mkdir -p /srv/backend/data && chown appuser:appgroup /srv/backend/data
 
 COPY --from=build /brightville /usr/local/bin/brightville
+# The files the game's page and the backend both read, next to the working directory as in Python's image (../shared)
+COPY shared /srv/shared
 
 WORKDIR /srv/backend
 USER appuser
