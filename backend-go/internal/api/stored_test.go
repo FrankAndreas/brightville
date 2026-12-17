@@ -7,6 +7,7 @@ import (
 	"testing"
 
 	"github.com/frankandreas/brightville/backend-go/internal/apitest"
+	"github.com/frankandreas/brightville/backend-go/internal/gallery"
 )
 
 // Not a test of Python's: what the tables hold after the same changes as testdata/stored_by_python.py makes through
@@ -59,10 +60,35 @@ func TestWhatIsStoredIsWhatPythonWrote(t *testing.T) {
 	ok(mia.Post("/api/playtime", map[string]any{"seconds": 61}))
 	ok(papa.Put("/api/players/2", map[string]any{"daily_goal": 3, "play_minutes": 20, "stars": 77, "level": "oberstufe"}))
 
+	// Paintings and films. The painting numbers are the time in milliseconds: the clock stands still, so each is one more than
+	// the last (they are not rounded away by the golden's time)
+	ben := w.As("Ben")
+	ok(keep(mia, "p-1", png, jpeg))
+	ok(keep(mia, "p_2", jpeg, png))
+	ok(keep(ben, "p-1", png, jpeg))
+	ok(keep(mia, "p-1", jpeg, png))
+	ok(mia.Delete("/api/paintings/p_2"))
+	ok(keep(mia, "p_3", png, jpeg))
+	for i := 0; i < gallery.MaxPaintings; i++ {
+		ok(keep(ben, fmt.Sprintf("n%02d", i), png, jpeg))
+	}
+	ok(addFilm(papa, "https://youtu.be/dQw4w9WgXcQ", "  Lieder "))
+	ok(papa.Post("/api/films", map[string]any{"url": "https://youtu.be/dQw4w9WgXcQ", "title": "Song", "level": "oberstufe"}))
+	ok(addFilm(papa, "youtube.com/watch?v=aaaaaaaaaaa", ""))
+	ok(papa.Delete("/api/films/3"))
+	ok(addFilm(papa, "https://www.youtube.com/shorts/bbbbbbbbbbb", "Neu"))
+
+	selects := map[string]string{
+		"paintings": "SELECT person_id, id, hex(image), image_type, hex(thumb), thumb_type, updated FROM paintings ORDER BY rowid",
+	}
 	var out []string
-	for _, table := range []string{"players", "events", "goal_days", "stickers", "looks", "outfits", "furniture", "rooms"} {
+	for _, table := range []string{"players", "events", "goal_days", "stickers", "looks", "outfits", "furniture", "rooms", "paintings", "films"} {
 		out = append(out, "== "+table)
-		rows, err := w.DB.Query("SELECT * FROM " + table + " ORDER BY rowid")
+		query, found := selects[table]
+		if !found {
+			query = "SELECT * FROM " + table + " ORDER BY rowid"
+		}
+		rows, err := w.DB.Query(query)
 		if err != nil {
 			t.Fatal(err)
 		}

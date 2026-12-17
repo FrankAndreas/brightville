@@ -9,7 +9,8 @@ tmp = tempfile.mkdtemp()
 os.environ["DATA_DIR"] = tmp
 os.environ.pop("DATABASE_URL", None)
 os.environ.pop("TZ", None)
-from app import clock, db as database, game, wardrobe, room, stickers, shop
+import base64, types
+from app import clock, db as database, game, wardrobe, room, stickers, shop, paintings, films
 from app.buildings import all_buildings
 game.COOLDOWN = False
 def at(day, hm="10:00"):
@@ -39,9 +40,30 @@ room.place(c, 2, {"bild": "sonnenbild"})
 game.play(c, 2, B["arcade"], "p1"); game.add_play_time(c, 2, 61)
 game.set_rules(c, 2, 3, 20, 77, "oberstufe")
 c.commit()
+# Paintings and films: a painting's number is the time in milliseconds (the clock stands still, so each is one more than the last)
+paintings.time = types.SimpleNamespace(time=lambda: clock.now().timestamp())
+PNG = "data:image/png;base64," + base64.b64encode(b"\x89PNG\r\n\x1a\n" + b"x" * 100).decode()
+JPEG = "data:image/jpeg;base64," + base64.b64encode(b"\xff\xd8\xff" + b"y" * 50).decode()
+paintings.keep(c, 2, "p-1", PNG, JPEG)
+paintings.keep(c, 2, "p_2", JPEG, PNG)
+paintings.keep(c, 3, "p-1", PNG, JPEG)
+paintings.keep(c, 2, "p-1", JPEG, PNG)
+paintings.remove(c, 2, "p_2")
+paintings.keep(c, 2, "p_3", PNG, JPEG)
+for i in range(paintings.MAX_PAINTINGS):
+    paintings.keep(c, 3, f"n{i:02d}", PNG, JPEG)
+films.add(c, "https://youtu.be/dQw4w9WgXcQ", "  Lieder ")
+films.add(c, "https://youtu.be/dQw4w9WgXcQ", "Song", "oberstufe")
+films.add(c, "youtube.com/watch?v=aaaaaaaaaaa", "")
+films.remove(c, 3)
+films.add(c, "https://www.youtube.com/shorts/bbbbbbbbbbb", "Neu")
+c.commit()
+SELECT = {
+    "paintings": "SELECT person_id, id, hex(image), image_type, hex(thumb), thumb_type, updated FROM paintings ORDER BY rowid",
+}
 out = []
-for t in ("players", "events", "goal_days", "stickers", "looks", "outfits", "furniture", "rooms"):
+for t in ("players", "events", "goal_days", "stickers", "looks", "outfits", "furniture", "rooms", "paintings", "films"):
     out.append("== " + t)
-    for r in c.execute(f"SELECT * FROM {t} ORDER BY rowid"):
+    for r in c.execute(SELECT.get(t, f"SELECT * FROM {t} ORDER BY rowid")):
         out.append(repr(tuple(r)))
 open(sys.argv[1], "w").write("\n".join(out) + "\n")

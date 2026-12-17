@@ -1,0 +1,1442 @@
+SPACES	[9, 10, 11, 12, 13, 28, 29, 30, 31, 32, 133, 160, 5760, 8192, 8193, 8194, 8195, 8196, 8197, 8198, 8199, 8200, 8201, 8202, 8232, 8233, 8239, 8287, 12288]
+PICTURE	"data:image/png;base64,iVBORw0KGgoA"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA= "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA ="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA  "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA//"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQ+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQ\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQQ/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQA+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQA\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQA/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ=+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ=\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ=/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ \n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ+Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ+A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ+="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ+ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ+\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ+/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\n="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\n "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\n\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ\n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ/Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ/A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ/="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ/ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ/+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ/\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAQ//"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQ+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQ\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAQ/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA=+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA=\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA=/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA \n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA+Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA+A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA+="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA+ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA+\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA+/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\n="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\n "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\n\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA\n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA/Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA/A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA/="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA/ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA/+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA/\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAA//"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=Q+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=Q\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=Q/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=A+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=A\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=A/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA==Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA==A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA==="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA== "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA==+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA==\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA==/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA= Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA= A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA= ="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=  "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA= +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA= \n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA= /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=+Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=+A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=+="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=+ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=+\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=+/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\n="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\n "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\n\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=\n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=/Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=/A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=/="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=/ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=/+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=/\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA=//"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA Q+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA Q\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA Q/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA A+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA A\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA A/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA =Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA =A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA =="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA = "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA =+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA =\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA =/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA  Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA  A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA  ="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA   "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA  +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA  \n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA  /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA +Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA +A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA +="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA + "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA ++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA +\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA +/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \n="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \n "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \n\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA \n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA /Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA /A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA /="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA / "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA /+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA /\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA //"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+Q+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+Q\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+Q/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+A+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+A\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+A/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+=+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+=\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+=/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+ Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+ A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+ ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+ +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+ \n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+ /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA++Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA++A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA++="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA++ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA++\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA++/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\n="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\n "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\n\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+\n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+/Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+/A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+/="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+/ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+/+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+/\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA+//"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQ+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQ\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nQ/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nA+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nA\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\nA/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n=="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n= "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n=+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n=\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n=/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n ="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n  "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n \n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n+Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n+A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n+="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n+ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n+\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n+/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\n="	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\n "	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\n\n"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n\n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n/Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n/A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n/="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n/ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n/+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n/\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA\n//"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/Q+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/Q\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/Q/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/A+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/A\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/A/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/=+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/=\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/=/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/ Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/ A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/ ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/ +"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/ \n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/ /"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/+Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/+A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/+="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/+ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/++"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/+\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/+/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\nQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\nA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\n="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\n "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\n+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\n\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA/\n/"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA//Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA//A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA//="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA// "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA//+"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA//\n"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoA///"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,== "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, = "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,   "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QQ\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QAA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,QA\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q==Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q==A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q==="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q== "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q==\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q= Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q= A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q= ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q= \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q=\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q =Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q =A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q =="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q = "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q =\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q  Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q  A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q  ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q   "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q  \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q \u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q \u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q \u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q \u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q \u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001fA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,Q\u001f\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AQ\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A==Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A==A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A==="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A== "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A==\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A= Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A= A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A= ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A= \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A=\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A =Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A =A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A =="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A = "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A =\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A  Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A  A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A  ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A   "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A  \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A \u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A \u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A \u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A \u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A \u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001fA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,A\u001f\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=QA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=Q\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=AA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=A\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,===Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,===A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,===="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=== "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,===\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,== Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,== A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,== ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,== \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,==\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= =Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= =A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= =="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= = "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= =\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=  Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=  A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=  ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=   "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=  \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= \u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= \u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= \u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= \u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,= \u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001fA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,=\u001f\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, QA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, Q\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, AA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, A\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, ==Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, ==A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, ==="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, == "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, ==\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, = Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, = A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, = ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, = \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, =\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  =Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  =A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  =="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  = "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  =\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,   Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,   A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,   ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,    "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,   \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  \u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  \u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  \u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  \u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,  \u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001fA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, \u001f\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fQ\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fAA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001fA\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f==Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f==A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f==="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f== "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f==\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f= Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f= A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f= ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f= \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f=\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f QQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f QA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f Q="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f Q "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f Q\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f AQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f AA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f A="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f A "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f A\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f =Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f =A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f =="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f = "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f =\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f  Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f  A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f  ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f   "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f  \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f \u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f \u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f \u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f \u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f \u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fQQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fQA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fQ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fQ "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fQ\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fAQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fA "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001fA\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f=Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f=A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f=="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f= "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f=\u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f Q"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f A"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f ="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f  "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f \u001f"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f\u001fQ"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f\u001fA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f\u001f="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f\u001f "	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u001f\u001f\u001f\u001f"	1000	REFUSED not_a_picture
+PICTURE	""	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64"	20	REFUSED not_a_picture
+PICTURE	"data:image/gif;base64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/PNG;base64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/AAAA"	20	OK image/jpeg ffd8ff000000
+PICTURE	"data:image/jpg;base64,/9j/AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/"	20	OK image/jpeg ffd8ff
+PICTURE	"data:image/jpeg;base64,/9j/\n"	20	OK image/jpeg ffd8ff
+PICTURE	" data:image/png;base64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAA "	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAA\n"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u00a0AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u3000AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u0085AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001cAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u000bAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\fAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u0000AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA-AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA_AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA.AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u00e9AA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\ud7ffAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u00e9"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u00a0"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, "	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\n"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,="	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,===="	20	REFUSED not_a_picture
+PICTURE	"data:image/png;charset=x;base64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64;base64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"DATA:image/png;base64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;BASE64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png; base64,AAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgo="	20	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgp4"	20	OK image/png 89504e470d0a1a0a78
+PICTURE	"data:image/png;base64,iVBORw0KGg=="	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4"	20	OK image/png 89504e470d0a1a0a78787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	20	REFUSED too_large
+PICTURE	"data:image/jpeg;base64,/9j/"	20	OK image/jpeg ffd8ff
+PICTURE	"data:image/jpeg;base64,/9g="	20	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/eXl5eXl5eXl5eXl5eXl5eXl5eXk="	20	REFUSED too_large
+PICTURE	"data:image/png;base64,/9j/eXl5eXl5eXl5eXl5eXl5eXl5eXk="	20	REFUSED too_large
+PICTURE	"data:image/jpeg;base64,iVBORw0KGgp5eXl5eXl5eXl5eXl5eXl5eXl5eQ=="	20	REFUSED too_large
+PICTURE	"data:image/png;base64,R0lGODlh"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eA=="	20	OK image/png 89504e470d0a1a0a7878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eA="	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eA==\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHg="	20	OK image/png 89504e470d0a1a0a787878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHg"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHg"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHg=\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHg="	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHg"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHg"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHg=\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA=="	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA="	20	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA==\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0"	20	REFUSED too_large
+PICTURE	"data:image/png;base64,\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\u00e9"	20	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,                                           "	20	REFUSED too_large
+PICTURE	"data:image/png;base64,==========================================="	20	REFUSED too_large
+PICTURE	""	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64"	30	REFUSED not_a_picture
+PICTURE	"data:image/gif;base64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/PNG;base64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/AAAA"	30	OK image/jpeg ffd8ff000000
+PICTURE	"data:image/jpg;base64,/9j/AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/"	30	OK image/jpeg ffd8ff
+PICTURE	"data:image/jpeg;base64,/9j/\n"	30	OK image/jpeg ffd8ff
+PICTURE	" data:image/png;base64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAA "	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAA\n"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u00a0AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u3000AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u0085AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001cAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u000bAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\fAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u0000AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA-AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA_AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA.AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u00e9AA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\ud7ffAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u00e9"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u00a0"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, "	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\n"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,="	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,===="	30	REFUSED not_a_picture
+PICTURE	"data:image/png;charset=x;base64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64;base64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"DATA:image/png;base64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;BASE64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png; base64,AAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgo="	30	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgp4"	30	OK image/png 89504e470d0a1a0a78
+PICTURE	"data:image/png;base64,iVBORw0KGg=="	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4"	30	OK image/png 89504e470d0a1a0a78787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	30	REFUSED too_large
+PICTURE	"data:image/jpeg;base64,/9j/"	30	OK image/jpeg ffd8ff
+PICTURE	"data:image/jpeg;base64,/9g="	30	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/eXl5eXl5eXl5eXl5eXl5eXl5eXk="	30	OK image/jpeg ffd8ff7979797979797979797979797979797979797979
+PICTURE	"data:image/png;base64,/9j/eXl5eXl5eXl5eXl5eXl5eXl5eXk="	30	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,iVBORw0KGgp5eXl5eXl5eXl5eXl5eXl5eXl5eQ=="	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,R0lGODlh"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHg="	30	OK image/png 89504e470d0a1a0a787878787878787878787878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHg=\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	30	OK image/png 89504e470d0a1a0a78787878787878787878787878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	30	OK image/png 89504e470d0a1a0a78787878787878787878787878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA=="	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA="	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA==\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA=="	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA="	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA==\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0"	30	REFUSED too_large
+PICTURE	"data:image/png;base64,\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\u00e9"	30	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,                                                         "	30	REFUSED too_large
+PICTURE	"data:image/png;base64,========================================================="	30	REFUSED too_large
+PICTURE	""	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64"	100	REFUSED not_a_picture
+PICTURE	"data:image/gif;base64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/PNG;base64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/AAAA"	100	OK image/jpeg ffd8ff000000
+PICTURE	"data:image/jpg;base64,/9j/AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/"	100	OK image/jpeg ffd8ff
+PICTURE	"data:image/jpeg;base64,/9j/\n"	100	OK image/jpeg ffd8ff
+PICTURE	" data:image/png;base64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAA "	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAA\n"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u00a0AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u3000AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u0085AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u001cAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u000bAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\fAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u0000AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA-AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA_AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA.AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\u00e9AA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AA\ud7ffAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u00e9"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\u00a0"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64, "	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,\n"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,="	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,===="	100	REFUSED not_a_picture
+PICTURE	"data:image/png;charset=x;base64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64;base64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"DATA:image/png;base64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;BASE64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png; base64,AAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgo="	100	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgp4"	100	OK image/png 89504e470d0a1a0a78
+PICTURE	"data:image/png;base64,iVBORw0KGg=="	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4"	100	OK image/png 89504e470d0a1a0a78787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	100	OK image/png 89504e470d0a1a0a78787878787878787878787878787878787878787878787878787878787878787878787878787878
+PICTURE	"data:image/jpeg;base64,/9j/"	100	OK image/jpeg ffd8ff
+PICTURE	"data:image/jpeg;base64,/9g="	100	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,/9j/eXl5eXl5eXl5eXl5eXl5eXl5eXk="	100	OK image/jpeg ffd8ff7979797979797979797979797979797979797979
+PICTURE	"data:image/png;base64,/9j/eXl5eXl5eXl5eXl5eXl5eXl5eXk="	100	REFUSED not_a_picture
+PICTURE	"data:image/jpeg;base64,iVBORw0KGgp5eXl5eXl5eXl5eXl5eXl5eXl5eQ=="	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,R0lGODlh"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	100	OK image/png 89504e470d0a1a0a78787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4"	100	OK image/png 89504e470d0a1a0a78787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA=="	100	OK image/png 89504e470d0a1a0a7878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA="	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA==\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg="	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg=\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA=="	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA="	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eA==\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg="	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg=\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg="	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgp4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg=\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\u00e9"	100	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,                                                                                                                                                      "	100	REFUSED too_large
+PICTURE	"data:image/png;base64,======================================================================================================================================================"	100	REFUSED too_large
+PICTURE	"data:image/png;base64,iVBORw0KGgo="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgoA"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA=="	1000	OK image/png 89504e470d0a1a0a0000
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0K Ggo="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgo=iVBORw0KGgo="	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBORw0KGgo=="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgo==="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgo=\n="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgo= ="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgo=A"	1000	OK image/png 89504e470d0a1a0a00
+PICTURE	"data:image/png;base64,iVBORw0KGgoAAAA=AAAA"	1000	REFUSED not_a_picture
+PICTURE	"data:image/png;base64,iVBOR=w0KGgo="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0K=Ggo="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,=iVBORw0KGgo="	1000	OK image/png 89504e470d0a1a0a
+PICTURE	"data:image/png;base64,iVBORw0KGgo=\u00e9"	1000	REFUSED not_a_picture

@@ -319,3 +319,77 @@ func TestMigrationAddsTheTables(t *testing.T) {
 		t.Errorf("tables: %v", tables)
 	}
 }
+
+// stepsUpToDatesProgress is the number of steps up to the one that makes dates_progress (the films level came before it).
+func stepsUpToDatesProgress(t *testing.T) int {
+	t.Helper()
+	for i, step := range Steps() {
+		if strings.Contains(step, "CREATE TABLE dates_progress") {
+			return i + 1
+		}
+	}
+	t.Fatal("no step makes dates_progress")
+	return 0
+}
+
+func TestTheMigrationKeepsExistingFilmsAsKindergarten(t *testing.T) {
+	dir := t.TempDir()
+	t.Setenv("DATA_DIR", dir)
+	t.Setenv("DATABASE_URL", "")
+	version := stepsUpToDatesProgress(t)
+	old := older(t, dir, version, version)
+	if _, err := old.Exec("INSERT INTO films (id, youtube_id, title) VALUES (5, 'aaaaaaaaaaa', 'Tiere'), (9, 'bbbbbbbbbbb', 'Lieder')"); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := old.Exec(fmt.Sprintf("PRAGMA user_version = %d", version)); err != nil {
+		t.Fatal(err)
+	}
+	old.Close()
+	conn := connect(t)
+	rows, err := conn.Query("SELECT id, youtube_id, title, level FROM films ORDER BY id")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer rows.Close()
+	var got []string
+	for rows.Next() {
+		var id int
+		var youtube, title, level string
+		if err := rows.Scan(&id, &youtube, &title, &level); err != nil {
+			t.Fatal(err)
+		}
+		got = append(got, fmt.Sprintf("%d %s %s %s", id, youtube, title, level))
+	}
+	if want := "5 aaaaaaaaaaa Tiere kindergarten|9 bbbbbbbbbbb Lieder kindergarten"; strings.Join(got, "|") != want {
+		t.Errorf("films %q, want %q", strings.Join(got, "|"), want)
+	}
+}
+
+func TestTheMigrationNeverGivesADeletedFilmIdAgain(t *testing.T) {
+	dir := t.TempDir()
+	t.Setenv("DATA_DIR", dir)
+	t.Setenv("DATABASE_URL", "")
+	version := stepsUpToDatesProgress(t)
+	old := older(t, dir, version, version)
+	for i := 1; i <= 5; i++ {
+		if _, err := old.Exec("INSERT INTO films (youtube_id, title) VALUES (?, '')", fmt.Sprintf("%011d", i)); err != nil {
+			t.Fatal(err)
+		}
+	}
+	if _, err := old.Exec("DELETE FROM films WHERE id >= 4"); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := old.Exec(fmt.Sprintf("PRAGMA user_version = %d", version)); err != nil {
+		t.Fatal(err)
+	}
+	old.Close()
+	conn := connect(t)
+	// What films.Add does: the next id is the counter's
+	result, err := conn.Exec("INSERT INTO films (youtube_id, title, level) VALUES ('zzzzzzzzzzz', 'Neu', 'kindergarten')")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if id, _ := result.LastInsertId(); id != 6 {
+		t.Errorf("the new film has id %d, want 6", id)
+	}
+}

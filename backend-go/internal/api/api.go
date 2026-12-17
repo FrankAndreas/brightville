@@ -14,6 +14,8 @@ import (
 	"github.com/frankandreas/brightville/backend-go/internal/apierr"
 	"github.com/frankandreas/brightville/backend-go/internal/auth"
 	"github.com/frankandreas/brightville/backend-go/internal/config"
+	"github.com/frankandreas/brightville/backend-go/internal/films"
+	"github.com/frankandreas/brightville/backend-go/internal/gallery"
 	"github.com/frankandreas/brightville/backend-go/internal/room"
 	"github.com/frankandreas/brightville/backend-go/internal/shared"
 	"github.com/frankandreas/brightville/backend-go/internal/stickers"
@@ -35,6 +37,8 @@ type server struct {
 	wardrobe *wardrobe.Wardrobe
 	room     *room.Room
 	stickers *stickers.Stickers
+	gallery  *gallery.Gallery
+	films    *films.Films
 }
 
 // New returns the API handler, with everything main.py puts around the routes. It fails when ALLOWED_HOSTS has a name
@@ -51,12 +55,15 @@ func New(deps Deps) (http.Handler, error) {
 	s.wardrobe = &wardrobe.Wardrobe{DB: deps.DB, Data: deps.Shared}
 	s.room = &room.Room{DB: deps.DB, Data: deps.Shared}
 	s.stickers = &stickers.Stickers{DB: deps.DB, Data: deps.Shared, Wardrobe: s.wardrobe}
+	s.gallery = &gallery.Gallery{DB: deps.DB}
+	s.films = &films.Films{DB: deps.DB}
 	s.api.UseMiddleware(keepRequest, s.onlyKnownKeys)
 	s.registerHealth()
 	s.registerLogin()
 	s.registerGame()
 	s.registerPlayers()
 	s.registerShops()
+	s.registerGallery()
 	return edge(unrouted(mux), config.AllowedHosts())
 }
 

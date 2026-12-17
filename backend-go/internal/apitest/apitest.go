@@ -343,3 +343,8 @@ func (w *World) Rebuild(t *testing.T) {
 	}
 	w.Handler = handler
 }
+
+func (b *Browser) Delete(path string, extra ...Headers) *Response {
+	b.w.t.Helper()
+	return b.Do(http.MethodDelete, path, nil, extra...)
+}
