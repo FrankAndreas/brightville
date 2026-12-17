@@ -9,7 +9,7 @@ painting uploads. In Go, the same work took 9–22 MiB for inventory and the hub
 
 ## Goals
 
-- A **drop-in** Go backend in `backend-go/`. It keeps the same API (all 60 routes, same JSON values, same refusals with
+- A **drop-in** Go backend in `backend-go/`. It keeps the same API (all 58 routes, same JSON values, same refusals with
   the same status and `detail.code`), the same database file and schema, and the same frontend. It reads the same
   environment variables (`DATABASE_URL`, `HUB_URL`, `HUB_PUBLIC_URL`, `HUB_APP_KEY`, `ALLOWED_HOSTS`, `LOCAL_MODE`,
   `LOCAL_PEOPLE`, `TZ`) and uses the same data folder.
@@ -80,6 +80,32 @@ painting uploads. In Go, the same work took 9–22 MiB for inventory and the hub
    the switch files above.
 
 Each task goes to the `go-porter` helper. One `migration-reviewer` run on the whole branch comes before the PR.
+
+## Deliberate differences
+
+These were found by the porters and the proof against Python (`scripts/contract-check.sh`), and accepted. None
+affects what the page sends or what is stored. They are only about inputs the page never sends:
+
+- A database from a newer version than Go knows is refused at start. A wrong `TZ` refuses the start as well, while
+  Python failed only on the first request. Both mode refusals have the same text, but Go exits with status 1 where
+  Python exits with 3.
+- **Strict types:** numbers and booleans must be real JSON values. Pydantic also takes `"5"`, `5.0`, `1` or
+  `"true"`. This is the same for path and query numbers (`2.0`, `+2`, Unicode digits), and for empty `days=` and
+  `before=`, which Go ignores and Python refuses.
+- **Odd bodies give 422 in Go**, where Python gives 500, 400 or 200: `NaN`, a UTF-8 BOM, non-UTF-8 bytes, numbers
+  beyond int64. A lone surrogate escape is read rather than giving 500. A film link Python's urllib crashes on gives
+  `not_youtube`.
+- **Order of checks:** an unreadable body without a login gets 401 (Python: 422), and from a child on a parents'
+  route gets 403 `parents_only`.
+- **422 details:** Go's are worded differently and have no `input` field. The status and any `detail.code` are the
+  same, except a school step beyond int64 (422 without `bad_step`).
+- **Size and time:** a painting body over 12 MiB gets 413 (Python had no limit; nginx and the 6 MiB check stand
+  before it). Reading a body is cut off after 2 minutes.
+- **Edge cases:** `%2F` in a painting id gives 422 (Python: 405). A bad Host gives 400 with a different text. A
+  `bv_person` cookie with a leading space isn't found. Answers over about 2 KB are chunked.
+- **Data and settings:** a hub colour `""` is stored as NULL, because the Go hub client can't tell it from null; the
+  people copy is refreshed at every login. The `*_FILE` overrides of the `shared/` files are not read. There is no
+  per-request access log. U+A7F1 is a letter in Go's Unicode 17 tables but not in Python 3.14's Unicode 16.
 
 ## Left to the builder
 
