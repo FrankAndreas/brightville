@@ -81,7 +81,7 @@ Also copy the new `scripts/nas-update.sh` (below): the old one knows only one co
 
 `data/brightville.db` holds the family's names (a copy of the hub's), everyone's Stars, today's numbers, the settings, a log of every visit and round, the Cinema's films and the children's paintings (at most 30 per child, a few MB at most each).
 
-- **Every night** `nas-update.sh` (below) copies the database to `db-backups/` when it changed since the last copy, through SQLite's online backup, so the copy is consistent even while children play. It keeps the newest 5 copies and every copy younger than 7 days.
+- **Every night** `nas-update.sh` (below) copies the database to `db-backups/` when it changed since the last copy, through SQLite's online backup (by the backend that runs, Go or Python), so the copy is consistent even while children play. It keeps the newest 5 copies and every copy younger than 7 days.
 - **On another disk**: back up the whole folder `/volume1/docker/brightville` with **Hyper Backup**, as for the other family apps.
 
 To restore by hand: stop the backend, run this in the app folder, and start again. The backup is unpacked next to the database and replaces it only if it is whole: after an error from gunzip the database is as it was; take an older backup then. Files that a killed container left beside the database go too: SQLite would apply them to the restored one.
@@ -95,8 +95,8 @@ sudo sh -c 'cp -p data/brightville.db data/restored.db &&
 
 ## Automatic updates
 
-`scripts/nas-update.sh` (the same as family-hub's) backs up the database, pulls the images and, if there is a new one, keeps the old ones as `:previous`, restarts and waits until the backend is healthy (`logs/update.log`).
-A version that doesn't get healthy within 5 minutes is rolled back at once: the previous images and the database from just before the update come back. The run still fails, so the mail below tells you.
+`scripts/nas-update.sh` (adapted from family-hub's; `scripts/test-nas-update.sh` tests it with real containers of both backends) backs up the database, pulls the images and, if there is a new one, keeps the old ones as `:previous`, restarts and waits until the backend is healthy (`logs/update.log`).
+A version that doesn't get healthy within 5 minutes is rolled back at once, also between the Python and the Go backend: the previous images and the database from just before the update come back. A run that was cut off (a power cut) is finished or undone by the next one. The run still fails, so the mail below tells you.
 
 1. Copy `scripts/nas-update.sh` into `/volume1/docker/brightville` and make it executable:
    ```bash
@@ -124,6 +124,48 @@ scripts/deploy-nas.sh
 ```
 
 It shows how the NAS's `nas-update.sh` differs from the repository's, uploads it after you confirm, and runs the update. Add `--force` to restart even without a new version.
+
+## Trying the Go backend
+
+The Go backend (`backend-go/`) is a drop-in for the Python one: the same API, the same database file, the same `data/` folder. Nothing is converted, so you can switch to it and back; the folder keeps both backends' files as they are (`brightville.db` with its `-wal` and `-shm` files, which both use). It needs less memory (about 15 MB at rest, Python about 60 MB). It is published as `ghcr.io/frankandreas/brightville/backend-go:latest` next to `…/backend:latest` (Python), which stays the default.
+
+On the NAS, in this order. **Disable the scheduled task first** and enable it again at the end.
+
+1. Merge the branch and wait until CI on `main` is green: that publishes the `backend-go` image.
+2. On GitHub, **Packages → brightville/backend-go → Package settings → Change visibility → Public** (a new package is private, so `docker pull` would be denied).
+3. Copy the current `scripts/nas-update.sh` into `/volume1/docker/brightville` (`scripts/deploy-nas.sh` copies it too, but runs the update as well: that is for step 5). The old script can't back up or restore a database through the Go image, which has no Python.
+   ```bash
+   sudo chmod +x /volume1/docker/brightville/nas-update.sh
+   ```
+4. In `compose.yaml`, swap the test under the backend's `healthcheck` for this one, which fits both backends (the image line stays), and add the soft memory limit to the list under `environment`:
+   ```yaml
+         test: [ "CMD-SHELL", "brightville healthcheck 2>/dev/null || python3 -c 'import urllib.request; urllib.request.urlopen(\"http://localhost:8000/health\")' 2>/dev/null || exit 1" ]
+   ```
+   ```yaml
+         - GOMEMLIMIT=64MiB
+   ```
+   `mem_limit: 192m` stays. Run the script with `--force`, so that the containers are made again with the new lines (still Python): it should end with "Update complete, backend healthy".
+   ```bash
+   sudo /volume1/docker/brightville/nas-update.sh --force
+   ```
+5. Put the Go image in the `image` line of the `backend` part, and run the script again. **Never `docker compose up`** here: the script backs up the database through the Python backend that still runs, stops it, backs up once more, installs the Go one and waits for it; if it isn't healthy within 5 minutes, it puts Python and the database back by itself and ends with "rolled back to the previous version, which is healthy".
+   ```yaml
+       image: ghcr.io/frankandreas/brightville/backend-go:latest
+   ```
+   ```bash
+   sudo /volume1/docker/brightville/nas-update.sh     # "Update complete, backend healthy"
+   ```
+6. Enable the scheduled task again, and go through the checklist:
+   - [ ] Log in through the hub (at home and from outside).
+   - [ ] A visit with Stars: the Stars arrive, and the same on the second device.
+   - [ ] Buy something in a shop.
+   - [ ] Paint in Malen and see the painting in the gallery on another device.
+   - [ ] A parent's player page and the diary.
+   - [ ] A vocab list: open one, add a word.
+   - [ ] `sudo docker stats --no-stream brightville-backend`: the memory is well under the 192 MB limit.
+   - [ ] The next morning, `logs/update.log`: "Up to date" and no "FAILED".
+
+**The way back**: put the Python image line back (`image: ghcr.io/frankandreas/brightville/backend:latest`) and run `sudo /volume1/docker/brightville/nas-update.sh`. The database stays as it is, and the backup from just before the switch is in `db-backups/`. The script backs up through the Go backend that is still running (`brightville backup -`), and an unhealthy update in either direction is rolled back by it.
 
 ## Troubleshooting
 
