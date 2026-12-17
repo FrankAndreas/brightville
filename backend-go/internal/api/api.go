@@ -14,12 +14,20 @@ import (
 	"github.com/frankandreas/brightville/backend-go/internal/apierr"
 	"github.com/frankandreas/brightville/backend-go/internal/auth"
 	"github.com/frankandreas/brightville/backend-go/internal/config"
+	"github.com/frankandreas/brightville/backend-go/internal/dates"
 	"github.com/frankandreas/brightville/backend-go/internal/films"
 	"github.com/frankandreas/brightville/backend-go/internal/gallery"
+	"github.com/frankandreas/brightville/backend-go/internal/grammar"
+	"github.com/frankandreas/brightville/backend-go/internal/listen"
+	"github.com/frankandreas/brightville/backend-go/internal/reading"
 	"github.com/frankandreas/brightville/backend-go/internal/room"
+	"github.com/frankandreas/brightville/backend-go/internal/school"
 	"github.com/frankandreas/brightville/backend-go/internal/shared"
+	"github.com/frankandreas/brightville/backend-go/internal/speak"
 	"github.com/frankandreas/brightville/backend-go/internal/stickers"
+	"github.com/frankandreas/brightville/backend-go/internal/vocab"
 	"github.com/frankandreas/brightville/backend-go/internal/wardrobe"
+	"github.com/frankandreas/brightville/backend-go/internal/writing"
 )
 
 // Deps is what the handlers need. Its fields come with the parts that use them.
@@ -39,6 +47,14 @@ type server struct {
 	stickers *stickers.Stickers
 	gallery  *gallery.Gallery
 	films    *films.Films
+	writing  *writing.Writing
+	school   *school.School
+	vocab    *vocab.Vocab
+	listen   *listen.Listen
+	speak    *speak.Speak
+	grammar  *grammar.Grammar
+	reading  *reading.Reading
+	dates    *dates.Dates
 }
 
 // New returns the API handler, with everything main.py puts around the routes. It fails when ALLOWED_HOSTS has a name
@@ -57,6 +73,14 @@ func New(deps Deps) (http.Handler, error) {
 	s.stickers = &stickers.Stickers{DB: deps.DB, Data: deps.Shared, Wardrobe: s.wardrobe}
 	s.gallery = &gallery.Gallery{DB: deps.DB}
 	s.films = &films.Films{DB: deps.DB}
+	s.writing = &writing.Writing{DB: deps.DB}
+	s.school = &school.School{DB: deps.DB, Ladders: deps.Shared.Ladders}
+	s.vocab = &vocab.Vocab{DB: deps.DB, Boxes: deps.Shared.Boxes}
+	s.listen = &listen.Listen{DB: deps.DB}
+	s.speak = &speak.Speak{DB: deps.DB}
+	s.grammar = &grammar.Grammar{DB: deps.DB}
+	s.reading = &reading.Reading{DB: deps.DB}
+	s.dates = &dates.Dates{DB: deps.DB}
 	s.api.UseMiddleware(keepRequest, s.onlyKnownKeys)
 	s.registerHealth()
 	s.registerLogin()
@@ -64,7 +88,14 @@ func New(deps Deps) (http.Handler, error) {
 	s.registerPlayers()
 	s.registerShops()
 	s.registerGallery()
+	s.registerLessons()
 	return edge(unrouted(mux), config.AllowedHosts())
+}
+
+func init() {
+	// A key that differs from a property's name only in case is another key, as it is for Pydantic: Huma would take it for the
+	// property (and refuse nothing in a body that takes no other keys)
+	huma.ValidateStrictCasing = true
 }
 
 func newConfig() huma.Config {

@@ -90,3 +90,19 @@ func TestChangesKeepTheOrderOfTheRequest(t *testing.T) {
 		t.Error("a number is neither an id nor null")
 	}
 }
+
+func TestDumpsAreJSONDumpsOfAList(t *testing.T) {
+	if got := pyjson.DumpsBools(nil); got != "[]" {
+		t.Errorf("none: %s", got)
+	}
+	if got := pyjson.DumpsBools([]bool{true, false, true}); got != "[true, false, true]" {
+		t.Errorf("bools: %s", got)
+	}
+	if got := pyjson.DumpsStrings([]string{}); got != "[]" {
+		t.Errorf("no strings: %s", got)
+	}
+	// json.dumps(["a", "é", "\"q\\", "😀"])
+	if got := pyjson.DumpsStrings([]string{"a", "é", "\"q\\", "😀"}); got != `["a", "\u00e9", "\"q\\", "\ud83d\ude00"]` {
+		t.Errorf("strings: %s", got)
+	}
+}

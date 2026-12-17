@@ -218,3 +218,35 @@ func (c *Changes) UnmarshalJSON(body []byte) error {
 	}
 	return nil
 }
+
+// DumpsBools is json.dumps(list of bools): "[true, false]", what the lessons store.
+func DumpsBools(list []bool) string {
+	var out strings.Builder
+	out.WriteByte('[')
+	for i, b := range list {
+		if i > 0 {
+			out.WriteString(", ")
+		}
+		if b {
+			out.WriteString("true")
+		} else {
+			out.WriteString("false")
+		}
+	}
+	out.WriteByte(']')
+	return out.String()
+}
+
+// DumpsStrings is json.dumps(list of str): `["a", "\u00e4"]`.
+func DumpsStrings(list []string) string {
+	var out strings.Builder
+	out.WriteByte('[')
+	for i, s := range list {
+		if i > 0 {
+			out.WriteString(", ")
+		}
+		out.WriteString(Quote(s))
+	}
+	out.WriteByte(']')
+	return out.String()
+}

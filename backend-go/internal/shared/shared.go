@@ -88,9 +88,13 @@ type Data struct {
 	Stickers  []Sticker
 	Outfits   []Outfit
 	Furniture []Piece
+	// Ladders are the School's, in the file's order (ladders.json)
+	Ladders []Ladder
+	// Boxes is the vocabulary trainer's table (vocab/boxes.json)
+	Boxes Boxes
 }
 
-// Load reads the four files of dir.
+// Load reads the files of dir.
 func Load(dir string) (*Data, error) {
 	data := &Data{}
 	var err error
@@ -104,6 +108,12 @@ func Load(dir string) (*Data, error) {
 		return nil, err
 	}
 	if data.Furniture, err = loadFurniture(filepath.Join(dir, "furniture.json")); err != nil {
+		return nil, err
+	}
+	if data.Ladders, err = loadLadders(filepath.Join(dir, "ladders.json")); err != nil {
+		return nil, err
+	}
+	if data.Boxes, err = loadBoxes(filepath.Join(dir, "vocab", "boxes.json")); err != nil {
 		return nil, err
 	}
 	return data, nil

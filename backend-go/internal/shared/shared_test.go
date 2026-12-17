@@ -162,10 +162,20 @@ func TestAMissingOrBrokenFileRefusesTheStart(t *testing.T) {
 				[]byte(`[{"id": "a", "emoji": "x", "name": "n", "for": "f", "rule": {"visits": 3}}]`), 0o644)
 		},
 		"not a list": func(dir string) { os.WriteFile(filepath.Join(dir, "furniture.json"), []byte(`{}`), 0o644) },
+		"a ladder without a window": func(dir string) {
+			os.WriteFile(filepath.Join(dir, "ladders.json"), []byte(`[{"id": "zaehlen", "misses": 1}]`), 0o644)
+		},
+		"no boxes": func(dir string) { os.Remove(filepath.Join(dir, "vocab", "boxes.json")) },
+		"days short of the last box": func(dir string) {
+			os.WriteFile(filepath.Join(dir, "vocab", "boxes.json"), []byte(`{"days": [1, 2], "maxBox": 5}`), 0o644)
+		},
 	} {
 		t.Run(name, func(t *testing.T) {
 			dir := t.TempDir()
-			for _, file := range []string{"buildings", "stickers", "outfits", "furniture"} {
+			if err := os.Mkdir(filepath.Join(dir, "vocab"), 0o755); err != nil {
+				t.Fatal(err)
+			}
+			for _, file := range []string{"buildings", "stickers", "outfits", "furniture", "ladders", "vocab/boxes"} {
 				raw, err := os.ReadFile(filepath.Join(source, file+".json"))
 				if err != nil {
 					t.Fatal(err)
@@ -186,6 +196,12 @@ func TestTheFilesOfTheSharedFolderAreRead(t *testing.T) {
 	data := load(t)
 	if len(data.Buildings) != 23 || len(data.Outfits) != 30 || len(data.Furniture) != 18 {
 		t.Errorf("%d buildings, %d outfits, %d pieces", len(data.Buildings), len(data.Outfits), len(data.Furniture))
+	}
+	if len(data.Ladders) != 7 || data.Ladders[0] != (shared.Ladder{ID: "zaehlen", Window: 6, Misses: 1}) {
+		t.Errorf("ladders %+v", data.Ladders)
+	}
+	if data.Boxes.MaxBox != 5 || len(data.Boxes.Days) != 6 || data.Boxes.Days[5] != 32 {
+		t.Errorf("boxes %+v", data.Boxes)
 	}
 	trommel := data.Buildings["trommelhaus"]
 	if !trommel.Oberstufe || *trommel.OberstufeMaxStars != 15 || *trommel.OberstufeMinSecondsPerStar != 2 ||

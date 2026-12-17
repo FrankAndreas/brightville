@@ -393,3 +393,26 @@ func TestTheMigrationNeverGivesADeletedFilmIdAgain(t *testing.T) {
 		t.Errorf("the new film has id %d, want 6", id)
 	}
 }
+
+// tests/test_writing.py: test_migration_keeps_existing_write_keys_for_their_time
+func TestMigrationKeepsExistingWriteKeysForTheirTime(t *testing.T) {
+	dir := t.TempDir()
+	t.Setenv("DATA_DIR", dir)
+	t.Setenv("DATABASE_URL", "")
+	old := older(t, dir, 9, 9)
+	if _, err := old.Exec("PRAGMA user_version = 9"); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := old.Exec("INSERT INTO writing_keys (person_id, key) VALUES (2, 'before')"); err != nil {
+		t.Fatal(err)
+	}
+	old.Close()
+	conn := connect(t)
+	var day string
+	if err := conn.QueryRow("SELECT day FROM writing_keys WHERE key = 'before'").Scan(&day); err != nil {
+		t.Fatal(err)
+	}
+	if day == "" {
+		t.Error("the key has no day")
+	}
+}
