@@ -170,3 +170,53 @@ func TestAChangeIsFinishedWhenTheClientHangsUp(t *testing.T) {
 	mia.Get("/api/wardrobe").EqualJSON(`{"look": {"body": "#4f8fe8", "hair": "buns", "hairColor": "#6b3b1f", "glasses": "round"},
 		"worn": {}, "owned": [{"id": "schal", "how": "bought", "got_at": "2026-11-12T10:00:00+01:00"}], "bought_today": true}`)
 }
+
+// Pydantic's extra="forbid" knows no case folding: "Body" is another key than "body".
+func TestTheLookRefusesAKeyThatDiffersOnlyInCase(t *testing.T) {
+	mia := apitest.New(t).As("Mia")
+	req := rawRequest(t, "PUT", "/api/look",
+		`{"look": {"Body": "#4f8fe8", "hair": "buns", "hairColor": "#6b3b1f", "glasses": "round"}}`, mia)
+	assertStatus(t, mia.Send(req), 422)
+}
+
+// Pydantic takes null only where the type is Optional: of the bodies of the first routes that is the rules' stars, level and
+// play_minutes, and nowhere else.
+func TestNullIsOnlyTakenWhereTheModelIsOptional(t *testing.T) {
+	w := apitest.New(t)
+	papa, mia := w.As("Papa"), w.As("Mia")
+	for body, want := range map[string]int{
+		`{"daily_goal": null, "play_minutes": null}`:                422,
+		`{"daily_goal": 2, "play_minutes": null, "stars": null}`:    200,
+		`{"daily_goal": 2, "play_minutes": null, "level": null}`:    200,
+		`{"daily_goal": 2, "play_minutes": null, "stars": 5}`:       200,
+		`{"daily_goal": 2, "play_minutes": null, "level": "other"}`: 422,
+		`{"daily_goal": 2, "play_minutes": null, "stars": "5"}`:     422,
+	} {
+		if got := papa.Send(rawRequest(t, "PUT", "/api/players/2", body, papa)).Status; got != want {
+			t.Errorf("%s: %d, want %d", body, got, want)
+		}
+	}
+	for _, c := range []struct{ path, body string }{
+		{"/api/visits", `{"building": "school", "stars": null, "key": "a"}`},
+		{"/api/visits", `{"building": null, "stars": 1, "key": "a"}`},
+		{"/api/visits", `{"building": "school", "stars": 1, "key": null}`},
+		{"/api/plays", `{"building": "arcade", "key": null}`},
+		{"/api/playtime", `{"seconds": null}`},
+		{"/api/stickers/seen", `{"ids": null}`},
+		{"/api/stickers/seen", `{"ids": [null]}`},
+		{"/api/shop/buy", `{"item": null, "key": "a"}`},
+		{"/api/moebel/buy", `{"item": "kaktus", "key": null}`},
+		{"/api/look", `{"look": null}`},
+		{"/api/worn", `{"worn": null}`},
+		{"/api/room/placed", `{"placed": null}`},
+	} {
+		if got := mia.Send(rawRequest(t, "POST", c.path, c.body, mia)).Status; got != 422 {
+			if c.path == "/api/look" || c.path == "/api/worn" || c.path == "/api/room/placed" {
+				got = mia.Send(rawRequest(t, "PUT", c.path, c.body, mia)).Status
+			}
+			if got != 422 {
+				t.Errorf("%s %s: %d, want 422", c.path, c.body, got)
+			}
+		}
+	}
+}
