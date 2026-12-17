@@ -29,6 +29,10 @@ COPY shared /srv/shared
 WORKDIR /srv/backend
 USER appuser
 
+# glibc opens an arena per thread and keeps what a large upload used there; two are enough for one SQLite connection
+# (memory after two 6 MiB paintings: 43 MiB with trimming alone, 20 MiB with this)
+ENV MALLOC_ARENA_MAX=2
+
 EXPOSE 8000
 
 # No HEALTHCHECK here: compose decides ("brightville healthcheck" answers it, over HTTP, without Python)

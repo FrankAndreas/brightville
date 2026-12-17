@@ -24,7 +24,7 @@ cleanup() {
 trap cleanup EXIT
 trap 'exit 130' INT TERM
 
-if [ -z "${PYTHON_IMAGE:-}" ]; then
+if [ -z "${PYTHON_IMAGE:-}" ] && [ -z "${ONLY_GO:-}" ]; then
     PYTHON_IMAGE="brightville-backend:$name"
     built+=("$PYTHON_IMAGE")
     docker build -q -f "$root/backend/Dockerfile" -t "$PYTHON_IMAGE" "$root" >/dev/null
@@ -75,6 +75,8 @@ measure() {  # <title> <image> <option>...
     cgroup_peak
     sleep 30
     memory "30 s later"
+    if [ -n "${SMAPS:-}" ]; then grep -E "^(Rss|Anonymous|Pss)" "/proc/$pid/smaps_rollup" | sed 's/^/  /'; fi
+    if [ -n "${GO_LOGS:-}" ]; then docker logs "$name" 2>&1 | tail -n "$GO_LOGS" | sed "s/^/  log: /"; fi
     if [ "$(docker inspect -f '{{.State.OOMKilled}}' "$name")" != false ]; then echo "  OOM KILLED" >&2; fi
     docker rm -f "$name" >/dev/null
     rm -rf "$tmp/data"
@@ -157,5 +159,8 @@ else:
     uploads(int(sys.argv[3]))
 PY
 
-measure "Python (uvicorn), limit 192m" "$PYTHON_IMAGE"
-measure "Go, GOMEMLIMIT=64MiB, limit 192m" "$GO_IMAGE" -e GOMEMLIMIT=64MiB
+if [ -z "${ONLY_GO:-}" ]; then measure "Python (uvicorn), limit 192m" "$PYTHON_IMAGE"; fi
+# GO_ENV: more environment for the Go container, e.g. "MALLOC_ARENA_MAX=2" (several: separated by spaces)
+go_options=(-e GOMEMLIMIT=64MiB)
+for setting in ${GO_ENV:-}; do go_options+=(-e "$setting"); done
+measure "Go, GOMEMLIMIT=64MiB, limit 192m ${GO_ENV:-}" "$GO_IMAGE" "${go_options[@]}"

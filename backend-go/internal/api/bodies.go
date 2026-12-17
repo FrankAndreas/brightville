@@ -116,7 +116,8 @@ func keepKnown(registry huma.Registry, schema *huma.Schema, value json.RawMessag
 		if !ok {
 			return value
 		}
-		out := []byte{'{'}
+		// As long as the body: one allocation, not the doubling copies of a 9 MiB string
+		out := append(make([]byte, 0, len(value)+2), '{')
 		others, _ := schema.AdditionalProperties.(*huma.Schema)
 		keepAll := schema.Extensions[refuseUnknown] == true
 		for _, member := range members {
