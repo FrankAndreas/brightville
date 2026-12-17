@@ -1,0 +1,10 @@
+version: "2"
+sql:
+  - engine: sqlite
+    # The migration steps the database runs (internal/db/migrations), in order: sqlc reads them as the schema
+    schema: internal/db/migrations
+    queries: internal/db/queries
+    gen:
+      go:
+        package: q
+        out: internal/db/q

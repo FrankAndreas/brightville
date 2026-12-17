@@ -10,6 +10,8 @@
 
 services:
   backend:
+    # Python. The Go backend is ghcr.io/frankandreas/brightville/backend-go:latest (docs/deploy-nas.md, "Trying the Go
+    # backend"); the same database and data folder serve either
     image: ghcr.io/frankandreas/brightville/backend:latest
     build:
       context: .
@@ -20,6 +22,8 @@ services:
       - ./data:/srv/backend/data      # SQLite database
     environment:
       - DATABASE_URL=sqlite:///./data/brightville.db
+      # The Go backend's soft memory limit (Python ignores it); mem_limit below is the hard one
+      - GOMEMLIMIT=64MiB
       # The family hub (FrankAndreas/family-hub): how this backend reaches it (e.g. http://<NAS_IP>:8086), where
       # browsers log in and out (https://home.local.<domain>), and this app's key: the hub tile's App-Schlüssel must
       # be the same. Without HUB_URL nobody gets in (the page shows a sleeping cloud, the log says why)
@@ -39,7 +43,8 @@ services:
     mem_limit: 192m
     restart: unless-stopped
     healthcheck:
-      test: [ "CMD-SHELL", "python3 -c 'import urllib.request; urllib.request.urlopen(\"http://localhost:8000/health\")' || exit 1" ]
+      # Fits both backends: the Go one answers "brightville healthcheck", the Python one has python3 instead
+      test: [ "CMD-SHELL", "brightville healthcheck 2>/dev/null || python3 -c 'import urllib.request; urllib.request.urlopen(\"http://localhost:8000/health\")' 2>/dev/null || exit 1" ]
       interval: 30s
       timeout: 10s
       retries: 3

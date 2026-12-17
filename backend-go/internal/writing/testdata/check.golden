@@ -1,0 +1,10570 @@
+9	empty
+a	empty
+b	empty
+c	empty
+d	empty
+1c	empty
+1d	empty
+1e	empty
+1f	empty
+20	empty
+30	ok:0
+31	ok:1
+32	ok:2
+33	ok:3
+34	ok:4
+35	ok:5
+36	ok:6
+37	ok:7
+38	ok:8
+39	ok:9
+41	ok:A
+42	ok:B
+43	ok:C
+44	ok:D
+45	ok:E
+46	ok:F
+47	ok:G
+48	ok:H
+49	ok:I
+4a	ok:J
+4b	ok:K
+4c	ok:L
+4d	ok:M
+4e	ok:N
+4f	ok:O
+50	ok:P
+51	ok:Q
+52	ok:R
+53	ok:S
+54	ok:T
+55	ok:U
+56	ok:V
+57	ok:W
+58	ok:X
+59	ok:Y
+5a	ok:Z
+61	ok:A
+62	ok:B
+63	ok:C
+64	ok:D
+65	ok:E
+66	ok:F
+67	ok:G
+68	ok:H
+69	ok:I
+6a	ok:J
+6b	ok:K
+6c	ok:L
+6d	ok:M
+6e	ok:N
+6f	ok:O
+70	ok:P
+71	ok:Q
+72	ok:R
+73	ok:S
+74	ok:T
+75	ok:U
+76	ok:V
+77	ok:W
+78	ok:X
+79	ok:Y
+7a	ok:Z
+85	empty
+a0	empty
+aa	ok:A
+b2	ok:2
+b3	ok:3
+b9	ok:1
+ba	ok:O
+c4	ok:Ä
+d6	ok:Ö
+dc	ok:Ü
+e4	ok:Ä
+f6	ok:Ö
+fc	ok:Ü
+131	ok:I
+132	ok:IJ
+133	ok:IJ
+17f	ok:S
+1c7	ok:LJ
+1c8	ok:LJ
+1c9	ok:LJ
+1ca	ok:NJ
+1cb	ok:NJ
+1cc	ok:NJ
+1f1	ok:DZ
+1f2	ok:DZ
+1f3	ok:DZ
+2b0	ok:H
+2b2	ok:J
+2b3	ok:R
+2b7	ok:W
+2b8	ok:Y
+2e1	ok:L
+2e2	ok:S
+2e3	ok:X
+1680	empty
+1d2c	ok:A
+1d2e	ok:B
+1d30	ok:D
+1d31	ok:E
+1d33	ok:G
+1d34	ok:H
+1d35	ok:I
+1d36	ok:J
+1d37	ok:K
+1d38	ok:L
+1d39	ok:M
+1d3a	ok:N
+1d3c	ok:O
+1d3e	ok:P
+1d3f	ok:R
+1d40	ok:T
+1d41	ok:U
+1d42	ok:W
+1d43	ok:A
+1d47	ok:B
+1d48	ok:D
+1d49	ok:E
+1d4d	ok:G
+1d4f	ok:K
+1d50	ok:M
+1d52	ok:O
+1d56	ok:P
+1d57	ok:T
+1d58	ok:U
+1d5b	ok:V
+1d62	ok:I
+1d63	ok:R
+1d64	ok:U
+1d65	ok:V
+1d9c	ok:C
+1da0	ok:F
+1dbb	ok:Z
+2000	empty
+2001	empty
+2002	empty
+2003	empty
+2004	empty
+2005	empty
+2006	empty
+2007	empty
+2008	empty
+2009	empty
+200a	empty
+2028	empty
+2029	empty
+202f	empty
+205f	empty
+2070	ok:0
+2071	ok:I
+2074	ok:4
+2075	ok:5
+2076	ok:6
+2077	ok:7
+2078	ok:8
+2079	ok:9
+207f	ok:N
+2080	ok:0
+2081	ok:1
+2082	ok:2
+2083	ok:3
+2084	ok:4
+2085	ok:5
+2086	ok:6
+2087	ok:7
+2088	ok:8
+2089	ok:9
+2090	ok:A
+2091	ok:E
+2092	ok:O
+2093	ok:X
+2095	ok:H
+2096	ok:K
+2097	ok:L
+2098	ok:M
+2099	ok:N
+209a	ok:P
+209b	ok:S
+209c	ok:T
+20a8	ok:RS
+2102	ok:C
+210a	ok:G
+210b	ok:H
+210c	ok:H
+210d	ok:H
+210e	ok:H
+2110	ok:I
+2111	ok:I
+2112	ok:L
+2113	ok:L
+2115	ok:N
+2116	ok:NO
+2119	ok:P
+211a	ok:Q
+211b	ok:R
+211c	ok:R
+211d	ok:R
+2120	ok:SM
+2121	ok:TEL
+2122	ok:TM
+2124	ok:Z
+2128	ok:Z
+212a	ok:K
+212c	ok:B
+212d	ok:C
+212f	ok:E
+2130	ok:E
+2131	ok:F
+2133	ok:M
+2134	ok:O
+2139	ok:I
+213b	ok:FAX
+2145	ok:D
+2146	ok:D
+2147	ok:E
+2148	ok:I
+2149	ok:J
+2160	ok:I
+2161	ok:II
+2162	ok:III
+2163	ok:IV
+2164	ok:V
+2165	ok:VI
+2166	ok:VII
+2167	ok:VIII
+2168	ok:IX
+2169	ok:X
+216a	ok:XI
+216b	ok:XII
+216c	ok:L
+216d	ok:C
+216e	ok:D
+216f	ok:M
+2170	ok:I
+2171	ok:II
+2172	ok:III
+2173	ok:IV
+2174	ok:V
+2175	ok:VI
+2176	ok:VII
+2177	ok:VIII
+2178	ok:IX
+2179	ok:X
+217a	ok:XI
+217b	ok:XII
+217c	ok:L
+217d	ok:C
+217e	ok:D
+217f	ok:M
+2460	ok:1
+2461	ok:2
+2462	ok:3
+2463	ok:4
+2464	ok:5
+2465	ok:6
+2466	ok:7
+2467	ok:8
+2468	ok:9
+2469	ok:10
+246a	ok:11
+246b	ok:12
+246c	ok:13
+246d	ok:14
+246e	ok:15
+246f	ok:16
+2470	ok:17
+2471	ok:18
+2472	ok:19
+2473	ok:20
+24b6	ok:A
+24b7	ok:B
+24b8	ok:C
+24b9	ok:D
+24ba	ok:E
+24bb	ok:F
+24bc	ok:G
+24bd	ok:H
+24be	ok:I
+24bf	ok:J
+24c0	ok:K
+24c1	ok:L
+24c2	ok:M
+24c3	ok:N
+24c4	ok:O
+24c5	ok:P
+24c6	ok:Q
+24c7	ok:R
+24c8	ok:S
+24c9	ok:T
+24ca	ok:U
+24cb	ok:V
+24cc	ok:W
+24cd	ok:X
+24ce	ok:Y
+24cf	ok:Z
+24d0	ok:A
+24d1	ok:B
+24d2	ok:C
+24d3	ok:D
+24d4	ok:E
+24d5	ok:F
+24d6	ok:G
+24d7	ok:H
+24d8	ok:I
+24d9	ok:J
+24da	ok:K
+24db	ok:L
+24dc	ok:M
+24dd	ok:N
+24de	ok:O
+24df	ok:P
+24e0	ok:Q
+24e1	ok:R
+24e2	ok:S
+24e3	ok:T
+24e4	ok:U
+24e5	ok:V
+24e6	ok:W
+24e7	ok:X
+24e8	ok:Y
+24e9	ok:Z
+24ea	ok:0
+2c7c	ok:J
+2c7d	ok:V
+3000	empty
+3250	ok:PTE
+3251	ok:21
+3252	ok:22
+3253	ok:23
+3254	ok:24
+3255	ok:25
+3256	ok:26
+3257	ok:27
+3258	ok:28
+3259	ok:29
+325a	ok:30
+325b	ok:31
+325c	ok:32
+325d	ok:33
+325e	ok:34
+325f	ok:35
+32b1	ok:36
+32b2	ok:37
+32b3	ok:38
+32b4	ok:39
+32b5	ok:40
+32b6	ok:41
+32b7	ok:42
+32b8	ok:43
+32b9	ok:44
+32ba	ok:45
+32bb	ok:46
+32bc	ok:47
+32bd	ok:48
+32be	ok:49
+32bf	ok:50
+32cc	ok:HG
+32cd	ok:ERG
+32ce	ok:EV
+32cf	ok:LTD
+3371	ok:HPA
+3372	ok:DA
+3373	ok:AU
+3374	ok:BAR
+3375	ok:OV
+3376	ok:PC
+3377	ok:DM
+3378	ok:DM2
+3379	ok:DM3
+337a	ok:IU
+3380	ok:PA
+3381	ok:NA
+3383	ok:MA
+3384	ok:KA
+3385	ok:KB
+3386	ok:MB
+3387	ok:GB
+3388	ok:CAL
+3389	ok:KCAL
+338a	ok:PF
+338b	ok:NF
+338e	ok:MG
+338f	ok:KG
+3390	ok:HZ
+3391	ok:KHZ
+3392	ok:MHZ
+3393	ok:GHZ
+3394	ok:THZ
+3396	ok:ML
+3397	ok:DL
+3398	ok:KL
+3399	ok:FM
+339a	ok:NM
+339c	ok:MM
+339d	ok:CM
+339e	ok:KM
+339f	ok:MM2
+33a0	ok:CM2
+33a1	ok:M2
+33a2	ok:KM2
+33a3	ok:MM3
+33a4	ok:CM3
+33a5	ok:M3
+33a6	ok:KM3
+33a9	ok:PA
+33aa	ok:KPA
+33ab	ok:MPA
+33ac	ok:GPA
+33ad	ok:RAD
+33b0	ok:PS
+33b1	ok:NS
+33b3	ok:MS
+33b4	ok:PV
+33b5	ok:NV
+33b7	ok:MV
+33b8	ok:KV
+33b9	ok:MV
+33ba	ok:PW
+33bb	ok:NW
+33bd	ok:MW
+33be	ok:KW
+33bf	ok:MW
+33c3	ok:BQ
+33c4	ok:CC
+33c5	ok:CD
+33c8	ok:DB
+33c9	ok:GY
+33ca	ok:HA
+33cb	ok:HP
+33cc	ok:IN
+33cd	ok:KK
+33ce	ok:KM
+33cf	ok:KT
+33d0	ok:LM
+33d1	ok:LN
+33d2	ok:LOG
+33d3	ok:LX
+33d4	ok:MB
+33d5	ok:MIL
+33d6	ok:MOL
+33d7	ok:PH
+33d9	ok:PPM
+33da	ok:PR
+33db	ok:SR
+33dc	ok:SV
+33dd	ok:WB
+33ff	ok:GAL
+a7f2	ok:C
+a7f3	ok:F
+a7f4	ok:Q
+fb00	ok:FF
+fb01	ok:FI
+fb02	ok:FL
+fb03	ok:FFI
+fb04	ok:FFL
+fb05	ok:ST
+fb06	ok:ST
+ff10	ok:0
+ff11	ok:1
+ff12	ok:2
+ff13	ok:3
+ff14	ok:4
+ff15	ok:5
+ff16	ok:6
+ff17	ok:7
+ff18	ok:8
+ff19	ok:9
+ff21	ok:A
+ff22	ok:B
+ff23	ok:C
+ff24	ok:D
+ff25	ok:E
+ff26	ok:F
+ff27	ok:G
+ff28	ok:H
+ff29	ok:I
+ff2a	ok:J
+ff2b	ok:K
+ff2c	ok:L
+ff2d	ok:M
+ff2e	ok:N
+ff2f	ok:O
+ff30	ok:P
+ff31	ok:Q
+ff32	ok:R
+ff33	ok:S
+ff34	ok:T
+ff35	ok:U
+ff36	ok:V
+ff37	ok:W
+ff38	ok:X
+ff39	ok:Y
+ff3a	ok:Z
+ff41	ok:A
+ff42	ok:B
+ff43	ok:C
+ff44	ok:D
+ff45	ok:E
+ff46	ok:F
+ff47	ok:G
+ff48	ok:H
+ff49	ok:I
+ff4a	ok:J
+ff4b	ok:K
+ff4c	ok:L
+ff4d	ok:M
+ff4e	ok:N
+ff4f	ok:O
+ff50	ok:P
+ff51	ok:Q
+ff52	ok:R
+ff53	ok:S
+ff54	ok:T
+ff55	ok:U
+ff56	ok:V
+ff57	ok:W
+ff58	ok:X
+ff59	ok:Y
+ff5a	ok:Z
+107a5	ok:Q
+1ccd6	ok:A
+1ccd7	ok:B
+1ccd8	ok:C
+1ccd9	ok:D
+1ccda	ok:E
+1ccdb	ok:F
+1ccdc	ok:G
+1ccdd	ok:H
+1ccde	ok:I
+1ccdf	ok:J
+1cce0	ok:K
+1cce1	ok:L
+1cce2	ok:M
+1cce3	ok:N
+1cce4	ok:O
+1cce5	ok:P
+1cce6	ok:Q
+1cce7	ok:R
+1cce8	ok:S
+1cce9	ok:T
+1ccea	ok:U
+1cceb	ok:V
+1ccec	ok:W
+1cced	ok:X
+1ccee	ok:Y
+1ccef	ok:Z
+1ccf0	ok:0
+1ccf1	ok:1
+1ccf2	ok:2
+1ccf3	ok:3
+1ccf4	ok:4
+1ccf5	ok:5
+1ccf6	ok:6
+1ccf7	ok:7
+1ccf8	ok:8
+1ccf9	ok:9
+1d400	ok:A
+1d401	ok:B
+1d402	ok:C
+1d403	ok:D
+1d404	ok:E
+1d405	ok:F
+1d406	ok:G
+1d407	ok:H
+1d408	ok:I
+1d409	ok:J
+1d40a	ok:K
+1d40b	ok:L
+1d40c	ok:M
+1d40d	ok:N
+1d40e	ok:O
+1d40f	ok:P
+1d410	ok:Q
+1d411	ok:R
+1d412	ok:S
+1d413	ok:T
+1d414	ok:U
+1d415	ok:V
+1d416	ok:W
+1d417	ok:X
+1d418	ok:Y
+1d419	ok:Z
+1d41a	ok:A
+1d41b	ok:B
+1d41c	ok:C
+1d41d	ok:D
+1d41e	ok:E
+1d41f	ok:F
+1d420	ok:G
+1d421	ok:H
+1d422	ok:I
+1d423	ok:J
+1d424	ok:K
+1d425	ok:L
+1d426	ok:M
+1d427	ok:N
+1d428	ok:O
+1d429	ok:P
+1d42a	ok:Q
+1d42b	ok:R
+1d42c	ok:S
+1d42d	ok:T
+1d42e	ok:U
+1d42f	ok:V
+1d430	ok:W
+1d431	ok:X
+1d432	ok:Y
+1d433	ok:Z
+1d434	ok:A
+1d435	ok:B
+1d436	ok:C
+1d437	ok:D
+1d438	ok:E
+1d439	ok:F
+1d43a	ok:G
+1d43b	ok:H
+1d43c	ok:I
+1d43d	ok:J
+1d43e	ok:K
+1d43f	ok:L
+1d440	ok:M
+1d441	ok:N
+1d442	ok:O
+1d443	ok:P
+1d444	ok:Q
+1d445	ok:R
+1d446	ok:S
+1d447	ok:T
+1d448	ok:U
+1d449	ok:V
+1d44a	ok:W
+1d44b	ok:X
+1d44c	ok:Y
+1d44d	ok:Z
+1d44e	ok:A
+1d44f	ok:B
+1d450	ok:C
+1d451	ok:D
+1d452	ok:E
+1d453	ok:F
+1d454	ok:G
+1d456	ok:I
+1d457	ok:J
+1d458	ok:K
+1d459	ok:L
+1d45a	ok:M
+1d45b	ok:N
+1d45c	ok:O
+1d45d	ok:P
+1d45e	ok:Q
+1d45f	ok:R
+1d460	ok:S
+1d461	ok:T
+1d462	ok:U
+1d463	ok:V
+1d464	ok:W
+1d465	ok:X
+1d466	ok:Y
+1d467	ok:Z
+1d468	ok:A
+1d469	ok:B
+1d46a	ok:C
+1d46b	ok:D
+1d46c	ok:E
+1d46d	ok:F
+1d46e	ok:G
+1d46f	ok:H
+1d470	ok:I
+1d471	ok:J
+1d472	ok:K
+1d473	ok:L
+1d474	ok:M
+1d475	ok:N
+1d476	ok:O
+1d477	ok:P
+1d478	ok:Q
+1d479	ok:R
+1d47a	ok:S
+1d47b	ok:T
+1d47c	ok:U
+1d47d	ok:V
+1d47e	ok:W
+1d47f	ok:X
+1d480	ok:Y
+1d481	ok:Z
+1d482	ok:A
+1d483	ok:B
+1d484	ok:C
+1d485	ok:D
+1d486	ok:E
+1d487	ok:F
+1d488	ok:G
+1d489	ok:H
+1d48a	ok:I
+1d48b	ok:J
+1d48c	ok:K
+1d48d	ok:L
+1d48e	ok:M
+1d48f	ok:N
+1d490	ok:O
+1d491	ok:P
+1d492	ok:Q
+1d493	ok:R
+1d494	ok:S
+1d495	ok:T
+1d496	ok:U
+1d497	ok:V
+1d498	ok:W
+1d499	ok:X
+1d49a	ok:Y
+1d49b	ok:Z
+1d49c	ok:A
+1d49e	ok:C
+1d49f	ok:D
+1d4a2	ok:G
+1d4a5	ok:J
+1d4a6	ok:K
+1d4a9	ok:N
+1d4aa	ok:O
+1d4ab	ok:P
+1d4ac	ok:Q
+1d4ae	ok:S
+1d4af	ok:T
+1d4b0	ok:U
+1d4b1	ok:V
+1d4b2	ok:W
+1d4b3	ok:X
+1d4b4	ok:Y
+1d4b5	ok:Z
+1d4b6	ok:A
+1d4b7	ok:B
+1d4b8	ok:C
+1d4b9	ok:D
+1d4bb	ok:F
+1d4bd	ok:H
+1d4be	ok:I
+1d4bf	ok:J
+1d4c0	ok:K
+1d4c1	ok:L
+1d4c2	ok:M
+1d4c3	ok:N
+1d4c5	ok:P
+1d4c6	ok:Q
+1d4c7	ok:R
+1d4c8	ok:S
+1d4c9	ok:T
+1d4ca	ok:U
+1d4cb	ok:V
+1d4cc	ok:W
+1d4cd	ok:X
+1d4ce	ok:Y
+1d4cf	ok:Z
+1d4d0	ok:A
+1d4d1	ok:B
+1d4d2	ok:C
+1d4d3	ok:D
+1d4d4	ok:E
+1d4d5	ok:F
+1d4d6	ok:G
+1d4d7	ok:H
+1d4d8	ok:I
+1d4d9	ok:J
+1d4da	ok:K
+1d4db	ok:L
+1d4dc	ok:M
+1d4dd	ok:N
+1d4de	ok:O
+1d4df	ok:P
+1d4e0	ok:Q
+1d4e1	ok:R
+1d4e2	ok:S
+1d4e3	ok:T
+1d4e4	ok:U
+1d4e5	ok:V
+1d4e6	ok:W
+1d4e7	ok:X
+1d4e8	ok:Y
+1d4e9	ok:Z
+1d4ea	ok:A
+1d4eb	ok:B
+1d4ec	ok:C
+1d4ed	ok:D
+1d4ee	ok:E
+1d4ef	ok:F
+1d4f0	ok:G
+1d4f1	ok:H
+1d4f2	ok:I
+1d4f3	ok:J
+1d4f4	ok:K
+1d4f5	ok:L
+1d4f6	ok:M
+1d4f7	ok:N
+1d4f8	ok:O
+1d4f9	ok:P
+1d4fa	ok:Q
+1d4fb	ok:R
+1d4fc	ok:S
+1d4fd	ok:T
+1d4fe	ok:U
+1d4ff	ok:V
+1d500	ok:W
+1d501	ok:X
+1d502	ok:Y
+1d503	ok:Z
+1d504	ok:A
+1d505	ok:B
+1d507	ok:D
+1d508	ok:E
+1d509	ok:F
+1d50a	ok:G
+1d50d	ok:J
+1d50e	ok:K
+1d50f	ok:L
+1d510	ok:M
+1d511	ok:N
+1d512	ok:O
+1d513	ok:P
+1d514	ok:Q
+1d516	ok:S
+1d517	ok:T
+1d518	ok:U
+1d519	ok:V
+1d51a	ok:W
+1d51b	ok:X
+1d51c	ok:Y
+1d51e	ok:A
+1d51f	ok:B
+1d520	ok:C
+1d521	ok:D
+1d522	ok:E
+1d523	ok:F
+1d524	ok:G
+1d525	ok:H
+1d526	ok:I
+1d527	ok:J
+1d528	ok:K
+1d529	ok:L
+1d52a	ok:M
+1d52b	ok:N
+1d52c	ok:O
+1d52d	ok:P
+1d52e	ok:Q
+1d52f	ok:R
+1d530	ok:S
+1d531	ok:T
+1d532	ok:U
+1d533	ok:V
+1d534	ok:W
+1d535	ok:X
+1d536	ok:Y
+1d537	ok:Z
+1d538	ok:A
+1d539	ok:B
+1d53b	ok:D
+1d53c	ok:E
+1d53d	ok:F
+1d53e	ok:G
+1d540	ok:I
+1d541	ok:J
+1d542	ok:K
+1d543	ok:L
+1d544	ok:M
+1d546	ok:O
+1d54a	ok:S
+1d54b	ok:T
+1d54c	ok:U
+1d54d	ok:V
+1d54e	ok:W
+1d54f	ok:X
+1d550	ok:Y
+1d552	ok:A
+1d553	ok:B
+1d554	ok:C
+1d555	ok:D
+1d556	ok:E
+1d557	ok:F
+1d558	ok:G
+1d559	ok:H
+1d55a	ok:I
+1d55b	ok:J
+1d55c	ok:K
+1d55d	ok:L
+1d55e	ok:M
+1d55f	ok:N
+1d560	ok:O
+1d561	ok:P
+1d562	ok:Q
+1d563	ok:R
+1d564	ok:S
+1d565	ok:T
+1d566	ok:U
+1d567	ok:V
+1d568	ok:W
+1d569	ok:X
+1d56a	ok:Y
+1d56b	ok:Z
+1d56c	ok:A
+1d56d	ok:B
+1d56e	ok:C
+1d56f	ok:D
+1d570	ok:E
+1d571	ok:F
+1d572	ok:G
+1d573	ok:H
+1d574	ok:I
+1d575	ok:J
+1d576	ok:K
+1d577	ok:L
+1d578	ok:M
+1d579	ok:N
+1d57a	ok:O
+1d57b	ok:P
+1d57c	ok:Q
+1d57d	ok:R
+1d57e	ok:S
+1d57f	ok:T
+1d580	ok:U
+1d581	ok:V
+1d582	ok:W
+1d583	ok:X
+1d584	ok:Y
+1d585	ok:Z
+1d586	ok:A
+1d587	ok:B
+1d588	ok:C
+1d589	ok:D
+1d58a	ok:E
+1d58b	ok:F
+1d58c	ok:G
+1d58d	ok:H
+1d58e	ok:I
+1d58f	ok:J
+1d590	ok:K
+1d591	ok:L
+1d592	ok:M
+1d593	ok:N
+1d594	ok:O
+1d595	ok:P
+1d596	ok:Q
+1d597	ok:R
+1d598	ok:S
+1d599	ok:T
+1d59a	ok:U
+1d59b	ok:V
+1d59c	ok:W
+1d59d	ok:X
+1d59e	ok:Y
+1d59f	ok:Z
+1d5a0	ok:A
+1d5a1	ok:B
+1d5a2	ok:C
+1d5a3	ok:D
+1d5a4	ok:E
+1d5a5	ok:F
+1d5a6	ok:G
+1d5a7	ok:H
+1d5a8	ok:I
+1d5a9	ok:J
+1d5aa	ok:K
+1d5ab	ok:L
+1d5ac	ok:M
+1d5ad	ok:N
+1d5ae	ok:O
+1d5af	ok:P
+1d5b0	ok:Q
+1d5b1	ok:R
+1d5b2	ok:S
+1d5b3	ok:T
+1d5b4	ok:U
+1d5b5	ok:V
+1d5b6	ok:W
+1d5b7	ok:X
+1d5b8	ok:Y
+1d5b9	ok:Z
+1d5ba	ok:A
+1d5bb	ok:B
+1d5bc	ok:C
+1d5bd	ok:D
+1d5be	ok:E
+1d5bf	ok:F
+1d5c0	ok:G
+1d5c1	ok:H
+1d5c2	ok:I
+1d5c3	ok:J
+1d5c4	ok:K
+1d5c5	ok:L
+1d5c6	ok:M
+1d5c7	ok:N
+1d5c8	ok:O
+1d5c9	ok:P
+1d5ca	ok:Q
+1d5cb	ok:R
+1d5cc	ok:S
+1d5cd	ok:T
+1d5ce	ok:U
+1d5cf	ok:V
+1d5d0	ok:W
+1d5d1	ok:X
+1d5d2	ok:Y
+1d5d3	ok:Z
+1d5d4	ok:A
+1d5d5	ok:B
+1d5d6	ok:C
+1d5d7	ok:D
+1d5d8	ok:E
+1d5d9	ok:F
+1d5da	ok:G
+1d5db	ok:H
+1d5dc	ok:I
+1d5dd	ok:J
+1d5de	ok:K
+1d5df	ok:L
+1d5e0	ok:M
+1d5e1	ok:N
+1d5e2	ok:O
+1d5e3	ok:P
+1d5e4	ok:Q
+1d5e5	ok:R
+1d5e6	ok:S
+1d5e7	ok:T
+1d5e8	ok:U
+1d5e9	ok:V
+1d5ea	ok:W
+1d5eb	ok:X
+1d5ec	ok:Y
+1d5ed	ok:Z
+1d5ee	ok:A
+1d5ef	ok:B
+1d5f0	ok:C
+1d5f1	ok:D
+1d5f2	ok:E
+1d5f3	ok:F
+1d5f4	ok:G
+1d5f5	ok:H
+1d5f6	ok:I
+1d5f7	ok:J
+1d5f8	ok:K
+1d5f9	ok:L
+1d5fa	ok:M
+1d5fb	ok:N
+1d5fc	ok:O
+1d5fd	ok:P
+1d5fe	ok:Q
+1d5ff	ok:R
+1d600	ok:S
+1d601	ok:T
+1d602	ok:U
+1d603	ok:V
+1d604	ok:W
+1d605	ok:X
+1d606	ok:Y
+1d607	ok:Z
+1d608	ok:A
+1d609	ok:B
+1d60a	ok:C
+1d60b	ok:D
+1d60c	ok:E
+1d60d	ok:F
+1d60e	ok:G
+1d60f	ok:H
+1d610	ok:I
+1d611	ok:J
+1d612	ok:K
+1d613	ok:L
+1d614	ok:M
+1d615	ok:N
+1d616	ok:O
+1d617	ok:P
+1d618	ok:Q
+1d619	ok:R
+1d61a	ok:S
+1d61b	ok:T
+1d61c	ok:U
+1d61d	ok:V
+1d61e	ok:W
+1d61f	ok:X
+1d620	ok:Y
+1d621	ok:Z
+1d622	ok:A
+1d623	ok:B
+1d624	ok:C
+1d625	ok:D
+1d626	ok:E
+1d627	ok:F
+1d628	ok:G
+1d629	ok:H
+1d62a	ok:I
+1d62b	ok:J
+1d62c	ok:K
+1d62d	ok:L
+1d62e	ok:M
+1d62f	ok:N
+1d630	ok:O
+1d631	ok:P
+1d632	ok:Q
+1d633	ok:R
+1d634	ok:S
+1d635	ok:T
+1d636	ok:U
+1d637	ok:V
+1d638	ok:W
+1d639	ok:X
+1d63a	ok:Y
+1d63b	ok:Z
+1d63c	ok:A
+1d63d	ok:B
+1d63e	ok:C
+1d63f	ok:D
+1d640	ok:E
+1d641	ok:F
+1d642	ok:G
+1d643	ok:H
+1d644	ok:I
+1d645	ok:J
+1d646	ok:K
+1d647	ok:L
+1d648	ok:M
+1d649	ok:N
+1d64a	ok:O
+1d64b	ok:P
+1d64c	ok:Q
+1d64d	ok:R
+1d64e	ok:S
+1d64f	ok:T
+1d650	ok:U
+1d651	ok:V
+1d652	ok:W
+1d653	ok:X
+1d654	ok:Y
+1d655	ok:Z
+1d656	ok:A
+1d657	ok:B
+1d658	ok:C
+1d659	ok:D
+1d65a	ok:E
+1d65b	ok:F
+1d65c	ok:G
+1d65d	ok:H
+1d65e	ok:I
+1d65f	ok:J
+1d660	ok:K
+1d661	ok:L
+1d662	ok:M
+1d663	ok:N
+1d664	ok:O
+1d665	ok:P
+1d666	ok:Q
+1d667	ok:R
+1d668	ok:S
+1d669	ok:T
+1d66a	ok:U
+1d66b	ok:V
+1d66c	ok:W
+1d66d	ok:X
+1d66e	ok:Y
+1d66f	ok:Z
+1d670	ok:A
+1d671	ok:B
+1d672	ok:C
+1d673	ok:D
+1d674	ok:E
+1d675	ok:F
+1d676	ok:G
+1d677	ok:H
+1d678	ok:I
+1d679	ok:J
+1d67a	ok:K
+1d67b	ok:L
+1d67c	ok:M
+1d67d	ok:N
+1d67e	ok:O
+1d67f	ok:P
+1d680	ok:Q
+1d681	ok:R
+1d682	ok:S
+1d683	ok:T
+1d684	ok:U
+1d685	ok:V
+1d686	ok:W
+1d687	ok:X
+1d688	ok:Y
+1d689	ok:Z
+1d68a	ok:A
+1d68b	ok:B
+1d68c	ok:C
+1d68d	ok:D
+1d68e	ok:E
+1d68f	ok:F
+1d690	ok:G
+1d691	ok:H
+1d692	ok:I
+1d693	ok:J
+1d694	ok:K
+1d695	ok:L
+1d696	ok:M
+1d697	ok:N
+1d698	ok:O
+1d699	ok:P
+1d69a	ok:Q
+1d69b	ok:R
+1d69c	ok:S
+1d69d	ok:T
+1d69e	ok:U
+1d69f	ok:V
+1d6a0	ok:W
+1d6a1	ok:X
+1d6a2	ok:Y
+1d6a3	ok:Z
+1d6a4	ok:I
+1d7ce	ok:0
+1d7cf	ok:1
+1d7d0	ok:2
+1d7d1	ok:3
+1d7d2	ok:4
+1d7d3	ok:5
+1d7d4	ok:6
+1d7d5	ok:7
+1d7d6	ok:8
+1d7d7	ok:9
+1d7d8	ok:0
+1d7d9	ok:1
+1d7da	ok:2
+1d7db	ok:3
+1d7dc	ok:4
+1d7dd	ok:5
+1d7de	ok:6
+1d7df	ok:7
+1d7e0	ok:8
+1d7e1	ok:9
+1d7e2	ok:0
+1d7e3	ok:1
+1d7e4	ok:2
+1d7e5	ok:3
+1d7e6	ok:4
+1d7e7	ok:5
+1d7e8	ok:6
+1d7e9	ok:7
+1d7ea	ok:8
+1d7eb	ok:9
+1d7ec	ok:0
+1d7ed	ok:1
+1d7ee	ok:2
+1d7ef	ok:3
+1d7f0	ok:4
+1d7f1	ok:5
+1d7f2	ok:6
+1d7f3	ok:7
+1d7f4	ok:8
+1d7f5	ok:9
+1d7f6	ok:0
+1d7f7	ok:1
+1d7f8	ok:2
+1d7f9	ok:3
+1d7fa	ok:4
+1d7fb	ok:5
+1d7fc	ok:6
+1d7fd	ok:7
+1d7fe	ok:8
+1d7ff	ok:9
+1f12b	ok:C
+1f12c	ok:R
+1f12d	ok:CD
+1f12e	ok:WZ
+1f130	ok:A
+1f131	ok:B
+1f132	ok:C
+1f133	ok:D
+1f134	ok:E
+1f135	ok:F
+1f136	ok:G
+1f137	ok:H
+1f138	ok:I
+1f139	ok:J
+1f13a	ok:K
+1f13b	ok:L
+1f13c	ok:M
+1f13d	ok:N
+1f13e	ok:O
+1f13f	ok:P
+1f140	ok:Q
+1f141	ok:R
+1f142	ok:S
+1f143	ok:T
+1f144	ok:U
+1f145	ok:V
+1f146	ok:W
+1f147	ok:X
+1f148	ok:Y
+1f149	ok:Z
+1f14a	ok:HV
+1f14b	ok:MV
+1f14c	ok:SD
+1f14d	ok:SS
+1f14e	ok:PPV
+1f14f	ok:WC
+1f16a	ok:MC
+1f16b	ok:MD
+1f16c	ok:MR
+1f190	ok:DJ
+1fbf0	ok:0
+1fbf1	ok:1
+1fbf2	ok:2
+1fbf3	ok:3
+1fbf4	ok:4
+1fbf5	ok:5
+1fbf6	ok:6
+1fbf7	ok:7
+1fbf8	ok:8
+1fbf9	ok:9
+41 9	ok:A
+41 a	ok:A
+41 b	ok:A
+41 c	ok:A
+41 d	ok:A
+41 1c	ok:A
+41 1d	ok:A
+41 1e	ok:A
+41 1f	ok:A
+41 20	ok:A
+41 30	ok:A0
+41 31	ok:A1
+41 32	ok:A2
+41 33	ok:A3
+41 34	ok:A4
+41 35	ok:A5
+41 36	ok:A6
+41 37	ok:A7
+41 38	ok:A8
+41 39	ok:A9
+41 41	ok:AA
+41 42	ok:AB
+41 43	ok:AC
+41 44	ok:AD
+41 45	ok:AE
+41 46	ok:AF
+41 47	ok:AG
+41 48	ok:AH
+41 49	ok:AI
+41 4a	ok:AJ
+41 4b	ok:AK
+41 4c	ok:AL
+41 4d	ok:AM
+41 4e	ok:AN
+41 4f	ok:AO
+41 50	ok:AP
+41 51	ok:AQ
+41 52	ok:AR
+41 53	ok:AS
+41 54	ok:AT
+41 55	ok:AU
+41 56	ok:AV
+41 57	ok:AW
+41 58	ok:AX
+41 59	ok:AY
+41 5a	ok:AZ
+41 61	ok:AA
+41 62	ok:AB
+41 63	ok:AC
+41 64	ok:AD
+41 65	ok:AE
+41 66	ok:AF
+41 67	ok:AG
+41 68	ok:AH
+41 69	ok:AI
+41 6a	ok:AJ
+41 6b	ok:AK
+41 6c	ok:AL
+41 6d	ok:AM
+41 6e	ok:AN
+41 6f	ok:AO
+41 70	ok:AP
+41 71	ok:AQ
+41 72	ok:AR
+41 73	ok:AS
+41 74	ok:AT
+41 75	ok:AU
+41 76	ok:AV
+41 77	ok:AW
+41 78	ok:AX
+41 79	ok:AY
+41 7a	ok:AZ
+41 85	ok:A
+41 a0	ok:A
+41 aa	ok:AA
+41 b2	ok:A2
+41 b3	ok:A3
+41 b9	ok:A1
+41 ba	ok:AO
+41 c4	ok:AÄ
+41 d6	ok:AÖ
+41 dc	ok:AÜ
+41 e4	ok:AÄ
+41 f6	ok:AÖ
+41 fc	ok:AÜ
+41 131	ok:AI
+41 132	ok:AIJ
+41 133	ok:AIJ
+41 17f	ok:AS
+41 1c7	ok:ALJ
+41 1c8	ok:ALJ
+41 1c9	ok:ALJ
+41 1ca	ok:ANJ
+41 1cb	ok:ANJ
+41 1cc	ok:ANJ
+41 1f1	ok:ADZ
+41 1f2	ok:ADZ
+41 1f3	ok:ADZ
+41 2b0	ok:AH
+41 2b2	ok:AJ
+41 2b3	ok:AR
+41 2b7	ok:AW
+41 2b8	ok:AY
+41 2e1	ok:AL
+41 2e2	ok:AS
+41 2e3	ok:AX
+41 308	ok:Ä
+41 1680	ok:A
+41 1d2c	ok:AA
+41 1d2e	ok:AB
+41 1d30	ok:AD
+41 1d31	ok:AE
+41 1d33	ok:AG
+41 1d34	ok:AH
+41 1d35	ok:AI
+41 1d36	ok:AJ
+41 1d37	ok:AK
+41 1d38	ok:AL
+41 1d39	ok:AM
+41 1d3a	ok:AN
+41 1d3c	ok:AO
+41 1d3e	ok:AP
+41 1d3f	ok:AR
+41 1d40	ok:AT
+41 1d41	ok:AU
+41 1d42	ok:AW
+41 1d43	ok:AA
+41 1d47	ok:AB
+41 1d48	ok:AD
+41 1d49	ok:AE
+41 1d4d	ok:AG
+41 1d4f	ok:AK
+41 1d50	ok:AM
+41 1d52	ok:AO
+41 1d56	ok:AP
+41 1d57	ok:AT
+41 1d58	ok:AU
+41 1d5b	ok:AV
+41 1d62	ok:AI
+41 1d63	ok:AR
+41 1d64	ok:AU
+41 1d65	ok:AV
+41 1d9c	ok:AC
+41 1da0	ok:AF
+41 1dbb	ok:AZ
+41 2000	ok:A
+41 2001	ok:A
+41 2002	ok:A
+41 2003	ok:A
+41 2004	ok:A
+41 2005	ok:A
+41 2006	ok:A
+41 2007	ok:A
+41 2008	ok:A
+41 2009	ok:A
+41 200a	ok:A
+41 2028	ok:A
+41 2029	ok:A
+41 202f	ok:A
+41 205f	ok:A
+41 2070	ok:A0
+41 2071	ok:AI
+41 2074	ok:A4
+41 2075	ok:A5
+41 2076	ok:A6
+41 2077	ok:A7
+41 2078	ok:A8
+41 2079	ok:A9
+41 207f	ok:AN
+41 2080	ok:A0
+41 2081	ok:A1
+41 2082	ok:A2
+41 2083	ok:A3
+41 2084	ok:A4
+41 2085	ok:A5
+41 2086	ok:A6
+41 2087	ok:A7
+41 2088	ok:A8
+41 2089	ok:A9
+41 2090	ok:AA
+41 2091	ok:AE
+41 2092	ok:AO
+41 2093	ok:AX
+41 2095	ok:AH
+41 2096	ok:AK
+41 2097	ok:AL
+41 2098	ok:AM
+41 2099	ok:AN
+41 209a	ok:AP
+41 209b	ok:AS
+41 209c	ok:AT
+41 20a8	ok:ARS
+41 2102	ok:AC
+41 210a	ok:AG
+41 210b	ok:AH
+41 210c	ok:AH
+41 210d	ok:AH
+41 210e	ok:AH
+41 2110	ok:AI
+41 2111	ok:AI
+41 2112	ok:AL
+41 2113	ok:AL
+41 2115	ok:AN
+41 2116	ok:ANO
+41 2119	ok:AP
+41 211a	ok:AQ
+41 211b	ok:AR
+41 211c	ok:AR
+41 211d	ok:AR
+41 2120	ok:ASM
+41 2121	ok:ATEL
+41 2122	ok:ATM
+41 2124	ok:AZ
+41 2128	ok:AZ
+41 212a	ok:AK
+41 212c	ok:AB
+41 212d	ok:AC
+41 212f	ok:AE
+41 2130	ok:AE
+41 2131	ok:AF
+41 2133	ok:AM
+41 2134	ok:AO
+41 2139	ok:AI
+41 213b	ok:AFAX
+41 2145	ok:AD
+41 2146	ok:AD
+41 2147	ok:AE
+41 2148	ok:AI
+41 2149	ok:AJ
+41 2160	ok:AI
+41 2161	ok:AII
+41 2162	ok:AIII
+41 2163	ok:AIV
+41 2164	ok:AV
+41 2165	ok:AVI
+41 2166	ok:AVII
+41 2167	ok:AVIII
+41 2168	ok:AIX
+41 2169	ok:AX
+41 216a	ok:AXI
+41 216b	ok:AXII
+41 216c	ok:AL
+41 216d	ok:AC
+41 216e	ok:AD
+41 216f	ok:AM
+41 2170	ok:AI
+41 2171	ok:AII
+41 2172	ok:AIII
+41 2173	ok:AIV
+41 2174	ok:AV
+41 2175	ok:AVI
+41 2176	ok:AVII
+41 2177	ok:AVIII
+41 2178	ok:AIX
+41 2179	ok:AX
+41 217a	ok:AXI
+41 217b	ok:AXII
+41 217c	ok:AL
+41 217d	ok:AC
+41 217e	ok:AD
+41 217f	ok:AM
+41 2460	ok:A1
+41 2461	ok:A2
+41 2462	ok:A3
+41 2463	ok:A4
+41 2464	ok:A5
+41 2465	ok:A6
+41 2466	ok:A7
+41 2467	ok:A8
+41 2468	ok:A9
+41 2469	ok:A10
+41 246a	ok:A11
+41 246b	ok:A12
+41 246c	ok:A13
+41 246d	ok:A14
+41 246e	ok:A15
+41 246f	ok:A16
+41 2470	ok:A17
+41 2471	ok:A18
+41 2472	ok:A19
+41 2473	ok:A20
+41 24b6	ok:AA
+41 24b7	ok:AB
+41 24b8	ok:AC
+41 24b9	ok:AD
+41 24ba	ok:AE
+41 24bb	ok:AF
+41 24bc	ok:AG
+41 24bd	ok:AH
+41 24be	ok:AI
+41 24bf	ok:AJ
+41 24c0	ok:AK
+41 24c1	ok:AL
+41 24c2	ok:AM
+41 24c3	ok:AN
+41 24c4	ok:AO
+41 24c5	ok:AP
+41 24c6	ok:AQ
+41 24c7	ok:AR
+41 24c8	ok:AS
+41 24c9	ok:AT
+41 24ca	ok:AU
+41 24cb	ok:AV
+41 24cc	ok:AW
+41 24cd	ok:AX
+41 24ce	ok:AY
+41 24cf	ok:AZ
+41 24d0	ok:AA
+41 24d1	ok:AB
+41 24d2	ok:AC
+41 24d3	ok:AD
+41 24d4	ok:AE
+41 24d5	ok:AF
+41 24d6	ok:AG
+41 24d7	ok:AH
+41 24d8	ok:AI
+41 24d9	ok:AJ
+41 24da	ok:AK
+41 24db	ok:AL
+41 24dc	ok:AM
+41 24dd	ok:AN
+41 24de	ok:AO
+41 24df	ok:AP
+41 24e0	ok:AQ
+41 24e1	ok:AR
+41 24e2	ok:AS
+41 24e3	ok:AT
+41 24e4	ok:AU
+41 24e5	ok:AV
+41 24e6	ok:AW
+41 24e7	ok:AX
+41 24e8	ok:AY
+41 24e9	ok:AZ
+41 24ea	ok:A0
+41 2c7c	ok:AJ
+41 2c7d	ok:AV
+41 3000	ok:A
+41 3250	ok:APTE
+41 3251	ok:A21
+41 3252	ok:A22
+41 3253	ok:A23
+41 3254	ok:A24
+41 3255	ok:A25
+41 3256	ok:A26
+41 3257	ok:A27
+41 3258	ok:A28
+41 3259	ok:A29
+41 325a	ok:A30
+41 325b	ok:A31
+41 325c	ok:A32
+41 325d	ok:A33
+41 325e	ok:A34
+41 325f	ok:A35
+41 32b1	ok:A36
+41 32b2	ok:A37
+41 32b3	ok:A38
+41 32b4	ok:A39
+41 32b5	ok:A40
+41 32b6	ok:A41
+41 32b7	ok:A42
+41 32b8	ok:A43
+41 32b9	ok:A44
+41 32ba	ok:A45
+41 32bb	ok:A46
+41 32bc	ok:A47
+41 32bd	ok:A48
+41 32be	ok:A49
+41 32bf	ok:A50
+41 32cc	ok:AHG
+41 32cd	ok:AERG
+41 32ce	ok:AEV
+41 32cf	ok:ALTD
+41 3371	ok:AHPA
+41 3372	ok:ADA
+41 3373	ok:AAU
+41 3374	ok:ABAR
+41 3375	ok:AOV
+41 3376	ok:APC
+41 3377	ok:ADM
+41 3378	ok:ADM2
+41 3379	ok:ADM3
+41 337a	ok:AIU
+41 3380	ok:APA
+41 3381	ok:ANA
+41 3383	ok:AMA
+41 3384	ok:AKA
+41 3385	ok:AKB
+41 3386	ok:AMB
+41 3387	ok:AGB
+41 3388	ok:ACAL
+41 3389	ok:AKCAL
+41 338a	ok:APF
+41 338b	ok:ANF
+41 338e	ok:AMG
+41 338f	ok:AKG
+41 3390	ok:AHZ
+41 3391	ok:AKHZ
+41 3392	ok:AMHZ
+41 3393	ok:AGHZ
+41 3394	ok:ATHZ
+41 3396	ok:AML
+41 3397	ok:ADL
+41 3398	ok:AKL
+41 3399	ok:AFM
+41 339a	ok:ANM
+41 339c	ok:AMM
+41 339d	ok:ACM
+41 339e	ok:AKM
+41 339f	ok:AMM2
+41 33a0	ok:ACM2
+41 33a1	ok:AM2
+41 33a2	ok:AKM2
+41 33a3	ok:AMM3
+41 33a4	ok:ACM3
+41 33a5	ok:AM3
+41 33a6	ok:AKM3
+41 33a9	ok:APA
+41 33aa	ok:AKPA
+41 33ab	ok:AMPA
+41 33ac	ok:AGPA
+41 33ad	ok:ARAD
+41 33b0	ok:APS
+41 33b1	ok:ANS
+41 33b3	ok:AMS
+41 33b4	ok:APV
+41 33b5	ok:ANV
+41 33b7	ok:AMV
+41 33b8	ok:AKV
+41 33b9	ok:AMV
+41 33ba	ok:APW
+41 33bb	ok:ANW
+41 33bd	ok:AMW
+41 33be	ok:AKW
+41 33bf	ok:AMW
+41 33c3	ok:ABQ
+41 33c4	ok:ACC
+41 33c5	ok:ACD
+41 33c8	ok:ADB
+41 33c9	ok:AGY
+41 33ca	ok:AHA
+41 33cb	ok:AHP
+41 33cc	ok:AIN
+41 33cd	ok:AKK
+41 33ce	ok:AKM
+41 33cf	ok:AKT
+41 33d0	ok:ALM
+41 33d1	ok:ALN
+41 33d2	ok:ALOG
+41 33d3	ok:ALX
+41 33d4	ok:AMB
+41 33d5	ok:AMIL
+41 33d6	ok:AMOL
+41 33d7	ok:APH
+41 33d9	ok:APPM
+41 33da	ok:APR
+41 33db	ok:ASR
+41 33dc	ok:ASV
+41 33dd	ok:AWB
+41 33ff	ok:AGAL
+41 a7f2	ok:AC
+41 a7f3	ok:AF
+41 a7f4	ok:AQ
+41 fb00	ok:AFF
+41 fb01	ok:AFI
+41 fb02	ok:AFL
+41 fb03	ok:AFFI
+41 fb04	ok:AFFL
+41 fb05	ok:AST
+41 fb06	ok:AST
+41 ff10	ok:A0
+41 ff11	ok:A1
+41 ff12	ok:A2
+41 ff13	ok:A3
+41 ff14	ok:A4
+41 ff15	ok:A5
+41 ff16	ok:A6
+41 ff17	ok:A7
+41 ff18	ok:A8
+41 ff19	ok:A9
+41 ff21	ok:AA
+41 ff22	ok:AB
+41 ff23	ok:AC
+41 ff24	ok:AD
+41 ff25	ok:AE
+41 ff26	ok:AF
+41 ff27	ok:AG
+41 ff28	ok:AH
+41 ff29	ok:AI
+41 ff2a	ok:AJ
+41 ff2b	ok:AK
+41 ff2c	ok:AL
+41 ff2d	ok:AM
+41 ff2e	ok:AN
+41 ff2f	ok:AO
+41 ff30	ok:AP
+41 ff31	ok:AQ
+41 ff32	ok:AR
+41 ff33	ok:AS
+41 ff34	ok:AT
+41 ff35	ok:AU
+41 ff36	ok:AV
+41 ff37	ok:AW
+41 ff38	ok:AX
+41 ff39	ok:AY
+41 ff3a	ok:AZ
+41 ff41	ok:AA
+41 ff42	ok:AB
+41 ff43	ok:AC
+41 ff44	ok:AD
+41 ff45	ok:AE
+41 ff46	ok:AF
+41 ff47	ok:AG
+41 ff48	ok:AH
+41 ff49	ok:AI
+41 ff4a	ok:AJ
+41 ff4b	ok:AK
+41 ff4c	ok:AL
+41 ff4d	ok:AM
+41 ff4e	ok:AN
+41 ff4f	ok:AO
+41 ff50	ok:AP
+41 ff51	ok:AQ
+41 ff52	ok:AR
+41 ff53	ok:AS
+41 ff54	ok:AT
+41 ff55	ok:AU
+41 ff56	ok:AV
+41 ff57	ok:AW
+41 ff58	ok:AX
+41 ff59	ok:AY
+41 ff5a	ok:AZ
+41 107a5	ok:AQ
+41 1ccd6	ok:AA
+41 1ccd7	ok:AB
+41 1ccd8	ok:AC
+41 1ccd9	ok:AD
+41 1ccda	ok:AE
+41 1ccdb	ok:AF
+41 1ccdc	ok:AG
+41 1ccdd	ok:AH
+41 1ccde	ok:AI
+41 1ccdf	ok:AJ
+41 1cce0	ok:AK
+41 1cce1	ok:AL
+41 1cce2	ok:AM
+41 1cce3	ok:AN
+41 1cce4	ok:AO
+41 1cce5	ok:AP
+41 1cce6	ok:AQ
+41 1cce7	ok:AR
+41 1cce8	ok:AS
+41 1cce9	ok:AT
+41 1ccea	ok:AU
+41 1cceb	ok:AV
+41 1ccec	ok:AW
+41 1cced	ok:AX
+41 1ccee	ok:AY
+41 1ccef	ok:AZ
+41 1ccf0	ok:A0
+41 1ccf1	ok:A1
+41 1ccf2	ok:A2
+41 1ccf3	ok:A3
+41 1ccf4	ok:A4
+41 1ccf5	ok:A5
+41 1ccf6	ok:A6
+41 1ccf7	ok:A7
+41 1ccf8	ok:A8
+41 1ccf9	ok:A9
+41 1d400	ok:AA
+41 1d401	ok:AB
+41 1d402	ok:AC
+41 1d403	ok:AD
+41 1d404	ok:AE
+41 1d405	ok:AF
+41 1d406	ok:AG
+41 1d407	ok:AH
+41 1d408	ok:AI
+41 1d409	ok:AJ
+41 1d40a	ok:AK
+41 1d40b	ok:AL
+41 1d40c	ok:AM
+41 1d40d	ok:AN
+41 1d40e	ok:AO
+41 1d40f	ok:AP
+41 1d410	ok:AQ
+41 1d411	ok:AR
+41 1d412	ok:AS
+41 1d413	ok:AT
+41 1d414	ok:AU
+41 1d415	ok:AV
+41 1d416	ok:AW
+41 1d417	ok:AX
+41 1d418	ok:AY
+41 1d419	ok:AZ
+41 1d41a	ok:AA
+41 1d41b	ok:AB
+41 1d41c	ok:AC
+41 1d41d	ok:AD
+41 1d41e	ok:AE
+41 1d41f	ok:AF
+41 1d420	ok:AG
+41 1d421	ok:AH
+41 1d422	ok:AI
+41 1d423	ok:AJ
+41 1d424	ok:AK
+41 1d425	ok:AL
+41 1d426	ok:AM
+41 1d427	ok:AN
+41 1d428	ok:AO
+41 1d429	ok:AP
+41 1d42a	ok:AQ
+41 1d42b	ok:AR
+41 1d42c	ok:AS
+41 1d42d	ok:AT
+41 1d42e	ok:AU
+41 1d42f	ok:AV
+41 1d430	ok:AW
+41 1d431	ok:AX
+41 1d432	ok:AY
+41 1d433	ok:AZ
+41 1d434	ok:AA
+41 1d435	ok:AB
+41 1d436	ok:AC
+41 1d437	ok:AD
+41 1d438	ok:AE
+41 1d439	ok:AF
+41 1d43a	ok:AG
+41 1d43b	ok:AH
+41 1d43c	ok:AI
+41 1d43d	ok:AJ
+41 1d43e	ok:AK
+41 1d43f	ok:AL
+41 1d440	ok:AM
+41 1d441	ok:AN
+41 1d442	ok:AO
+41 1d443	ok:AP
+41 1d444	ok:AQ
+41 1d445	ok:AR
+41 1d446	ok:AS
+41 1d447	ok:AT
+41 1d448	ok:AU
+41 1d449	ok:AV
+41 1d44a	ok:AW
+41 1d44b	ok:AX
+41 1d44c	ok:AY
+41 1d44d	ok:AZ
+41 1d44e	ok:AA
+41 1d44f	ok:AB
+41 1d450	ok:AC
+41 1d451	ok:AD
+41 1d452	ok:AE
+41 1d453	ok:AF
+41 1d454	ok:AG
+41 1d456	ok:AI
+41 1d457	ok:AJ
+41 1d458	ok:AK
+41 1d459	ok:AL
+41 1d45a	ok:AM
+41 1d45b	ok:AN
+41 1d45c	ok:AO
+41 1d45d	ok:AP
+41 1d45e	ok:AQ
+41 1d45f	ok:AR
+41 1d460	ok:AS
+41 1d461	ok:AT
+41 1d462	ok:AU
+41 1d463	ok:AV
+41 1d464	ok:AW
+41 1d465	ok:AX
+41 1d466	ok:AY
+41 1d467	ok:AZ
+41 1d468	ok:AA
+41 1d469	ok:AB
+41 1d46a	ok:AC
+41 1d46b	ok:AD
+41 1d46c	ok:AE
+41 1d46d	ok:AF
+41 1d46e	ok:AG
+41 1d46f	ok:AH
+41 1d470	ok:AI
+41 1d471	ok:AJ
+41 1d472	ok:AK
+41 1d473	ok:AL
+41 1d474	ok:AM
+41 1d475	ok:AN
+41 1d476	ok:AO
+41 1d477	ok:AP
+41 1d478	ok:AQ
+41 1d479	ok:AR
+41 1d47a	ok:AS
+41 1d47b	ok:AT
+41 1d47c	ok:AU
+41 1d47d	ok:AV
+41 1d47e	ok:AW
+41 1d47f	ok:AX
+41 1d480	ok:AY
+41 1d481	ok:AZ
+41 1d482	ok:AA
+41 1d483	ok:AB
+41 1d484	ok:AC
+41 1d485	ok:AD
+41 1d486	ok:AE
+41 1d487	ok:AF
+41 1d488	ok:AG
+41 1d489	ok:AH
+41 1d48a	ok:AI
+41 1d48b	ok:AJ
+41 1d48c	ok:AK
+41 1d48d	ok:AL
+41 1d48e	ok:AM
+41 1d48f	ok:AN
+41 1d490	ok:AO
+41 1d491	ok:AP
+41 1d492	ok:AQ
+41 1d493	ok:AR
+41 1d494	ok:AS
+41 1d495	ok:AT
+41 1d496	ok:AU
+41 1d497	ok:AV
+41 1d498	ok:AW
+41 1d499	ok:AX
+41 1d49a	ok:AY
+41 1d49b	ok:AZ
+41 1d49c	ok:AA
+41 1d49e	ok:AC
+41 1d49f	ok:AD
+41 1d4a2	ok:AG
+41 1d4a5	ok:AJ
+41 1d4a6	ok:AK
+41 1d4a9	ok:AN
+41 1d4aa	ok:AO
+41 1d4ab	ok:AP
+41 1d4ac	ok:AQ
+41 1d4ae	ok:AS
+41 1d4af	ok:AT
+41 1d4b0	ok:AU
+41 1d4b1	ok:AV
+41 1d4b2	ok:AW
+41 1d4b3	ok:AX
+41 1d4b4	ok:AY
+41 1d4b5	ok:AZ
+41 1d4b6	ok:AA
+41 1d4b7	ok:AB
+41 1d4b8	ok:AC
+41 1d4b9	ok:AD
+41 1d4bb	ok:AF
+41 1d4bd	ok:AH
+41 1d4be	ok:AI
+41 1d4bf	ok:AJ
+41 1d4c0	ok:AK
+41 1d4c1	ok:AL
+41 1d4c2	ok:AM
+41 1d4c3	ok:AN
+41 1d4c5	ok:AP
+41 1d4c6	ok:AQ
+41 1d4c7	ok:AR
+41 1d4c8	ok:AS
+41 1d4c9	ok:AT
+41 1d4ca	ok:AU
+41 1d4cb	ok:AV
+41 1d4cc	ok:AW
+41 1d4cd	ok:AX
+41 1d4ce	ok:AY
+41 1d4cf	ok:AZ
+41 1d4d0	ok:AA
+41 1d4d1	ok:AB
+41 1d4d2	ok:AC
+41 1d4d3	ok:AD
+41 1d4d4	ok:AE
+41 1d4d5	ok:AF
+41 1d4d6	ok:AG
+41 1d4d7	ok:AH
+41 1d4d8	ok:AI
+41 1d4d9	ok:AJ
+41 1d4da	ok:AK
+41 1d4db	ok:AL
+41 1d4dc	ok:AM
+41 1d4dd	ok:AN
+41 1d4de	ok:AO
+41 1d4df	ok:AP
+41 1d4e0	ok:AQ
+41 1d4e1	ok:AR
+41 1d4e2	ok:AS
+41 1d4e3	ok:AT
+41 1d4e4	ok:AU
+41 1d4e5	ok:AV
+41 1d4e6	ok:AW
+41 1d4e7	ok:AX
+41 1d4e8	ok:AY
+41 1d4e9	ok:AZ
+41 1d4ea	ok:AA
+41 1d4eb	ok:AB
+41 1d4ec	ok:AC
+41 1d4ed	ok:AD
+41 1d4ee	ok:AE
+41 1d4ef	ok:AF
+41 1d4f0	ok:AG
+41 1d4f1	ok:AH
+41 1d4f2	ok:AI
+41 1d4f3	ok:AJ
+41 1d4f4	ok:AK
+41 1d4f5	ok:AL
+41 1d4f6	ok:AM
+41 1d4f7	ok:AN
+41 1d4f8	ok:AO
+41 1d4f9	ok:AP
+41 1d4fa	ok:AQ
+41 1d4fb	ok:AR
+41 1d4fc	ok:AS
+41 1d4fd	ok:AT
+41 1d4fe	ok:AU
+41 1d4ff	ok:AV
+41 1d500	ok:AW
+41 1d501	ok:AX
+41 1d502	ok:AY
+41 1d503	ok:AZ
+41 1d504	ok:AA
+41 1d505	ok:AB
+41 1d507	ok:AD
+41 1d508	ok:AE
+41 1d509	ok:AF
+41 1d50a	ok:AG
+41 1d50d	ok:AJ
+41 1d50e	ok:AK
+41 1d50f	ok:AL
+41 1d510	ok:AM
+41 1d511	ok:AN
+41 1d512	ok:AO
+41 1d513	ok:AP
+41 1d514	ok:AQ
+41 1d516	ok:AS
+41 1d517	ok:AT
+41 1d518	ok:AU
+41 1d519	ok:AV
+41 1d51a	ok:AW
+41 1d51b	ok:AX
+41 1d51c	ok:AY
+41 1d51e	ok:AA
+41 1d51f	ok:AB
+41 1d520	ok:AC
+41 1d521	ok:AD
+41 1d522	ok:AE
+41 1d523	ok:AF
+41 1d524	ok:AG
+41 1d525	ok:AH
+41 1d526	ok:AI
+41 1d527	ok:AJ
+41 1d528	ok:AK
+41 1d529	ok:AL
+41 1d52a	ok:AM
+41 1d52b	ok:AN
+41 1d52c	ok:AO
+41 1d52d	ok:AP
+41 1d52e	ok:AQ
+41 1d52f	ok:AR
+41 1d530	ok:AS
+41 1d531	ok:AT
+41 1d532	ok:AU
+41 1d533	ok:AV
+41 1d534	ok:AW
+41 1d535	ok:AX
+41 1d536	ok:AY
+41 1d537	ok:AZ
+41 1d538	ok:AA
+41 1d539	ok:AB
+41 1d53b	ok:AD
+41 1d53c	ok:AE
+41 1d53d	ok:AF
+41 1d53e	ok:AG
+41 1d540	ok:AI
+41 1d541	ok:AJ
+41 1d542	ok:AK
+41 1d543	ok:AL
+41 1d544	ok:AM
+41 1d546	ok:AO
+41 1d54a	ok:AS
+41 1d54b	ok:AT
+41 1d54c	ok:AU
+41 1d54d	ok:AV
+41 1d54e	ok:AW
+41 1d54f	ok:AX
+41 1d550	ok:AY
+41 1d552	ok:AA
+41 1d553	ok:AB
+41 1d554	ok:AC
+41 1d555	ok:AD
+41 1d556	ok:AE
+41 1d557	ok:AF
+41 1d558	ok:AG
+41 1d559	ok:AH
+41 1d55a	ok:AI
+41 1d55b	ok:AJ
+41 1d55c	ok:AK
+41 1d55d	ok:AL
+41 1d55e	ok:AM
+41 1d55f	ok:AN
+41 1d560	ok:AO
+41 1d561	ok:AP
+41 1d562	ok:AQ
+41 1d563	ok:AR
+41 1d564	ok:AS
+41 1d565	ok:AT
+41 1d566	ok:AU
+41 1d567	ok:AV
+41 1d568	ok:AW
+41 1d569	ok:AX
+41 1d56a	ok:AY
+41 1d56b	ok:AZ
+41 1d56c	ok:AA
+41 1d56d	ok:AB
+41 1d56e	ok:AC
+41 1d56f	ok:AD
+41 1d570	ok:AE
+41 1d571	ok:AF
+41 1d572	ok:AG
+41 1d573	ok:AH
+41 1d574	ok:AI
+41 1d575	ok:AJ
+41 1d576	ok:AK
+41 1d577	ok:AL
+41 1d578	ok:AM
+41 1d579	ok:AN
+41 1d57a	ok:AO
+41 1d57b	ok:AP
+41 1d57c	ok:AQ
+41 1d57d	ok:AR
+41 1d57e	ok:AS
+41 1d57f	ok:AT
+41 1d580	ok:AU
+41 1d581	ok:AV
+41 1d582	ok:AW
+41 1d583	ok:AX
+41 1d584	ok:AY
+41 1d585	ok:AZ
+41 1d586	ok:AA
+41 1d587	ok:AB
+41 1d588	ok:AC
+41 1d589	ok:AD
+41 1d58a	ok:AE
+41 1d58b	ok:AF
+41 1d58c	ok:AG
+41 1d58d	ok:AH
+41 1d58e	ok:AI
+41 1d58f	ok:AJ
+41 1d590	ok:AK
+41 1d591	ok:AL
+41 1d592	ok:AM
+41 1d593	ok:AN
+41 1d594	ok:AO
+41 1d595	ok:AP
+41 1d596	ok:AQ
+41 1d597	ok:AR
+41 1d598	ok:AS
+41 1d599	ok:AT
+41 1d59a	ok:AU
+41 1d59b	ok:AV
+41 1d59c	ok:AW
+41 1d59d	ok:AX
+41 1d59e	ok:AY
+41 1d59f	ok:AZ
+41 1d5a0	ok:AA
+41 1d5a1	ok:AB
+41 1d5a2	ok:AC
+41 1d5a3	ok:AD
+41 1d5a4	ok:AE
+41 1d5a5	ok:AF
+41 1d5a6	ok:AG
+41 1d5a7	ok:AH
+41 1d5a8	ok:AI
+41 1d5a9	ok:AJ
+41 1d5aa	ok:AK
+41 1d5ab	ok:AL
+41 1d5ac	ok:AM
+41 1d5ad	ok:AN
+41 1d5ae	ok:AO
+41 1d5af	ok:AP
+41 1d5b0	ok:AQ
+41 1d5b1	ok:AR
+41 1d5b2	ok:AS
+41 1d5b3	ok:AT
+41 1d5b4	ok:AU
+41 1d5b5	ok:AV
+41 1d5b6	ok:AW
+41 1d5b7	ok:AX
+41 1d5b8	ok:AY
+41 1d5b9	ok:AZ
+41 1d5ba	ok:AA
+41 1d5bb	ok:AB
+41 1d5bc	ok:AC
+41 1d5bd	ok:AD
+41 1d5be	ok:AE
+41 1d5bf	ok:AF
+41 1d5c0	ok:AG
+41 1d5c1	ok:AH
+41 1d5c2	ok:AI
+41 1d5c3	ok:AJ
+41 1d5c4	ok:AK
+41 1d5c5	ok:AL
+41 1d5c6	ok:AM
+41 1d5c7	ok:AN
+41 1d5c8	ok:AO
+41 1d5c9	ok:AP
+41 1d5ca	ok:AQ
+41 1d5cb	ok:AR
+41 1d5cc	ok:AS
+41 1d5cd	ok:AT
+41 1d5ce	ok:AU
+41 1d5cf	ok:AV
+41 1d5d0	ok:AW
+41 1d5d1	ok:AX
+41 1d5d2	ok:AY
+41 1d5d3	ok:AZ
+41 1d5d4	ok:AA
+41 1d5d5	ok:AB
+41 1d5d6	ok:AC
+41 1d5d7	ok:AD
+41 1d5d8	ok:AE
+41 1d5d9	ok:AF
+41 1d5da	ok:AG
+41 1d5db	ok:AH
+41 1d5dc	ok:AI
+41 1d5dd	ok:AJ
+41 1d5de	ok:AK
+41 1d5df	ok:AL
+41 1d5e0	ok:AM
+41 1d5e1	ok:AN
+41 1d5e2	ok:AO
+41 1d5e3	ok:AP
+41 1d5e4	ok:AQ
+41 1d5e5	ok:AR
+41 1d5e6	ok:AS
+41 1d5e7	ok:AT
+41 1d5e8	ok:AU
+41 1d5e9	ok:AV
+41 1d5ea	ok:AW
+41 1d5eb	ok:AX
+41 1d5ec	ok:AY
+41 1d5ed	ok:AZ
+41 1d5ee	ok:AA
+41 1d5ef	ok:AB
+41 1d5f0	ok:AC
+41 1d5f1	ok:AD
+41 1d5f2	ok:AE
+41 1d5f3	ok:AF
+41 1d5f4	ok:AG
+41 1d5f5	ok:AH
+41 1d5f6	ok:AI
+41 1d5f7	ok:AJ
+41 1d5f8	ok:AK
+41 1d5f9	ok:AL
+41 1d5fa	ok:AM
+41 1d5fb	ok:AN
+41 1d5fc	ok:AO
+41 1d5fd	ok:AP
+41 1d5fe	ok:AQ
+41 1d5ff	ok:AR
+41 1d600	ok:AS
+41 1d601	ok:AT
+41 1d602	ok:AU
+41 1d603	ok:AV
+41 1d604	ok:AW
+41 1d605	ok:AX
+41 1d606	ok:AY
+41 1d607	ok:AZ
+41 1d608	ok:AA
+41 1d609	ok:AB
+41 1d60a	ok:AC
+41 1d60b	ok:AD
+41 1d60c	ok:AE
+41 1d60d	ok:AF
+41 1d60e	ok:AG
+41 1d60f	ok:AH
+41 1d610	ok:AI
+41 1d611	ok:AJ
+41 1d612	ok:AK
+41 1d613	ok:AL
+41 1d614	ok:AM
+41 1d615	ok:AN
+41 1d616	ok:AO
+41 1d617	ok:AP
+41 1d618	ok:AQ
+41 1d619	ok:AR
+41 1d61a	ok:AS
+41 1d61b	ok:AT
+41 1d61c	ok:AU
+41 1d61d	ok:AV
+41 1d61e	ok:AW
+41 1d61f	ok:AX
+41 1d620	ok:AY
+41 1d621	ok:AZ
+41 1d622	ok:AA
+41 1d623	ok:AB
+41 1d624	ok:AC
+41 1d625	ok:AD
+41 1d626	ok:AE
+41 1d627	ok:AF
+41 1d628	ok:AG
+41 1d629	ok:AH
+41 1d62a	ok:AI
+41 1d62b	ok:AJ
+41 1d62c	ok:AK
+41 1d62d	ok:AL
+41 1d62e	ok:AM
+41 1d62f	ok:AN
+41 1d630	ok:AO
+41 1d631	ok:AP
+41 1d632	ok:AQ
+41 1d633	ok:AR
+41 1d634	ok:AS
+41 1d635	ok:AT
+41 1d636	ok:AU
+41 1d637	ok:AV
+41 1d638	ok:AW
+41 1d639	ok:AX
+41 1d63a	ok:AY
+41 1d63b	ok:AZ
+41 1d63c	ok:AA
+41 1d63d	ok:AB
+41 1d63e	ok:AC
+41 1d63f	ok:AD
+41 1d640	ok:AE
+41 1d641	ok:AF
+41 1d642	ok:AG
+41 1d643	ok:AH
+41 1d644	ok:AI
+41 1d645	ok:AJ
+41 1d646	ok:AK
+41 1d647	ok:AL
+41 1d648	ok:AM
+41 1d649	ok:AN
+41 1d64a	ok:AO
+41 1d64b	ok:AP
+41 1d64c	ok:AQ
+41 1d64d	ok:AR
+41 1d64e	ok:AS
+41 1d64f	ok:AT
+41 1d650	ok:AU
+41 1d651	ok:AV
+41 1d652	ok:AW
+41 1d653	ok:AX
+41 1d654	ok:AY
+41 1d655	ok:AZ
+41 1d656	ok:AA
+41 1d657	ok:AB
+41 1d658	ok:AC
+41 1d659	ok:AD
+41 1d65a	ok:AE
+41 1d65b	ok:AF
+41 1d65c	ok:AG
+41 1d65d	ok:AH
+41 1d65e	ok:AI
+41 1d65f	ok:AJ
+41 1d660	ok:AK
+41 1d661	ok:AL
+41 1d662	ok:AM
+41 1d663	ok:AN
+41 1d664	ok:AO
+41 1d665	ok:AP
+41 1d666	ok:AQ
+41 1d667	ok:AR
+41 1d668	ok:AS
+41 1d669	ok:AT
+41 1d66a	ok:AU
+41 1d66b	ok:AV
+41 1d66c	ok:AW
+41 1d66d	ok:AX
+41 1d66e	ok:AY
+41 1d66f	ok:AZ
+41 1d670	ok:AA
+41 1d671	ok:AB
+41 1d672	ok:AC
+41 1d673	ok:AD
+41 1d674	ok:AE
+41 1d675	ok:AF
+41 1d676	ok:AG
+41 1d677	ok:AH
+41 1d678	ok:AI
+41 1d679	ok:AJ
+41 1d67a	ok:AK
+41 1d67b	ok:AL
+41 1d67c	ok:AM
+41 1d67d	ok:AN
+41 1d67e	ok:AO
+41 1d67f	ok:AP
+41 1d680	ok:AQ
+41 1d681	ok:AR
+41 1d682	ok:AS
+41 1d683	ok:AT
+41 1d684	ok:AU
+41 1d685	ok:AV
+41 1d686	ok:AW
+41 1d687	ok:AX
+41 1d688	ok:AY
+41 1d689	ok:AZ
+41 1d68a	ok:AA
+41 1d68b	ok:AB
+41 1d68c	ok:AC
+41 1d68d	ok:AD
+41 1d68e	ok:AE
+41 1d68f	ok:AF
+41 1d690	ok:AG
+41 1d691	ok:AH
+41 1d692	ok:AI
+41 1d693	ok:AJ
+41 1d694	ok:AK
+41 1d695	ok:AL
+41 1d696	ok:AM
+41 1d697	ok:AN
+41 1d698	ok:AO
+41 1d699	ok:AP
+41 1d69a	ok:AQ
+41 1d69b	ok:AR
+41 1d69c	ok:AS
+41 1d69d	ok:AT
+41 1d69e	ok:AU
+41 1d69f	ok:AV
+41 1d6a0	ok:AW
+41 1d6a1	ok:AX
+41 1d6a2	ok:AY
+41 1d6a3	ok:AZ
+41 1d6a4	ok:AI
+41 1d7ce	ok:A0
+41 1d7cf	ok:A1
+41 1d7d0	ok:A2
+41 1d7d1	ok:A3
+41 1d7d2	ok:A4
+41 1d7d3	ok:A5
+41 1d7d4	ok:A6
+41 1d7d5	ok:A7
+41 1d7d6	ok:A8
+41 1d7d7	ok:A9
+41 1d7d8	ok:A0
+41 1d7d9	ok:A1
+41 1d7da	ok:A2
+41 1d7db	ok:A3
+41 1d7dc	ok:A4
+41 1d7dd	ok:A5
+41 1d7de	ok:A6
+41 1d7df	ok:A7
+41 1d7e0	ok:A8
+41 1d7e1	ok:A9
+41 1d7e2	ok:A0
+41 1d7e3	ok:A1
+41 1d7e4	ok:A2
+41 1d7e5	ok:A3
+41 1d7e6	ok:A4
+41 1d7e7	ok:A5
+41 1d7e8	ok:A6
+41 1d7e9	ok:A7
+41 1d7ea	ok:A8
+41 1d7eb	ok:A9
+41 1d7ec	ok:A0
+41 1d7ed	ok:A1
+41 1d7ee	ok:A2
+41 1d7ef	ok:A3
+41 1d7f0	ok:A4
+41 1d7f1	ok:A5
+41 1d7f2	ok:A6
+41 1d7f3	ok:A7
+41 1d7f4	ok:A8
+41 1d7f5	ok:A9
+41 1d7f6	ok:A0
+41 1d7f7	ok:A1
+41 1d7f8	ok:A2
+41 1d7f9	ok:A3
+41 1d7fa	ok:A4
+41 1d7fb	ok:A5
+41 1d7fc	ok:A6
+41 1d7fd	ok:A7
+41 1d7fe	ok:A8
+41 1d7ff	ok:A9
+41 1f12b	ok:AC
+41 1f12c	ok:AR
+41 1f12d	ok:ACD
+41 1f12e	ok:AWZ
+41 1f130	ok:AA
+41 1f131	ok:AB
+41 1f132	ok:AC
+41 1f133	ok:AD
+41 1f134	ok:AE
+41 1f135	ok:AF
+41 1f136	ok:AG
+41 1f137	ok:AH
+41 1f138	ok:AI
+41 1f139	ok:AJ
+41 1f13a	ok:AK
+41 1f13b	ok:AL
+41 1f13c	ok:AM
+41 1f13d	ok:AN
+41 1f13e	ok:AO
+41 1f13f	ok:AP
+41 1f140	ok:AQ
+41 1f141	ok:AR
+41 1f142	ok:AS
+41 1f143	ok:AT
+41 1f144	ok:AU
+41 1f145	ok:AV
+41 1f146	ok:AW
+41 1f147	ok:AX
+41 1f148	ok:AY
+41 1f149	ok:AZ
+41 1f14a	ok:AHV
+41 1f14b	ok:AMV
+41 1f14c	ok:ASD
+41 1f14d	ok:ASS
+41 1f14e	ok:APPV
+41 1f14f	ok:AWC
+41 1f16a	ok:AMC
+41 1f16b	ok:AMD
+41 1f16c	ok:AMR
+41 1f190	ok:ADJ
+41 1fbf0	ok:A0
+41 1fbf1	ok:A1
+41 1fbf2	ok:A2
+41 1fbf3	ok:A3
+41 1fbf4	ok:A4
+41 1fbf5	ok:A5
+41 1fbf6	ok:A6
+41 1fbf7	ok:A7
+41 1fbf8	ok:A8
+41 1fbf9	ok:A9
+61 9	ok:A
+61 a	ok:A
+61 b	ok:A
+61 c	ok:A
+61 d	ok:A
+61 1c	ok:A
+61 1d	ok:A
+61 1e	ok:A
+61 1f	ok:A
+61 20	ok:A
+61 30	ok:A0
+61 31	ok:A1
+61 32	ok:A2
+61 33	ok:A3
+61 34	ok:A4
+61 35	ok:A5
+61 36	ok:A6
+61 37	ok:A7
+61 38	ok:A8
+61 39	ok:A9
+61 41	ok:AA
+61 42	ok:AB
+61 43	ok:AC
+61 44	ok:AD
+61 45	ok:AE
+61 46	ok:AF
+61 47	ok:AG
+61 48	ok:AH
+61 49	ok:AI
+61 4a	ok:AJ
+61 4b	ok:AK
+61 4c	ok:AL
+61 4d	ok:AM
+61 4e	ok:AN
+61 4f	ok:AO
+61 50	ok:AP
+61 51	ok:AQ
+61 52	ok:AR
+61 53	ok:AS
+61 54	ok:AT
+61 55	ok:AU
+61 56	ok:AV
+61 57	ok:AW
+61 58	ok:AX
+61 59	ok:AY
+61 5a	ok:AZ
+61 61	ok:AA
+61 62	ok:AB
+61 63	ok:AC
+61 64	ok:AD
+61 65	ok:AE
+61 66	ok:AF
+61 67	ok:AG
+61 68	ok:AH
+61 69	ok:AI
+61 6a	ok:AJ
+61 6b	ok:AK
+61 6c	ok:AL
+61 6d	ok:AM
+61 6e	ok:AN
+61 6f	ok:AO
+61 70	ok:AP
+61 71	ok:AQ
+61 72	ok:AR
+61 73	ok:AS
+61 74	ok:AT
+61 75	ok:AU
+61 76	ok:AV
+61 77	ok:AW
+61 78	ok:AX
+61 79	ok:AY
+61 7a	ok:AZ
+61 85	ok:A
+61 a0	ok:A
+61 aa	ok:AA
+61 b2	ok:A2
+61 b3	ok:A3
+61 b9	ok:A1
+61 ba	ok:AO
+61 c4	ok:AÄ
+61 d6	ok:AÖ
+61 dc	ok:AÜ
+61 e4	ok:AÄ
+61 f6	ok:AÖ
+61 fc	ok:AÜ
+61 131	ok:AI
+61 132	ok:AIJ
+61 133	ok:AIJ
+61 17f	ok:AS
+61 1c7	ok:ALJ
+61 1c8	ok:ALJ
+61 1c9	ok:ALJ
+61 1ca	ok:ANJ
+61 1cb	ok:ANJ
+61 1cc	ok:ANJ
+61 1f1	ok:ADZ
+61 1f2	ok:ADZ
+61 1f3	ok:ADZ
+61 2b0	ok:AH
+61 2b2	ok:AJ
+61 2b3	ok:AR
+61 2b7	ok:AW
+61 2b8	ok:AY
+61 2e1	ok:AL
+61 2e2	ok:AS
+61 2e3	ok:AX
+61 308	ok:Ä
+61 1680	ok:A
+61 1d2c	ok:AA
+61 1d2e	ok:AB
+61 1d30	ok:AD
+61 1d31	ok:AE
+61 1d33	ok:AG
+61 1d34	ok:AH
+61 1d35	ok:AI
+61 1d36	ok:AJ
+61 1d37	ok:AK
+61 1d38	ok:AL
+61 1d39	ok:AM
+61 1d3a	ok:AN
+61 1d3c	ok:AO
+61 1d3e	ok:AP
+61 1d3f	ok:AR
+61 1d40	ok:AT
+61 1d41	ok:AU
+61 1d42	ok:AW
+61 1d43	ok:AA
+61 1d47	ok:AB
+61 1d48	ok:AD
+61 1d49	ok:AE
+61 1d4d	ok:AG
+61 1d4f	ok:AK
+61 1d50	ok:AM
+61 1d52	ok:AO
+61 1d56	ok:AP
+61 1d57	ok:AT
+61 1d58	ok:AU
+61 1d5b	ok:AV
+61 1d62	ok:AI
+61 1d63	ok:AR
+61 1d64	ok:AU
+61 1d65	ok:AV
+61 1d9c	ok:AC
+61 1da0	ok:AF
+61 1dbb	ok:AZ
+61 2000	ok:A
+61 2001	ok:A
+61 2002	ok:A
+61 2003	ok:A
+61 2004	ok:A
+61 2005	ok:A
+61 2006	ok:A
+61 2007	ok:A
+61 2008	ok:A
+61 2009	ok:A
+61 200a	ok:A
+61 2028	ok:A
+61 2029	ok:A
+61 202f	ok:A
+61 205f	ok:A
+61 2070	ok:A0
+61 2071	ok:AI
+61 2074	ok:A4
+61 2075	ok:A5
+61 2076	ok:A6
+61 2077	ok:A7
+61 2078	ok:A8
+61 2079	ok:A9
+61 207f	ok:AN
+61 2080	ok:A0
+61 2081	ok:A1
+61 2082	ok:A2
+61 2083	ok:A3
+61 2084	ok:A4
+61 2085	ok:A5
+61 2086	ok:A6
+61 2087	ok:A7
+61 2088	ok:A8
+61 2089	ok:A9
+61 2090	ok:AA
+61 2091	ok:AE
+61 2092	ok:AO
+61 2093	ok:AX
+61 2095	ok:AH
+61 2096	ok:AK
+61 2097	ok:AL
+61 2098	ok:AM
+61 2099	ok:AN
+61 209a	ok:AP
+61 209b	ok:AS
+61 209c	ok:AT
+61 20a8	ok:ARS
+61 2102	ok:AC
+61 210a	ok:AG
+61 210b	ok:AH
+61 210c	ok:AH
+61 210d	ok:AH
+61 210e	ok:AH
+61 2110	ok:AI
+61 2111	ok:AI
+61 2112	ok:AL
+61 2113	ok:AL
+61 2115	ok:AN
+61 2116	ok:ANO
+61 2119	ok:AP
+61 211a	ok:AQ
+61 211b	ok:AR
+61 211c	ok:AR
+61 211d	ok:AR
+61 2120	ok:ASM
+61 2121	ok:ATEL
+61 2122	ok:ATM
+61 2124	ok:AZ
+61 2128	ok:AZ
+61 212a	ok:AK
+61 212c	ok:AB
+61 212d	ok:AC
+61 212f	ok:AE
+61 2130	ok:AE
+61 2131	ok:AF
+61 2133	ok:AM
+61 2134	ok:AO
+61 2139	ok:AI
+61 213b	ok:AFAX
+61 2145	ok:AD
+61 2146	ok:AD
+61 2147	ok:AE
+61 2148	ok:AI
+61 2149	ok:AJ
+61 2160	ok:AI
+61 2161	ok:AII
+61 2162	ok:AIII
+61 2163	ok:AIV
+61 2164	ok:AV
+61 2165	ok:AVI
+61 2166	ok:AVII
+61 2167	ok:AVIII
+61 2168	ok:AIX
+61 2169	ok:AX
+61 216a	ok:AXI
+61 216b	ok:AXII
+61 216c	ok:AL
+61 216d	ok:AC
+61 216e	ok:AD
+61 216f	ok:AM
+61 2170	ok:AI
+61 2171	ok:AII
+61 2172	ok:AIII
+61 2173	ok:AIV
+61 2174	ok:AV
+61 2175	ok:AVI
+61 2176	ok:AVII
+61 2177	ok:AVIII
+61 2178	ok:AIX
+61 2179	ok:AX
+61 217a	ok:AXI
+61 217b	ok:AXII
+61 217c	ok:AL
+61 217d	ok:AC
+61 217e	ok:AD
+61 217f	ok:AM
+61 2460	ok:A1
+61 2461	ok:A2
+61 2462	ok:A3
+61 2463	ok:A4
+61 2464	ok:A5
+61 2465	ok:A6
+61 2466	ok:A7
+61 2467	ok:A8
+61 2468	ok:A9
+61 2469	ok:A10
+61 246a	ok:A11
+61 246b	ok:A12
+61 246c	ok:A13
+61 246d	ok:A14
+61 246e	ok:A15
+61 246f	ok:A16
+61 2470	ok:A17
+61 2471	ok:A18
+61 2472	ok:A19
+61 2473	ok:A20
+61 24b6	ok:AA
+61 24b7	ok:AB
+61 24b8	ok:AC
+61 24b9	ok:AD
+61 24ba	ok:AE
+61 24bb	ok:AF
+61 24bc	ok:AG
+61 24bd	ok:AH
+61 24be	ok:AI
+61 24bf	ok:AJ
+61 24c0	ok:AK
+61 24c1	ok:AL
+61 24c2	ok:AM
+61 24c3	ok:AN
+61 24c4	ok:AO
+61 24c5	ok:AP
+61 24c6	ok:AQ
+61 24c7	ok:AR
+61 24c8	ok:AS
+61 24c9	ok:AT
+61 24ca	ok:AU
+61 24cb	ok:AV
+61 24cc	ok:AW
+61 24cd	ok:AX
+61 24ce	ok:AY
+61 24cf	ok:AZ
+61 24d0	ok:AA
+61 24d1	ok:AB
+61 24d2	ok:AC
+61 24d3	ok:AD
+61 24d4	ok:AE
+61 24d5	ok:AF
+61 24d6	ok:AG
+61 24d7	ok:AH
+61 24d8	ok:AI
+61 24d9	ok:AJ
+61 24da	ok:AK
+61 24db	ok:AL
+61 24dc	ok:AM
+61 24dd	ok:AN
+61 24de	ok:AO
+61 24df	ok:AP
+61 24e0	ok:AQ
+61 24e1	ok:AR
+61 24e2	ok:AS
+61 24e3	ok:AT
+61 24e4	ok:AU
+61 24e5	ok:AV
+61 24e6	ok:AW
+61 24e7	ok:AX
+61 24e8	ok:AY
+61 24e9	ok:AZ
+61 24ea	ok:A0
+61 2c7c	ok:AJ
+61 2c7d	ok:AV
+61 3000	ok:A
+61 3250	ok:APTE
+61 3251	ok:A21
+61 3252	ok:A22
+61 3253	ok:A23
+61 3254	ok:A24
+61 3255	ok:A25
+61 3256	ok:A26
+61 3257	ok:A27
+61 3258	ok:A28
+61 3259	ok:A29
+61 325a	ok:A30
+61 325b	ok:A31
+61 325c	ok:A32
+61 325d	ok:A33
+61 325e	ok:A34
+61 325f	ok:A35
+61 32b1	ok:A36
+61 32b2	ok:A37
+61 32b3	ok:A38
+61 32b4	ok:A39
+61 32b5	ok:A40
+61 32b6	ok:A41
+61 32b7	ok:A42
+61 32b8	ok:A43
+61 32b9	ok:A44
+61 32ba	ok:A45
+61 32bb	ok:A46
+61 32bc	ok:A47
+61 32bd	ok:A48
+61 32be	ok:A49
+61 32bf	ok:A50
+61 32cc	ok:AHG
+61 32cd	ok:AERG
+61 32ce	ok:AEV
+61 32cf	ok:ALTD
+61 3371	ok:AHPA
+61 3372	ok:ADA
+61 3373	ok:AAU
+61 3374	ok:ABAR
+61 3375	ok:AOV
+61 3376	ok:APC
+61 3377	ok:ADM
+61 3378	ok:ADM2
+61 3379	ok:ADM3
+61 337a	ok:AIU
+61 3380	ok:APA
+61 3381	ok:ANA
+61 3383	ok:AMA
+61 3384	ok:AKA
+61 3385	ok:AKB
+61 3386	ok:AMB
+61 3387	ok:AGB
+61 3388	ok:ACAL
+61 3389	ok:AKCAL
+61 338a	ok:APF
+61 338b	ok:ANF
+61 338e	ok:AMG
+61 338f	ok:AKG
+61 3390	ok:AHZ
+61 3391	ok:AKHZ
+61 3392	ok:AMHZ
+61 3393	ok:AGHZ
+61 3394	ok:ATHZ
+61 3396	ok:AML
+61 3397	ok:ADL
+61 3398	ok:AKL
+61 3399	ok:AFM
+61 339a	ok:ANM
+61 339c	ok:AMM
+61 339d	ok:ACM
+61 339e	ok:AKM
+61 339f	ok:AMM2
+61 33a0	ok:ACM2
+61 33a1	ok:AM2
+61 33a2	ok:AKM2
+61 33a3	ok:AMM3
+61 33a4	ok:ACM3
+61 33a5	ok:AM3
+61 33a6	ok:AKM3
+61 33a9	ok:APA
+61 33aa	ok:AKPA
+61 33ab	ok:AMPA
+61 33ac	ok:AGPA
+61 33ad	ok:ARAD
+61 33b0	ok:APS
+61 33b1	ok:ANS
+61 33b3	ok:AMS
+61 33b4	ok:APV
+61 33b5	ok:ANV
+61 33b7	ok:AMV
+61 33b8	ok:AKV
+61 33b9	ok:AMV
+61 33ba	ok:APW
+61 33bb	ok:ANW
+61 33bd	ok:AMW
+61 33be	ok:AKW
+61 33bf	ok:AMW
+61 33c3	ok:ABQ
+61 33c4	ok:ACC
+61 33c5	ok:ACD
+61 33c8	ok:ADB
+61 33c9	ok:AGY
+61 33ca	ok:AHA
+61 33cb	ok:AHP
+61 33cc	ok:AIN
+61 33cd	ok:AKK
+61 33ce	ok:AKM
+61 33cf	ok:AKT
+61 33d0	ok:ALM
+61 33d1	ok:ALN
+61 33d2	ok:ALOG
+61 33d3	ok:ALX
+61 33d4	ok:AMB
+61 33d5	ok:AMIL
+61 33d6	ok:AMOL
+61 33d7	ok:APH
+61 33d9	ok:APPM
+61 33da	ok:APR
+61 33db	ok:ASR
+61 33dc	ok:ASV
+61 33dd	ok:AWB
+61 33ff	ok:AGAL
+61 a7f2	ok:AC
+61 a7f3	ok:AF
+61 a7f4	ok:AQ
+61 fb00	ok:AFF
+61 fb01	ok:AFI
+61 fb02	ok:AFL
+61 fb03	ok:AFFI
+61 fb04	ok:AFFL
+61 fb05	ok:AST
+61 fb06	ok:AST
+61 ff10	ok:A0
+61 ff11	ok:A1
+61 ff12	ok:A2
+61 ff13	ok:A3
+61 ff14	ok:A4
+61 ff15	ok:A5
+61 ff16	ok:A6
+61 ff17	ok:A7
+61 ff18	ok:A8
+61 ff19	ok:A9
+61 ff21	ok:AA
+61 ff22	ok:AB
+61 ff23	ok:AC
+61 ff24	ok:AD
+61 ff25	ok:AE
+61 ff26	ok:AF
+61 ff27	ok:AG
+61 ff28	ok:AH
+61 ff29	ok:AI
+61 ff2a	ok:AJ
+61 ff2b	ok:AK
+61 ff2c	ok:AL
+61 ff2d	ok:AM
+61 ff2e	ok:AN
+61 ff2f	ok:AO
+61 ff30	ok:AP
+61 ff31	ok:AQ
+61 ff32	ok:AR
+61 ff33	ok:AS
+61 ff34	ok:AT
+61 ff35	ok:AU
+61 ff36	ok:AV
+61 ff37	ok:AW
+61 ff38	ok:AX
+61 ff39	ok:AY
+61 ff3a	ok:AZ
+61 ff41	ok:AA
+61 ff42	ok:AB
+61 ff43	ok:AC
+61 ff44	ok:AD
+61 ff45	ok:AE
+61 ff46	ok:AF
+61 ff47	ok:AG
+61 ff48	ok:AH
+61 ff49	ok:AI
+61 ff4a	ok:AJ
+61 ff4b	ok:AK
+61 ff4c	ok:AL
+61 ff4d	ok:AM
+61 ff4e	ok:AN
+61 ff4f	ok:AO
+61 ff50	ok:AP
+61 ff51	ok:AQ
+61 ff52	ok:AR
+61 ff53	ok:AS
+61 ff54	ok:AT
+61 ff55	ok:AU
+61 ff56	ok:AV
+61 ff57	ok:AW
+61 ff58	ok:AX
+61 ff59	ok:AY
+61 ff5a	ok:AZ
+61 107a5	ok:AQ
+61 1ccd6	ok:AA
+61 1ccd7	ok:AB
+61 1ccd8	ok:AC
+61 1ccd9	ok:AD
+61 1ccda	ok:AE
+61 1ccdb	ok:AF
+61 1ccdc	ok:AG
+61 1ccdd	ok:AH
+61 1ccde	ok:AI
+61 1ccdf	ok:AJ
+61 1cce0	ok:AK
+61 1cce1	ok:AL
+61 1cce2	ok:AM
+61 1cce3	ok:AN
+61 1cce4	ok:AO
+61 1cce5	ok:AP
+61 1cce6	ok:AQ
+61 1cce7	ok:AR
+61 1cce8	ok:AS
+61 1cce9	ok:AT
+61 1ccea	ok:AU
+61 1cceb	ok:AV
+61 1ccec	ok:AW
+61 1cced	ok:AX
+61 1ccee	ok:AY
+61 1ccef	ok:AZ
+61 1ccf0	ok:A0
+61 1ccf1	ok:A1
+61 1ccf2	ok:A2
+61 1ccf3	ok:A3
+61 1ccf4	ok:A4
+61 1ccf5	ok:A5
+61 1ccf6	ok:A6
+61 1ccf7	ok:A7
+61 1ccf8	ok:A8
+61 1ccf9	ok:A9
+61 1d400	ok:AA
+61 1d401	ok:AB
+61 1d402	ok:AC
+61 1d403	ok:AD
+61 1d404	ok:AE
+61 1d405	ok:AF
+61 1d406	ok:AG
+61 1d407	ok:AH
+61 1d408	ok:AI
+61 1d409	ok:AJ
+61 1d40a	ok:AK
+61 1d40b	ok:AL
+61 1d40c	ok:AM
+61 1d40d	ok:AN
+61 1d40e	ok:AO
+61 1d40f	ok:AP
+61 1d410	ok:AQ
+61 1d411	ok:AR
+61 1d412	ok:AS
+61 1d413	ok:AT
+61 1d414	ok:AU
+61 1d415	ok:AV
+61 1d416	ok:AW
+61 1d417	ok:AX
+61 1d418	ok:AY
+61 1d419	ok:AZ
+61 1d41a	ok:AA
+61 1d41b	ok:AB
+61 1d41c	ok:AC
+61 1d41d	ok:AD
+61 1d41e	ok:AE
+61 1d41f	ok:AF
+61 1d420	ok:AG
+61 1d421	ok:AH
+61 1d422	ok:AI
+61 1d423	ok:AJ
+61 1d424	ok:AK
+61 1d425	ok:AL
+61 1d426	ok:AM
+61 1d427	ok:AN
+61 1d428	ok:AO
+61 1d429	ok:AP
+61 1d42a	ok:AQ
+61 1d42b	ok:AR
+61 1d42c	ok:AS
+61 1d42d	ok:AT
+61 1d42e	ok:AU
+61 1d42f	ok:AV
+61 1d430	ok:AW
+61 1d431	ok:AX
+61 1d432	ok:AY
+61 1d433	ok:AZ
+61 1d434	ok:AA
+61 1d435	ok:AB
+61 1d436	ok:AC
+61 1d437	ok:AD
+61 1d438	ok:AE
+61 1d439	ok:AF
+61 1d43a	ok:AG
+61 1d43b	ok:AH
+61 1d43c	ok:AI
+61 1d43d	ok:AJ
+61 1d43e	ok:AK
+61 1d43f	ok:AL
+61 1d440	ok:AM
+61 1d441	ok:AN
+61 1d442	ok:AO
+61 1d443	ok:AP
+61 1d444	ok:AQ
+61 1d445	ok:AR
+61 1d446	ok:AS
+61 1d447	ok:AT
+61 1d448	ok:AU
+61 1d449	ok:AV
+61 1d44a	ok:AW
+61 1d44b	ok:AX
+61 1d44c	ok:AY
+61 1d44d	ok:AZ
+61 1d44e	ok:AA
+61 1d44f	ok:AB
+61 1d450	ok:AC
+61 1d451	ok:AD
+61 1d452	ok:AE
+61 1d453	ok:AF
+61 1d454	ok:AG
+61 1d456	ok:AI
+61 1d457	ok:AJ
+61 1d458	ok:AK
+61 1d459	ok:AL
+61 1d45a	ok:AM
+61 1d45b	ok:AN
+61 1d45c	ok:AO
+61 1d45d	ok:AP
+61 1d45e	ok:AQ
+61 1d45f	ok:AR
+61 1d460	ok:AS
+61 1d461	ok:AT
+61 1d462	ok:AU
+61 1d463	ok:AV
+61 1d464	ok:AW
+61 1d465	ok:AX
+61 1d466	ok:AY
+61 1d467	ok:AZ
+61 1d468	ok:AA
+61 1d469	ok:AB
+61 1d46a	ok:AC
+61 1d46b	ok:AD
+61 1d46c	ok:AE
+61 1d46d	ok:AF
+61 1d46e	ok:AG
+61 1d46f	ok:AH
+61 1d470	ok:AI
+61 1d471	ok:AJ
+61 1d472	ok:AK
+61 1d473	ok:AL
+61 1d474	ok:AM
+61 1d475	ok:AN
+61 1d476	ok:AO
+61 1d477	ok:AP
+61 1d478	ok:AQ
+61 1d479	ok:AR
+61 1d47a	ok:AS
+61 1d47b	ok:AT
+61 1d47c	ok:AU
+61 1d47d	ok:AV
+61 1d47e	ok:AW
+61 1d47f	ok:AX
+61 1d480	ok:AY
+61 1d481	ok:AZ
+61 1d482	ok:AA
+61 1d483	ok:AB
+61 1d484	ok:AC
+61 1d485	ok:AD
+61 1d486	ok:AE
+61 1d487	ok:AF
+61 1d488	ok:AG
+61 1d489	ok:AH
+61 1d48a	ok:AI
+61 1d48b	ok:AJ
+61 1d48c	ok:AK
+61 1d48d	ok:AL
+61 1d48e	ok:AM
+61 1d48f	ok:AN
+61 1d490	ok:AO
+61 1d491	ok:AP
+61 1d492	ok:AQ
+61 1d493	ok:AR
+61 1d494	ok:AS
+61 1d495	ok:AT
+61 1d496	ok:AU
+61 1d497	ok:AV
+61 1d498	ok:AW
+61 1d499	ok:AX
+61 1d49a	ok:AY
+61 1d49b	ok:AZ
+61 1d49c	ok:AA
+61 1d49e	ok:AC
+61 1d49f	ok:AD
+61 1d4a2	ok:AG
+61 1d4a5	ok:AJ
+61 1d4a6	ok:AK
+61 1d4a9	ok:AN
+61 1d4aa	ok:AO
+61 1d4ab	ok:AP
+61 1d4ac	ok:AQ
+61 1d4ae	ok:AS
+61 1d4af	ok:AT
+61 1d4b0	ok:AU
+61 1d4b1	ok:AV
+61 1d4b2	ok:AW
+61 1d4b3	ok:AX
+61 1d4b4	ok:AY
+61 1d4b5	ok:AZ
+61 1d4b6	ok:AA
+61 1d4b7	ok:AB
+61 1d4b8	ok:AC
+61 1d4b9	ok:AD
+61 1d4bb	ok:AF
+61 1d4bd	ok:AH
+61 1d4be	ok:AI
+61 1d4bf	ok:AJ
+61 1d4c0	ok:AK
+61 1d4c1	ok:AL
+61 1d4c2	ok:AM
+61 1d4c3	ok:AN
+61 1d4c5	ok:AP
+61 1d4c6	ok:AQ
+61 1d4c7	ok:AR
+61 1d4c8	ok:AS
+61 1d4c9	ok:AT
+61 1d4ca	ok:AU
+61 1d4cb	ok:AV
+61 1d4cc	ok:AW
+61 1d4cd	ok:AX
+61 1d4ce	ok:AY
+61 1d4cf	ok:AZ
+61 1d4d0	ok:AA
+61 1d4d1	ok:AB
+61 1d4d2	ok:AC
+61 1d4d3	ok:AD
+61 1d4d4	ok:AE
+61 1d4d5	ok:AF
+61 1d4d6	ok:AG
+61 1d4d7	ok:AH
+61 1d4d8	ok:AI
+61 1d4d9	ok:AJ
+61 1d4da	ok:AK
+61 1d4db	ok:AL
+61 1d4dc	ok:AM
+61 1d4dd	ok:AN
+61 1d4de	ok:AO
+61 1d4df	ok:AP
+61 1d4e0	ok:AQ
+61 1d4e1	ok:AR
+61 1d4e2	ok:AS
+61 1d4e3	ok:AT
+61 1d4e4	ok:AU
+61 1d4e5	ok:AV
+61 1d4e6	ok:AW
+61 1d4e7	ok:AX
+61 1d4e8	ok:AY
+61 1d4e9	ok:AZ
+61 1d4ea	ok:AA
+61 1d4eb	ok:AB
+61 1d4ec	ok:AC
+61 1d4ed	ok:AD
+61 1d4ee	ok:AE
+61 1d4ef	ok:AF
+61 1d4f0	ok:AG
+61 1d4f1	ok:AH
+61 1d4f2	ok:AI
+61 1d4f3	ok:AJ
+61 1d4f4	ok:AK
+61 1d4f5	ok:AL
+61 1d4f6	ok:AM
+61 1d4f7	ok:AN
+61 1d4f8	ok:AO
+61 1d4f9	ok:AP
+61 1d4fa	ok:AQ
+61 1d4fb	ok:AR
+61 1d4fc	ok:AS
+61 1d4fd	ok:AT
+61 1d4fe	ok:AU
+61 1d4ff	ok:AV
+61 1d500	ok:AW
+61 1d501	ok:AX
+61 1d502	ok:AY
+61 1d503	ok:AZ
+61 1d504	ok:AA
+61 1d505	ok:AB
+61 1d507	ok:AD
+61 1d508	ok:AE
+61 1d509	ok:AF
+61 1d50a	ok:AG
+61 1d50d	ok:AJ
+61 1d50e	ok:AK
+61 1d50f	ok:AL
+61 1d510	ok:AM
+61 1d511	ok:AN
+61 1d512	ok:AO
+61 1d513	ok:AP
+61 1d514	ok:AQ
+61 1d516	ok:AS
+61 1d517	ok:AT
+61 1d518	ok:AU
+61 1d519	ok:AV
+61 1d51a	ok:AW
+61 1d51b	ok:AX
+61 1d51c	ok:AY
+61 1d51e	ok:AA
+61 1d51f	ok:AB
+61 1d520	ok:AC
+61 1d521	ok:AD
+61 1d522	ok:AE
+61 1d523	ok:AF
+61 1d524	ok:AG
+61 1d525	ok:AH
+61 1d526	ok:AI
+61 1d527	ok:AJ
+61 1d528	ok:AK
+61 1d529	ok:AL
+61 1d52a	ok:AM
+61 1d52b	ok:AN
+61 1d52c	ok:AO
+61 1d52d	ok:AP
+61 1d52e	ok:AQ
+61 1d52f	ok:AR
+61 1d530	ok:AS
+61 1d531	ok:AT
+61 1d532	ok:AU
+61 1d533	ok:AV
+61 1d534	ok:AW
+61 1d535	ok:AX
+61 1d536	ok:AY
+61 1d537	ok:AZ
+61 1d538	ok:AA
+61 1d539	ok:AB
+61 1d53b	ok:AD
+61 1d53c	ok:AE
+61 1d53d	ok:AF
+61 1d53e	ok:AG
+61 1d540	ok:AI
+61 1d541	ok:AJ
+61 1d542	ok:AK
+61 1d543	ok:AL
+61 1d544	ok:AM
+61 1d546	ok:AO
+61 1d54a	ok:AS
+61 1d54b	ok:AT
+61 1d54c	ok:AU
+61 1d54d	ok:AV
+61 1d54e	ok:AW
+61 1d54f	ok:AX
+61 1d550	ok:AY
+61 1d552	ok:AA
+61 1d553	ok:AB
+61 1d554	ok:AC
+61 1d555	ok:AD
+61 1d556	ok:AE
+61 1d557	ok:AF
+61 1d558	ok:AG
+61 1d559	ok:AH
+61 1d55a	ok:AI
+61 1d55b	ok:AJ
+61 1d55c	ok:AK
+61 1d55d	ok:AL
+61 1d55e	ok:AM
+61 1d55f	ok:AN
+61 1d560	ok:AO
+61 1d561	ok:AP
+61 1d562	ok:AQ
+61 1d563	ok:AR
+61 1d564	ok:AS
+61 1d565	ok:AT
+61 1d566	ok:AU
+61 1d567	ok:AV
+61 1d568	ok:AW
+61 1d569	ok:AX
+61 1d56a	ok:AY
+61 1d56b	ok:AZ
+61 1d56c	ok:AA
+61 1d56d	ok:AB
+61 1d56e	ok:AC
+61 1d56f	ok:AD
+61 1d570	ok:AE
+61 1d571	ok:AF
+61 1d572	ok:AG
+61 1d573	ok:AH
+61 1d574	ok:AI
+61 1d575	ok:AJ
+61 1d576	ok:AK
+61 1d577	ok:AL
+61 1d578	ok:AM
+61 1d579	ok:AN
+61 1d57a	ok:AO
+61 1d57b	ok:AP
+61 1d57c	ok:AQ
+61 1d57d	ok:AR
+61 1d57e	ok:AS
+61 1d57f	ok:AT
+61 1d580	ok:AU
+61 1d581	ok:AV
+61 1d582	ok:AW
+61 1d583	ok:AX
+61 1d584	ok:AY
+61 1d585	ok:AZ
+61 1d586	ok:AA
+61 1d587	ok:AB
+61 1d588	ok:AC
+61 1d589	ok:AD
+61 1d58a	ok:AE
+61 1d58b	ok:AF
+61 1d58c	ok:AG
+61 1d58d	ok:AH
+61 1d58e	ok:AI
+61 1d58f	ok:AJ
+61 1d590	ok:AK
+61 1d591	ok:AL
+61 1d592	ok:AM
+61 1d593	ok:AN
+61 1d594	ok:AO
+61 1d595	ok:AP
+61 1d596	ok:AQ
+61 1d597	ok:AR
+61 1d598	ok:AS
+61 1d599	ok:AT
+61 1d59a	ok:AU
+61 1d59b	ok:AV
+61 1d59c	ok:AW
+61 1d59d	ok:AX
+61 1d59e	ok:AY
+61 1d59f	ok:AZ
+61 1d5a0	ok:AA
+61 1d5a1	ok:AB
+61 1d5a2	ok:AC
+61 1d5a3	ok:AD
+61 1d5a4	ok:AE
+61 1d5a5	ok:AF
+61 1d5a6	ok:AG
+61 1d5a7	ok:AH
+61 1d5a8	ok:AI
+61 1d5a9	ok:AJ
+61 1d5aa	ok:AK
+61 1d5ab	ok:AL
+61 1d5ac	ok:AM
+61 1d5ad	ok:AN
+61 1d5ae	ok:AO
+61 1d5af	ok:AP
+61 1d5b0	ok:AQ
+61 1d5b1	ok:AR
+61 1d5b2	ok:AS
+61 1d5b3	ok:AT
+61 1d5b4	ok:AU
+61 1d5b5	ok:AV
+61 1d5b6	ok:AW
+61 1d5b7	ok:AX
+61 1d5b8	ok:AY
+61 1d5b9	ok:AZ
+61 1d5ba	ok:AA
+61 1d5bb	ok:AB
+61 1d5bc	ok:AC
+61 1d5bd	ok:AD
+61 1d5be	ok:AE
+61 1d5bf	ok:AF
+61 1d5c0	ok:AG
+61 1d5c1	ok:AH
+61 1d5c2	ok:AI
+61 1d5c3	ok:AJ
+61 1d5c4	ok:AK
+61 1d5c5	ok:AL
+61 1d5c6	ok:AM
+61 1d5c7	ok:AN
+61 1d5c8	ok:AO
+61 1d5c9	ok:AP
+61 1d5ca	ok:AQ
+61 1d5cb	ok:AR
+61 1d5cc	ok:AS
+61 1d5cd	ok:AT
+61 1d5ce	ok:AU
+61 1d5cf	ok:AV
+61 1d5d0	ok:AW
+61 1d5d1	ok:AX
+61 1d5d2	ok:AY
+61 1d5d3	ok:AZ
+61 1d5d4	ok:AA
+61 1d5d5	ok:AB
+61 1d5d6	ok:AC
+61 1d5d7	ok:AD
+61 1d5d8	ok:AE
+61 1d5d9	ok:AF
+61 1d5da	ok:AG
+61 1d5db	ok:AH
+61 1d5dc	ok:AI
+61 1d5dd	ok:AJ
+61 1d5de	ok:AK
+61 1d5df	ok:AL
+61 1d5e0	ok:AM
+61 1d5e1	ok:AN
+61 1d5e2	ok:AO
+61 1d5e3	ok:AP
+61 1d5e4	ok:AQ
+61 1d5e5	ok:AR
+61 1d5e6	ok:AS
+61 1d5e7	ok:AT
+61 1d5e8	ok:AU
+61 1d5e9	ok:AV
+61 1d5ea	ok:AW
+61 1d5eb	ok:AX
+61 1d5ec	ok:AY
+61 1d5ed	ok:AZ
+61 1d5ee	ok:AA
+61 1d5ef	ok:AB
+61 1d5f0	ok:AC
+61 1d5f1	ok:AD
+61 1d5f2	ok:AE
+61 1d5f3	ok:AF
+61 1d5f4	ok:AG
+61 1d5f5	ok:AH
+61 1d5f6	ok:AI
+61 1d5f7	ok:AJ
+61 1d5f8	ok:AK
+61 1d5f9	ok:AL
+61 1d5fa	ok:AM
+61 1d5fb	ok:AN
+61 1d5fc	ok:AO
+61 1d5fd	ok:AP
+61 1d5fe	ok:AQ
+61 1d5ff	ok:AR
+61 1d600	ok:AS
+61 1d601	ok:AT
+61 1d602	ok:AU
+61 1d603	ok:AV
+61 1d604	ok:AW
+61 1d605	ok:AX
+61 1d606	ok:AY
+61 1d607	ok:AZ
+61 1d608	ok:AA
+61 1d609	ok:AB
+61 1d60a	ok:AC
+61 1d60b	ok:AD
+61 1d60c	ok:AE
+61 1d60d	ok:AF
+61 1d60e	ok:AG
+61 1d60f	ok:AH
+61 1d610	ok:AI
+61 1d611	ok:AJ
+61 1d612	ok:AK
+61 1d613	ok:AL
+61 1d614	ok:AM
+61 1d615	ok:AN
+61 1d616	ok:AO
+61 1d617	ok:AP
+61 1d618	ok:AQ
+61 1d619	ok:AR
+61 1d61a	ok:AS
+61 1d61b	ok:AT
+61 1d61c	ok:AU
+61 1d61d	ok:AV
+61 1d61e	ok:AW
+61 1d61f	ok:AX
+61 1d620	ok:AY
+61 1d621	ok:AZ
+61 1d622	ok:AA
+61 1d623	ok:AB
+61 1d624	ok:AC
+61 1d625	ok:AD
+61 1d626	ok:AE
+61 1d627	ok:AF
+61 1d628	ok:AG
+61 1d629	ok:AH
+61 1d62a	ok:AI
+61 1d62b	ok:AJ
+61 1d62c	ok:AK
+61 1d62d	ok:AL
+61 1d62e	ok:AM
+61 1d62f	ok:AN
+61 1d630	ok:AO
+61 1d631	ok:AP
+61 1d632	ok:AQ
+61 1d633	ok:AR
+61 1d634	ok:AS
+61 1d635	ok:AT
+61 1d636	ok:AU
+61 1d637	ok:AV
+61 1d638	ok:AW
+61 1d639	ok:AX
+61 1d63a	ok:AY
+61 1d63b	ok:AZ
+61 1d63c	ok:AA
+61 1d63d	ok:AB
+61 1d63e	ok:AC
+61 1d63f	ok:AD
+61 1d640	ok:AE
+61 1d641	ok:AF
+61 1d642	ok:AG
+61 1d643	ok:AH
+61 1d644	ok:AI
+61 1d645	ok:AJ
+61 1d646	ok:AK
+61 1d647	ok:AL
+61 1d648	ok:AM
+61 1d649	ok:AN
+61 1d64a	ok:AO
+61 1d64b	ok:AP
+61 1d64c	ok:AQ
+61 1d64d	ok:AR
+61 1d64e	ok:AS
+61 1d64f	ok:AT
+61 1d650	ok:AU
+61 1d651	ok:AV
+61 1d652	ok:AW
+61 1d653	ok:AX
+61 1d654	ok:AY
+61 1d655	ok:AZ
+61 1d656	ok:AA
+61 1d657	ok:AB
+61 1d658	ok:AC
+61 1d659	ok:AD
+61 1d65a	ok:AE
+61 1d65b	ok:AF
+61 1d65c	ok:AG
+61 1d65d	ok:AH
+61 1d65e	ok:AI
+61 1d65f	ok:AJ
+61 1d660	ok:AK
+61 1d661	ok:AL
+61 1d662	ok:AM
+61 1d663	ok:AN
+61 1d664	ok:AO
+61 1d665	ok:AP
+61 1d666	ok:AQ
+61 1d667	ok:AR
+61 1d668	ok:AS
+61 1d669	ok:AT
+61 1d66a	ok:AU
+61 1d66b	ok:AV
+61 1d66c	ok:AW
+61 1d66d	ok:AX
+61 1d66e	ok:AY
+61 1d66f	ok:AZ
+61 1d670	ok:AA
+61 1d671	ok:AB
+61 1d672	ok:AC
+61 1d673	ok:AD
+61 1d674	ok:AE
+61 1d675	ok:AF
+61 1d676	ok:AG
+61 1d677	ok:AH
+61 1d678	ok:AI
+61 1d679	ok:AJ
+61 1d67a	ok:AK
+61 1d67b	ok:AL
+61 1d67c	ok:AM
+61 1d67d	ok:AN
+61 1d67e	ok:AO
+61 1d67f	ok:AP
+61 1d680	ok:AQ
+61 1d681	ok:AR
+61 1d682	ok:AS
+61 1d683	ok:AT
+61 1d684	ok:AU
+61 1d685	ok:AV
+61 1d686	ok:AW
+61 1d687	ok:AX
+61 1d688	ok:AY
+61 1d689	ok:AZ
+61 1d68a	ok:AA
+61 1d68b	ok:AB
+61 1d68c	ok:AC
+61 1d68d	ok:AD
+61 1d68e	ok:AE
+61 1d68f	ok:AF
+61 1d690	ok:AG
+61 1d691	ok:AH
+61 1d692	ok:AI
+61 1d693	ok:AJ
+61 1d694	ok:AK
+61 1d695	ok:AL
+61 1d696	ok:AM
+61 1d697	ok:AN
+61 1d698	ok:AO
+61 1d699	ok:AP
+61 1d69a	ok:AQ
+61 1d69b	ok:AR
+61 1d69c	ok:AS
+61 1d69d	ok:AT
+61 1d69e	ok:AU
+61 1d69f	ok:AV
+61 1d6a0	ok:AW
+61 1d6a1	ok:AX
+61 1d6a2	ok:AY
+61 1d6a3	ok:AZ
+61 1d6a4	ok:AI
+61 1d7ce	ok:A0
+61 1d7cf	ok:A1
+61 1d7d0	ok:A2
+61 1d7d1	ok:A3
+61 1d7d2	ok:A4
+61 1d7d3	ok:A5
+61 1d7d4	ok:A6
+61 1d7d5	ok:A7
+61 1d7d6	ok:A8
+61 1d7d7	ok:A9
+61 1d7d8	ok:A0
+61 1d7d9	ok:A1
+61 1d7da	ok:A2
+61 1d7db	ok:A3
+61 1d7dc	ok:A4
+61 1d7dd	ok:A5
+61 1d7de	ok:A6
+61 1d7df	ok:A7
+61 1d7e0	ok:A8
+61 1d7e1	ok:A9
+61 1d7e2	ok:A0
+61 1d7e3	ok:A1
+61 1d7e4	ok:A2
+61 1d7e5	ok:A3
+61 1d7e6	ok:A4
+61 1d7e7	ok:A5
+61 1d7e8	ok:A6
+61 1d7e9	ok:A7
+61 1d7ea	ok:A8
+61 1d7eb	ok:A9
+61 1d7ec	ok:A0
+61 1d7ed	ok:A1
+61 1d7ee	ok:A2
+61 1d7ef	ok:A3
+61 1d7f0	ok:A4
+61 1d7f1	ok:A5
+61 1d7f2	ok:A6
+61 1d7f3	ok:A7
+61 1d7f4	ok:A8
+61 1d7f5	ok:A9
+61 1d7f6	ok:A0
+61 1d7f7	ok:A1
+61 1d7f8	ok:A2
+61 1d7f9	ok:A3
+61 1d7fa	ok:A4
+61 1d7fb	ok:A5
+61 1d7fc	ok:A6
+61 1d7fd	ok:A7
+61 1d7fe	ok:A8
+61 1d7ff	ok:A9
+61 1f12b	ok:AC
+61 1f12c	ok:AR
+61 1f12d	ok:ACD
+61 1f12e	ok:AWZ
+61 1f130	ok:AA
+61 1f131	ok:AB
+61 1f132	ok:AC
+61 1f133	ok:AD
+61 1f134	ok:AE
+61 1f135	ok:AF
+61 1f136	ok:AG
+61 1f137	ok:AH
+61 1f138	ok:AI
+61 1f139	ok:AJ
+61 1f13a	ok:AK
+61 1f13b	ok:AL
+61 1f13c	ok:AM
+61 1f13d	ok:AN
+61 1f13e	ok:AO
+61 1f13f	ok:AP
+61 1f140	ok:AQ
+61 1f141	ok:AR
+61 1f142	ok:AS
+61 1f143	ok:AT
+61 1f144	ok:AU
+61 1f145	ok:AV
+61 1f146	ok:AW
+61 1f147	ok:AX
+61 1f148	ok:AY
+61 1f149	ok:AZ
+61 1f14a	ok:AHV
+61 1f14b	ok:AMV
+61 1f14c	ok:ASD
+61 1f14d	ok:ASS
+61 1f14e	ok:APPV
+61 1f14f	ok:AWC
+61 1f16a	ok:AMC
+61 1f16b	ok:AMD
+61 1f16c	ok:AMR
+61 1f190	ok:ADJ
+61 1fbf0	ok:A0
+61 1fbf1	ok:A1
+61 1fbf2	ok:A2
+61 1fbf3	ok:A3
+61 1fbf4	ok:A4
+61 1fbf5	ok:A5
+61 1fbf6	ok:A6
+61 1fbf7	ok:A7
+61 1fbf8	ok:A8
+61 1fbf9	ok:A9
+4f 9	ok:O
+4f a	ok:O
+4f b	ok:O
+4f c	ok:O
+4f d	ok:O
+4f 1c	ok:O
+4f 1d	ok:O
+4f 1e	ok:O
+4f 1f	ok:O
+4f 20	ok:O
+4f 30	ok:O0
+4f 31	ok:O1
+4f 32	ok:O2
+4f 33	ok:O3
+4f 34	ok:O4
+4f 35	ok:O5
+4f 36	ok:O6
+4f 37	ok:O7
+4f 38	ok:O8
+4f 39	ok:O9
+4f 41	ok:OA
+4f 42	ok:OB
+4f 43	ok:OC
+4f 44	ok:OD
+4f 45	ok:OE
+4f 46	ok:OF
+4f 47	ok:OG
+4f 48	ok:OH
+4f 49	ok:OI
+4f 4a	ok:OJ
+4f 4b	ok:OK
+4f 4c	ok:OL
+4f 4d	ok:OM
+4f 4e	ok:ON
+4f 4f	ok:OO
+4f 50	ok:OP
+4f 51	ok:OQ
+4f 52	ok:OR
+4f 53	ok:OS
+4f 54	ok:OT
+4f 55	ok:OU
+4f 56	ok:OV
+4f 57	ok:OW
+4f 58	ok:OX
+4f 59	ok:OY
+4f 5a	ok:OZ
+4f 61	ok:OA
+4f 62	ok:OB
+4f 63	ok:OC
+4f 64	ok:OD
+4f 65	ok:OE
+4f 66	ok:OF
+4f 67	ok:OG
+4f 68	ok:OH
+4f 69	ok:OI
+4f 6a	ok:OJ
+4f 6b	ok:OK
+4f 6c	ok:OL
+4f 6d	ok:OM
+4f 6e	ok:ON
+4f 6f	ok:OO
+4f 70	ok:OP
+4f 71	ok:OQ
+4f 72	ok:OR
+4f 73	ok:OS
+4f 74	ok:OT
+4f 75	ok:OU
+4f 76	ok:OV
+4f 77	ok:OW
+4f 78	ok:OX
+4f 79	ok:OY
+4f 7a	ok:OZ
+4f 85	ok:O
+4f a0	ok:O
+4f aa	ok:OA
+4f b2	ok:O2
+4f b3	ok:O3
+4f b9	ok:O1
+4f ba	ok:OO
+4f c4	ok:OÄ
+4f d6	ok:OÖ
+4f dc	ok:OÜ
+4f e4	ok:OÄ
+4f f6	ok:OÖ
+4f fc	ok:OÜ
+4f 131	ok:OI
+4f 132	ok:OIJ
+4f 133	ok:OIJ
+4f 17f	ok:OS
+4f 1c7	ok:OLJ
+4f 1c8	ok:OLJ
+4f 1c9	ok:OLJ
+4f 1ca	ok:ONJ
+4f 1cb	ok:ONJ
+4f 1cc	ok:ONJ
+4f 1f1	ok:ODZ
+4f 1f2	ok:ODZ
+4f 1f3	ok:ODZ
+4f 2b0	ok:OH
+4f 2b2	ok:OJ
+4f 2b3	ok:OR
+4f 2b7	ok:OW
+4f 2b8	ok:OY
+4f 2e1	ok:OL
+4f 2e2	ok:OS
+4f 2e3	ok:OX
+4f 308	ok:Ö
+4f 1680	ok:O
+4f 1d2c	ok:OA
+4f 1d2e	ok:OB
+4f 1d30	ok:OD
+4f 1d31	ok:OE
+4f 1d33	ok:OG
+4f 1d34	ok:OH
+4f 1d35	ok:OI
+4f 1d36	ok:OJ
+4f 1d37	ok:OK
+4f 1d38	ok:OL
+4f 1d39	ok:OM
+4f 1d3a	ok:ON
+4f 1d3c	ok:OO
+4f 1d3e	ok:OP
+4f 1d3f	ok:OR
+4f 1d40	ok:OT
+4f 1d41	ok:OU
+4f 1d42	ok:OW
+4f 1d43	ok:OA
+4f 1d47	ok:OB
+4f 1d48	ok:OD
+4f 1d49	ok:OE
+4f 1d4d	ok:OG
+4f 1d4f	ok:OK
+4f 1d50	ok:OM
+4f 1d52	ok:OO
+4f 1d56	ok:OP
+4f 1d57	ok:OT
+4f 1d58	ok:OU
+4f 1d5b	ok:OV
+4f 1d62	ok:OI
+4f 1d63	ok:OR
+4f 1d64	ok:OU
+4f 1d65	ok:OV
+4f 1d9c	ok:OC
+4f 1da0	ok:OF
+4f 1dbb	ok:OZ
+4f 2000	ok:O
+4f 2001	ok:O
+4f 2002	ok:O
+4f 2003	ok:O
+4f 2004	ok:O
+4f 2005	ok:O
+4f 2006	ok:O
+4f 2007	ok:O
+4f 2008	ok:O
+4f 2009	ok:O
+4f 200a	ok:O
+4f 2028	ok:O
+4f 2029	ok:O
+4f 202f	ok:O
+4f 205f	ok:O
+4f 2070	ok:O0
+4f 2071	ok:OI
+4f 2074	ok:O4
+4f 2075	ok:O5
+4f 2076	ok:O6
+4f 2077	ok:O7
+4f 2078	ok:O8
+4f 2079	ok:O9
+4f 207f	ok:ON
+4f 2080	ok:O0
+4f 2081	ok:O1
+4f 2082	ok:O2
+4f 2083	ok:O3
+4f 2084	ok:O4
+4f 2085	ok:O5
+4f 2086	ok:O6
+4f 2087	ok:O7
+4f 2088	ok:O8
+4f 2089	ok:O9
+4f 2090	ok:OA
+4f 2091	ok:OE
+4f 2092	ok:OO
+4f 2093	ok:OX
+4f 2095	ok:OH
+4f 2096	ok:OK
+4f 2097	ok:OL
+4f 2098	ok:OM
+4f 2099	ok:ON
+4f 209a	ok:OP
+4f 209b	ok:OS
+4f 209c	ok:OT
+4f 20a8	ok:ORS
+4f 2102	ok:OC
+4f 210a	ok:OG
+4f 210b	ok:OH
+4f 210c	ok:OH
+4f 210d	ok:OH
+4f 210e	ok:OH
+4f 2110	ok:OI
+4f 2111	ok:OI
+4f 2112	ok:OL
+4f 2113	ok:OL
+4f 2115	ok:ON
+4f 2116	ok:ONO
+4f 2119	ok:OP
+4f 211a	ok:OQ
+4f 211b	ok:OR
+4f 211c	ok:OR
+4f 211d	ok:OR
+4f 2120	ok:OSM
+4f 2121	ok:OTEL
+4f 2122	ok:OTM
+4f 2124	ok:OZ
+4f 2128	ok:OZ
+4f 212a	ok:OK
+4f 212c	ok:OB
+4f 212d	ok:OC
+4f 212f	ok:OE
+4f 2130	ok:OE
+4f 2131	ok:OF
+4f 2133	ok:OM
+4f 2134	ok:OO
+4f 2139	ok:OI
+4f 213b	ok:OFAX
+4f 2145	ok:OD
+4f 2146	ok:OD
+4f 2147	ok:OE
+4f 2148	ok:OI
+4f 2149	ok:OJ
+4f 2160	ok:OI
+4f 2161	ok:OII
+4f 2162	ok:OIII
+4f 2163	ok:OIV
+4f 2164	ok:OV
+4f 2165	ok:OVI
+4f 2166	ok:OVII
+4f 2167	ok:OVIII
+4f 2168	ok:OIX
+4f 2169	ok:OX
+4f 216a	ok:OXI
+4f 216b	ok:OXII
+4f 216c	ok:OL
+4f 216d	ok:OC
+4f 216e	ok:OD
+4f 216f	ok:OM
+4f 2170	ok:OI
+4f 2171	ok:OII
+4f 2172	ok:OIII
+4f 2173	ok:OIV
+4f 2174	ok:OV
+4f 2175	ok:OVI
+4f 2176	ok:OVII
+4f 2177	ok:OVIII
+4f 2178	ok:OIX
+4f 2179	ok:OX
+4f 217a	ok:OXI
+4f 217b	ok:OXII
+4f 217c	ok:OL
+4f 217d	ok:OC
+4f 217e	ok:OD
+4f 217f	ok:OM
+4f 2460	ok:O1
+4f 2461	ok:O2
+4f 2462	ok:O3
+4f 2463	ok:O4
+4f 2464	ok:O5
+4f 2465	ok:O6
+4f 2466	ok:O7
+4f 2467	ok:O8
+4f 2468	ok:O9
+4f 2469	ok:O10
+4f 246a	ok:O11
+4f 246b	ok:O12
+4f 246c	ok:O13
+4f 246d	ok:O14
+4f 246e	ok:O15
+4f 246f	ok:O16
+4f 2470	ok:O17
+4f 2471	ok:O18
+4f 2472	ok:O19
+4f 2473	ok:O20
+4f 24b6	ok:OA
+4f 24b7	ok:OB
+4f 24b8	ok:OC
+4f 24b9	ok:OD
+4f 24ba	ok:OE
+4f 24bb	ok:OF
+4f 24bc	ok:OG
+4f 24bd	ok:OH
+4f 24be	ok:OI
+4f 24bf	ok:OJ
+4f 24c0	ok:OK
+4f 24c1	ok:OL
+4f 24c2	ok:OM
+4f 24c3	ok:ON
+4f 24c4	ok:OO
+4f 24c5	ok:OP
+4f 24c6	ok:OQ
+4f 24c7	ok:OR
+4f 24c8	ok:OS
+4f 24c9	ok:OT
+4f 24ca	ok:OU
+4f 24cb	ok:OV
+4f 24cc	ok:OW
+4f 24cd	ok:OX
+4f 24ce	ok:OY
+4f 24cf	ok:OZ
+4f 24d0	ok:OA
+4f 24d1	ok:OB
+4f 24d2	ok:OC
+4f 24d3	ok:OD
+4f 24d4	ok:OE
+4f 24d5	ok:OF
+4f 24d6	ok:OG
+4f 24d7	ok:OH
+4f 24d8	ok:OI
+4f 24d9	ok:OJ
+4f 24da	ok:OK
+4f 24db	ok:OL
+4f 24dc	ok:OM
+4f 24dd	ok:ON
+4f 24de	ok:OO
+4f 24df	ok:OP
+4f 24e0	ok:OQ
+4f 24e1	ok:OR
+4f 24e2	ok:OS
+4f 24e3	ok:OT
+4f 24e4	ok:OU
+4f 24e5	ok:OV
+4f 24e6	ok:OW
+4f 24e7	ok:OX
+4f 24e8	ok:OY
+4f 24e9	ok:OZ
+4f 24ea	ok:O0
+4f 2c7c	ok:OJ
+4f 2c7d	ok:OV
+4f 3000	ok:O
+4f 3250	ok:OPTE
+4f 3251	ok:O21
+4f 3252	ok:O22
+4f 3253	ok:O23
+4f 3254	ok:O24
+4f 3255	ok:O25
+4f 3256	ok:O26
+4f 3257	ok:O27
+4f 3258	ok:O28
+4f 3259	ok:O29
+4f 325a	ok:O30
+4f 325b	ok:O31
+4f 325c	ok:O32
+4f 325d	ok:O33
+4f 325e	ok:O34
+4f 325f	ok:O35
+4f 32b1	ok:O36
+4f 32b2	ok:O37
+4f 32b3	ok:O38
+4f 32b4	ok:O39
+4f 32b5	ok:O40
+4f 32b6	ok:O41
+4f 32b7	ok:O42
+4f 32b8	ok:O43
+4f 32b9	ok:O44
+4f 32ba	ok:O45
+4f 32bb	ok:O46
+4f 32bc	ok:O47
+4f 32bd	ok:O48
+4f 32be	ok:O49
+4f 32bf	ok:O50
+4f 32cc	ok:OHG
+4f 32cd	ok:OERG
+4f 32ce	ok:OEV
+4f 32cf	ok:OLTD
+4f 3371	ok:OHPA
+4f 3372	ok:ODA
+4f 3373	ok:OAU
+4f 3374	ok:OBAR
+4f 3375	ok:OOV
+4f 3376	ok:OPC
+4f 3377	ok:ODM
+4f 3378	ok:ODM2
+4f 3379	ok:ODM3
+4f 337a	ok:OIU
+4f 3380	ok:OPA
+4f 3381	ok:ONA
+4f 3383	ok:OMA
+4f 3384	ok:OKA
+4f 3385	ok:OKB
+4f 3386	ok:OMB
+4f 3387	ok:OGB
+4f 3388	ok:OCAL
+4f 3389	ok:OKCAL
+4f 338a	ok:OPF
+4f 338b	ok:ONF
+4f 338e	ok:OMG
+4f 338f	ok:OKG
+4f 3390	ok:OHZ
+4f 3391	ok:OKHZ
+4f 3392	ok:OMHZ
+4f 3393	ok:OGHZ
+4f 3394	ok:OTHZ
+4f 3396	ok:OML
+4f 3397	ok:ODL
+4f 3398	ok:OKL
+4f 3399	ok:OFM
+4f 339a	ok:ONM
+4f 339c	ok:OMM
+4f 339d	ok:OCM
+4f 339e	ok:OKM
+4f 339f	ok:OMM2
+4f 33a0	ok:OCM2
+4f 33a1	ok:OM2
+4f 33a2	ok:OKM2
+4f 33a3	ok:OMM3
+4f 33a4	ok:OCM3
+4f 33a5	ok:OM3
+4f 33a6	ok:OKM3
+4f 33a9	ok:OPA
+4f 33aa	ok:OKPA
+4f 33ab	ok:OMPA
+4f 33ac	ok:OGPA
+4f 33ad	ok:ORAD
+4f 33b0	ok:OPS
+4f 33b1	ok:ONS
+4f 33b3	ok:OMS
+4f 33b4	ok:OPV
+4f 33b5	ok:ONV
+4f 33b7	ok:OMV
+4f 33b8	ok:OKV
+4f 33b9	ok:OMV
+4f 33ba	ok:OPW
+4f 33bb	ok:ONW
+4f 33bd	ok:OMW
+4f 33be	ok:OKW
+4f 33bf	ok:OMW
+4f 33c3	ok:OBQ
+4f 33c4	ok:OCC
+4f 33c5	ok:OCD
+4f 33c8	ok:ODB
+4f 33c9	ok:OGY
+4f 33ca	ok:OHA
+4f 33cb	ok:OHP
+4f 33cc	ok:OIN
+4f 33cd	ok:OKK
+4f 33ce	ok:OKM
+4f 33cf	ok:OKT
+4f 33d0	ok:OLM
+4f 33d1	ok:OLN
+4f 33d2	ok:OLOG
+4f 33d3	ok:OLX
+4f 33d4	ok:OMB
+4f 33d5	ok:OMIL
+4f 33d6	ok:OMOL
+4f 33d7	ok:OPH
+4f 33d9	ok:OPPM
+4f 33da	ok:OPR
+4f 33db	ok:OSR
+4f 33dc	ok:OSV
+4f 33dd	ok:OWB
+4f 33ff	ok:OGAL
+4f a7f2	ok:OC
+4f a7f3	ok:OF
+4f a7f4	ok:OQ
+4f fb00	ok:OFF
+4f fb01	ok:OFI
+4f fb02	ok:OFL
+4f fb03	ok:OFFI
+4f fb04	ok:OFFL
+4f fb05	ok:OST
+4f fb06	ok:OST
+4f ff10	ok:O0
+4f ff11	ok:O1
+4f ff12	ok:O2
+4f ff13	ok:O3
+4f ff14	ok:O4
+4f ff15	ok:O5
+4f ff16	ok:O6
+4f ff17	ok:O7
+4f ff18	ok:O8
+4f ff19	ok:O9
+4f ff21	ok:OA
+4f ff22	ok:OB
+4f ff23	ok:OC
+4f ff24	ok:OD
+4f ff25	ok:OE
+4f ff26	ok:OF
+4f ff27	ok:OG
+4f ff28	ok:OH
+4f ff29	ok:OI
+4f ff2a	ok:OJ
+4f ff2b	ok:OK
+4f ff2c	ok:OL
+4f ff2d	ok:OM
+4f ff2e	ok:ON
+4f ff2f	ok:OO
+4f ff30	ok:OP
+4f ff31	ok:OQ
+4f ff32	ok:OR
+4f ff33	ok:OS
+4f ff34	ok:OT
+4f ff35	ok:OU
+4f ff36	ok:OV
+4f ff37	ok:OW
+4f ff38	ok:OX
+4f ff39	ok:OY
+4f ff3a	ok:OZ
+4f ff41	ok:OA
+4f ff42	ok:OB
+4f ff43	ok:OC
+4f ff44	ok:OD
+4f ff45	ok:OE
+4f ff46	ok:OF
+4f ff47	ok:OG
+4f ff48	ok:OH
+4f ff49	ok:OI
+4f ff4a	ok:OJ
+4f ff4b	ok:OK
+4f ff4c	ok:OL
+4f ff4d	ok:OM
+4f ff4e	ok:ON
+4f ff4f	ok:OO
+4f ff50	ok:OP
+4f ff51	ok:OQ
+4f ff52	ok:OR
+4f ff53	ok:OS
+4f ff54	ok:OT
+4f ff55	ok:OU
+4f ff56	ok:OV
+4f ff57	ok:OW
+4f ff58	ok:OX
+4f ff59	ok:OY
+4f ff5a	ok:OZ
+4f 107a5	ok:OQ
+4f 1ccd6	ok:OA
+4f 1ccd7	ok:OB
+4f 1ccd8	ok:OC
+4f 1ccd9	ok:OD
+4f 1ccda	ok:OE
+4f 1ccdb	ok:OF
+4f 1ccdc	ok:OG
+4f 1ccdd	ok:OH
+4f 1ccde	ok:OI
+4f 1ccdf	ok:OJ
+4f 1cce0	ok:OK
+4f 1cce1	ok:OL
+4f 1cce2	ok:OM
+4f 1cce3	ok:ON
+4f 1cce4	ok:OO
+4f 1cce5	ok:OP
+4f 1cce6	ok:OQ
+4f 1cce7	ok:OR
+4f 1cce8	ok:OS
+4f 1cce9	ok:OT
+4f 1ccea	ok:OU
+4f 1cceb	ok:OV
+4f 1ccec	ok:OW
+4f 1cced	ok:OX
+4f 1ccee	ok:OY
+4f 1ccef	ok:OZ
+4f 1ccf0	ok:O0
+4f 1ccf1	ok:O1
+4f 1ccf2	ok:O2
+4f 1ccf3	ok:O3
+4f 1ccf4	ok:O4
+4f 1ccf5	ok:O5
+4f 1ccf6	ok:O6
+4f 1ccf7	ok:O7
+4f 1ccf8	ok:O8
+4f 1ccf9	ok:O9
+4f 1d400	ok:OA
+4f 1d401	ok:OB
+4f 1d402	ok:OC
+4f 1d403	ok:OD
+4f 1d404	ok:OE
+4f 1d405	ok:OF
+4f 1d406	ok:OG
+4f 1d407	ok:OH
+4f 1d408	ok:OI
+4f 1d409	ok:OJ
+4f 1d40a	ok:OK
+4f 1d40b	ok:OL
+4f 1d40c	ok:OM
+4f 1d40d	ok:ON
+4f 1d40e	ok:OO
+4f 1d40f	ok:OP
+4f 1d410	ok:OQ
+4f 1d411	ok:OR
+4f 1d412	ok:OS
+4f 1d413	ok:OT
+4f 1d414	ok:OU
+4f 1d415	ok:OV
+4f 1d416	ok:OW
+4f 1d417	ok:OX
+4f 1d418	ok:OY
+4f 1d419	ok:OZ
+4f 1d41a	ok:OA
+4f 1d41b	ok:OB
+4f 1d41c	ok:OC
+4f 1d41d	ok:OD
+4f 1d41e	ok:OE
+4f 1d41f	ok:OF
+4f 1d420	ok:OG
+4f 1d421	ok:OH
+4f 1d422	ok:OI
+4f 1d423	ok:OJ
+4f 1d424	ok:OK
+4f 1d425	ok:OL
+4f 1d426	ok:OM
+4f 1d427	ok:ON
+4f 1d428	ok:OO
+4f 1d429	ok:OP
+4f 1d42a	ok:OQ
+4f 1d42b	ok:OR
+4f 1d42c	ok:OS
+4f 1d42d	ok:OT
+4f 1d42e	ok:OU
+4f 1d42f	ok:OV
+4f 1d430	ok:OW
+4f 1d431	ok:OX
+4f 1d432	ok:OY
+4f 1d433	ok:OZ
+4f 1d434	ok:OA
+4f 1d435	ok:OB
+4f 1d436	ok:OC
+4f 1d437	ok:OD
+4f 1d438	ok:OE
+4f 1d439	ok:OF
+4f 1d43a	ok:OG
+4f 1d43b	ok:OH
+4f 1d43c	ok:OI
+4f 1d43d	ok:OJ
+4f 1d43e	ok:OK
+4f 1d43f	ok:OL
+4f 1d440	ok:OM
+4f 1d441	ok:ON
+4f 1d442	ok:OO
+4f 1d443	ok:OP
+4f 1d444	ok:OQ
+4f 1d445	ok:OR
+4f 1d446	ok:OS
+4f 1d447	ok:OT
+4f 1d448	ok:OU
+4f 1d449	ok:OV
+4f 1d44a	ok:OW
+4f 1d44b	ok:OX
+4f 1d44c	ok:OY
+4f 1d44d	ok:OZ
+4f 1d44e	ok:OA
+4f 1d44f	ok:OB
+4f 1d450	ok:OC
+4f 1d451	ok:OD
+4f 1d452	ok:OE
+4f 1d453	ok:OF
+4f 1d454	ok:OG
+4f 1d456	ok:OI
+4f 1d457	ok:OJ
+4f 1d458	ok:OK
+4f 1d459	ok:OL
+4f 1d45a	ok:OM
+4f 1d45b	ok:ON
+4f 1d45c	ok:OO
+4f 1d45d	ok:OP
+4f 1d45e	ok:OQ
+4f 1d45f	ok:OR
+4f 1d460	ok:OS
+4f 1d461	ok:OT
+4f 1d462	ok:OU
+4f 1d463	ok:OV
+4f 1d464	ok:OW
+4f 1d465	ok:OX
+4f 1d466	ok:OY
+4f 1d467	ok:OZ
+4f 1d468	ok:OA
+4f 1d469	ok:OB
+4f 1d46a	ok:OC
+4f 1d46b	ok:OD
+4f 1d46c	ok:OE
+4f 1d46d	ok:OF
+4f 1d46e	ok:OG
+4f 1d46f	ok:OH
+4f 1d470	ok:OI
+4f 1d471	ok:OJ
+4f 1d472	ok:OK
+4f 1d473	ok:OL
+4f 1d474	ok:OM
+4f 1d475	ok:ON
+4f 1d476	ok:OO
+4f 1d477	ok:OP
+4f 1d478	ok:OQ
+4f 1d479	ok:OR
+4f 1d47a	ok:OS
+4f 1d47b	ok:OT
+4f 1d47c	ok:OU
+4f 1d47d	ok:OV
+4f 1d47e	ok:OW
+4f 1d47f	ok:OX
+4f 1d480	ok:OY
+4f 1d481	ok:OZ
+4f 1d482	ok:OA
+4f 1d483	ok:OB
+4f 1d484	ok:OC
+4f 1d485	ok:OD
+4f 1d486	ok:OE
+4f 1d487	ok:OF
+4f 1d488	ok:OG
+4f 1d489	ok:OH
+4f 1d48a	ok:OI
+4f 1d48b	ok:OJ
+4f 1d48c	ok:OK
+4f 1d48d	ok:OL
+4f 1d48e	ok:OM
+4f 1d48f	ok:ON
+4f 1d490	ok:OO
+4f 1d491	ok:OP
+4f 1d492	ok:OQ
+4f 1d493	ok:OR
+4f 1d494	ok:OS
+4f 1d495	ok:OT
+4f 1d496	ok:OU
+4f 1d497	ok:OV
+4f 1d498	ok:OW
+4f 1d499	ok:OX
+4f 1d49a	ok:OY
+4f 1d49b	ok:OZ
+4f 1d49c	ok:OA
+4f 1d49e	ok:OC
+4f 1d49f	ok:OD
+4f 1d4a2	ok:OG
+4f 1d4a5	ok:OJ
+4f 1d4a6	ok:OK
+4f 1d4a9	ok:ON
+4f 1d4aa	ok:OO
+4f 1d4ab	ok:OP
+4f 1d4ac	ok:OQ
+4f 1d4ae	ok:OS
+4f 1d4af	ok:OT
+4f 1d4b0	ok:OU
+4f 1d4b1	ok:OV
+4f 1d4b2	ok:OW
+4f 1d4b3	ok:OX
+4f 1d4b4	ok:OY
+4f 1d4b5	ok:OZ
+4f 1d4b6	ok:OA
+4f 1d4b7	ok:OB
+4f 1d4b8	ok:OC
+4f 1d4b9	ok:OD
+4f 1d4bb	ok:OF
+4f 1d4bd	ok:OH
+4f 1d4be	ok:OI
+4f 1d4bf	ok:OJ
+4f 1d4c0	ok:OK
+4f 1d4c1	ok:OL
+4f 1d4c2	ok:OM
+4f 1d4c3	ok:ON
+4f 1d4c5	ok:OP
+4f 1d4c6	ok:OQ
+4f 1d4c7	ok:OR
+4f 1d4c8	ok:OS
+4f 1d4c9	ok:OT
+4f 1d4ca	ok:OU
+4f 1d4cb	ok:OV
+4f 1d4cc	ok:OW
+4f 1d4cd	ok:OX
+4f 1d4ce	ok:OY
+4f 1d4cf	ok:OZ
+4f 1d4d0	ok:OA
+4f 1d4d1	ok:OB
+4f 1d4d2	ok:OC
+4f 1d4d3	ok:OD
+4f 1d4d4	ok:OE
+4f 1d4d5	ok:OF
+4f 1d4d6	ok:OG
+4f 1d4d7	ok:OH
+4f 1d4d8	ok:OI
+4f 1d4d9	ok:OJ
+4f 1d4da	ok:OK
+4f 1d4db	ok:OL
+4f 1d4dc	ok:OM
+4f 1d4dd	ok:ON
+4f 1d4de	ok:OO
+4f 1d4df	ok:OP
+4f 1d4e0	ok:OQ
+4f 1d4e1	ok:OR
+4f 1d4e2	ok:OS
+4f 1d4e3	ok:OT
+4f 1d4e4	ok:OU
+4f 1d4e5	ok:OV
+4f 1d4e6	ok:OW
+4f 1d4e7	ok:OX
+4f 1d4e8	ok:OY
+4f 1d4e9	ok:OZ
+4f 1d4ea	ok:OA
+4f 1d4eb	ok:OB
+4f 1d4ec	ok:OC
+4f 1d4ed	ok:OD
+4f 1d4ee	ok:OE
+4f 1d4ef	ok:OF
+4f 1d4f0	ok:OG
+4f 1d4f1	ok:OH
+4f 1d4f2	ok:OI
+4f 1d4f3	ok:OJ
+4f 1d4f4	ok:OK
+4f 1d4f5	ok:OL
+4f 1d4f6	ok:OM
+4f 1d4f7	ok:ON
+4f 1d4f8	ok:OO
+4f 1d4f9	ok:OP
+4f 1d4fa	ok:OQ
+4f 1d4fb	ok:OR
+4f 1d4fc	ok:OS
+4f 1d4fd	ok:OT
+4f 1d4fe	ok:OU
+4f 1d4ff	ok:OV
+4f 1d500	ok:OW
+4f 1d501	ok:OX
+4f 1d502	ok:OY
+4f 1d503	ok:OZ
+4f 1d504	ok:OA
+4f 1d505	ok:OB
+4f 1d507	ok:OD
+4f 1d508	ok:OE
+4f 1d509	ok:OF
+4f 1d50a	ok:OG
+4f 1d50d	ok:OJ
+4f 1d50e	ok:OK
+4f 1d50f	ok:OL
+4f 1d510	ok:OM
+4f 1d511	ok:ON
+4f 1d512	ok:OO
+4f 1d513	ok:OP
+4f 1d514	ok:OQ
+4f 1d516	ok:OS
+4f 1d517	ok:OT
+4f 1d518	ok:OU
+4f 1d519	ok:OV
+4f 1d51a	ok:OW
+4f 1d51b	ok:OX
+4f 1d51c	ok:OY
+4f 1d51e	ok:OA
+4f 1d51f	ok:OB
+4f 1d520	ok:OC
+4f 1d521	ok:OD
+4f 1d522	ok:OE
+4f 1d523	ok:OF
+4f 1d524	ok:OG
+4f 1d525	ok:OH
+4f 1d526	ok:OI
+4f 1d527	ok:OJ
+4f 1d528	ok:OK
+4f 1d529	ok:OL
+4f 1d52a	ok:OM
+4f 1d52b	ok:ON
+4f 1d52c	ok:OO
+4f 1d52d	ok:OP
+4f 1d52e	ok:OQ
+4f 1d52f	ok:OR
+4f 1d530	ok:OS
+4f 1d531	ok:OT
+4f 1d532	ok:OU
+4f 1d533	ok:OV
+4f 1d534	ok:OW
+4f 1d535	ok:OX
+4f 1d536	ok:OY
+4f 1d537	ok:OZ
+4f 1d538	ok:OA
+4f 1d539	ok:OB
+4f 1d53b	ok:OD
+4f 1d53c	ok:OE
+4f 1d53d	ok:OF
+4f 1d53e	ok:OG
+4f 1d540	ok:OI
+4f 1d541	ok:OJ
+4f 1d542	ok:OK
+4f 1d543	ok:OL
+4f 1d544	ok:OM
+4f 1d546	ok:OO
+4f 1d54a	ok:OS
+4f 1d54b	ok:OT
+4f 1d54c	ok:OU
+4f 1d54d	ok:OV
+4f 1d54e	ok:OW
+4f 1d54f	ok:OX
+4f 1d550	ok:OY
+4f 1d552	ok:OA
+4f 1d553	ok:OB
+4f 1d554	ok:OC
+4f 1d555	ok:OD
+4f 1d556	ok:OE
+4f 1d557	ok:OF
+4f 1d558	ok:OG
+4f 1d559	ok:OH
+4f 1d55a	ok:OI
+4f 1d55b	ok:OJ
+4f 1d55c	ok:OK
+4f 1d55d	ok:OL
+4f 1d55e	ok:OM
+4f 1d55f	ok:ON
+4f 1d560	ok:OO
+4f 1d561	ok:OP
+4f 1d562	ok:OQ
+4f 1d563	ok:OR
+4f 1d564	ok:OS
+4f 1d565	ok:OT
+4f 1d566	ok:OU
+4f 1d567	ok:OV
+4f 1d568	ok:OW
+4f 1d569	ok:OX
+4f 1d56a	ok:OY
+4f 1d56b	ok:OZ
+4f 1d56c	ok:OA
+4f 1d56d	ok:OB
+4f 1d56e	ok:OC
+4f 1d56f	ok:OD
+4f 1d570	ok:OE
+4f 1d571	ok:OF
+4f 1d572	ok:OG
+4f 1d573	ok:OH
+4f 1d574	ok:OI
+4f 1d575	ok:OJ
+4f 1d576	ok:OK
+4f 1d577	ok:OL
+4f 1d578	ok:OM
+4f 1d579	ok:ON
+4f 1d57a	ok:OO
+4f 1d57b	ok:OP
+4f 1d57c	ok:OQ
+4f 1d57d	ok:OR
+4f 1d57e	ok:OS
+4f 1d57f	ok:OT
+4f 1d580	ok:OU
+4f 1d581	ok:OV
+4f 1d582	ok:OW
+4f 1d583	ok:OX
+4f 1d584	ok:OY
+4f 1d585	ok:OZ
+4f 1d586	ok:OA
+4f 1d587	ok:OB
+4f 1d588	ok:OC
+4f 1d589	ok:OD
+4f 1d58a	ok:OE
+4f 1d58b	ok:OF
+4f 1d58c	ok:OG
+4f 1d58d	ok:OH
+4f 1d58e	ok:OI
+4f 1d58f	ok:OJ
+4f 1d590	ok:OK
+4f 1d591	ok:OL
+4f 1d592	ok:OM
+4f 1d593	ok:ON
+4f 1d594	ok:OO
+4f 1d595	ok:OP
+4f 1d596	ok:OQ
+4f 1d597	ok:OR
+4f 1d598	ok:OS
+4f 1d599	ok:OT
+4f 1d59a	ok:OU
+4f 1d59b	ok:OV
+4f 1d59c	ok:OW
+4f 1d59d	ok:OX
+4f 1d59e	ok:OY
+4f 1d59f	ok:OZ
+4f 1d5a0	ok:OA
+4f 1d5a1	ok:OB
+4f 1d5a2	ok:OC
+4f 1d5a3	ok:OD
+4f 1d5a4	ok:OE
+4f 1d5a5	ok:OF
+4f 1d5a6	ok:OG
+4f 1d5a7	ok:OH
+4f 1d5a8	ok:OI
+4f 1d5a9	ok:OJ
+4f 1d5aa	ok:OK
+4f 1d5ab	ok:OL
+4f 1d5ac	ok:OM
+4f 1d5ad	ok:ON
+4f 1d5ae	ok:OO
+4f 1d5af	ok:OP
+4f 1d5b0	ok:OQ
+4f 1d5b1	ok:OR
+4f 1d5b2	ok:OS
+4f 1d5b3	ok:OT
+4f 1d5b4	ok:OU
+4f 1d5b5	ok:OV
+4f 1d5b6	ok:OW
+4f 1d5b7	ok:OX
+4f 1d5b8	ok:OY
+4f 1d5b9	ok:OZ
+4f 1d5ba	ok:OA
+4f 1d5bb	ok:OB
+4f 1d5bc	ok:OC
+4f 1d5bd	ok:OD
+4f 1d5be	ok:OE
+4f 1d5bf	ok:OF
+4f 1d5c0	ok:OG
+4f 1d5c1	ok:OH
+4f 1d5c2	ok:OI
+4f 1d5c3	ok:OJ
+4f 1d5c4	ok:OK
+4f 1d5c5	ok:OL
+4f 1d5c6	ok:OM
+4f 1d5c7	ok:ON
+4f 1d5c8	ok:OO
+4f 1d5c9	ok:OP
+4f 1d5ca	ok:OQ
+4f 1d5cb	ok:OR
+4f 1d5cc	ok:OS
+4f 1d5cd	ok:OT
+4f 1d5ce	ok:OU
+4f 1d5cf	ok:OV
+4f 1d5d0	ok:OW
+4f 1d5d1	ok:OX
+4f 1d5d2	ok:OY
+4f 1d5d3	ok:OZ
+4f 1d5d4	ok:OA
+4f 1d5d5	ok:OB
+4f 1d5d6	ok:OC
+4f 1d5d7	ok:OD
+4f 1d5d8	ok:OE
+4f 1d5d9	ok:OF
+4f 1d5da	ok:OG
+4f 1d5db	ok:OH
+4f 1d5dc	ok:OI
+4f 1d5dd	ok:OJ
+4f 1d5de	ok:OK
+4f 1d5df	ok:OL
+4f 1d5e0	ok:OM
+4f 1d5e1	ok:ON
+4f 1d5e2	ok:OO
+4f 1d5e3	ok:OP
+4f 1d5e4	ok:OQ
+4f 1d5e5	ok:OR
+4f 1d5e6	ok:OS
+4f 1d5e7	ok:OT
+4f 1d5e8	ok:OU
+4f 1d5e9	ok:OV
+4f 1d5ea	ok:OW
+4f 1d5eb	ok:OX
+4f 1d5ec	ok:OY
+4f 1d5ed	ok:OZ
+4f 1d5ee	ok:OA
+4f 1d5ef	ok:OB
+4f 1d5f0	ok:OC
+4f 1d5f1	ok:OD
+4f 1d5f2	ok:OE
+4f 1d5f3	ok:OF
+4f 1d5f4	ok:OG
+4f 1d5f5	ok:OH
+4f 1d5f6	ok:OI
+4f 1d5f7	ok:OJ
+4f 1d5f8	ok:OK
+4f 1d5f9	ok:OL
+4f 1d5fa	ok:OM
+4f 1d5fb	ok:ON
+4f 1d5fc	ok:OO
+4f 1d5fd	ok:OP
+4f 1d5fe	ok:OQ
+4f 1d5ff	ok:OR
+4f 1d600	ok:OS
+4f 1d601	ok:OT
+4f 1d602	ok:OU
+4f 1d603	ok:OV
+4f 1d604	ok:OW
+4f 1d605	ok:OX
+4f 1d606	ok:OY
+4f 1d607	ok:OZ
+4f 1d608	ok:OA
+4f 1d609	ok:OB
+4f 1d60a	ok:OC
+4f 1d60b	ok:OD
+4f 1d60c	ok:OE
+4f 1d60d	ok:OF
+4f 1d60e	ok:OG
+4f 1d60f	ok:OH
+4f 1d610	ok:OI
+4f 1d611	ok:OJ
+4f 1d612	ok:OK
+4f 1d613	ok:OL
+4f 1d614	ok:OM
+4f 1d615	ok:ON
+4f 1d616	ok:OO
+4f 1d617	ok:OP
+4f 1d618	ok:OQ
+4f 1d619	ok:OR
+4f 1d61a	ok:OS
+4f 1d61b	ok:OT
+4f 1d61c	ok:OU
+4f 1d61d	ok:OV
+4f 1d61e	ok:OW
+4f 1d61f	ok:OX
+4f 1d620	ok:OY
+4f 1d621	ok:OZ
+4f 1d622	ok:OA
+4f 1d623	ok:OB
+4f 1d624	ok:OC
+4f 1d625	ok:OD
+4f 1d626	ok:OE
+4f 1d627	ok:OF
+4f 1d628	ok:OG
+4f 1d629	ok:OH
+4f 1d62a	ok:OI
+4f 1d62b	ok:OJ
+4f 1d62c	ok:OK
+4f 1d62d	ok:OL
+4f 1d62e	ok:OM
+4f 1d62f	ok:ON
+4f 1d630	ok:OO
+4f 1d631	ok:OP
+4f 1d632	ok:OQ
+4f 1d633	ok:OR
+4f 1d634	ok:OS
+4f 1d635	ok:OT
+4f 1d636	ok:OU
+4f 1d637	ok:OV
+4f 1d638	ok:OW
+4f 1d639	ok:OX
+4f 1d63a	ok:OY
+4f 1d63b	ok:OZ
+4f 1d63c	ok:OA
+4f 1d63d	ok:OB
+4f 1d63e	ok:OC
+4f 1d63f	ok:OD
+4f 1d640	ok:OE
+4f 1d641	ok:OF
+4f 1d642	ok:OG
+4f 1d643	ok:OH
+4f 1d644	ok:OI
+4f 1d645	ok:OJ
+4f 1d646	ok:OK
+4f 1d647	ok:OL
+4f 1d648	ok:OM
+4f 1d649	ok:ON
+4f 1d64a	ok:OO
+4f 1d64b	ok:OP
+4f 1d64c	ok:OQ
+4f 1d64d	ok:OR
+4f 1d64e	ok:OS
+4f 1d64f	ok:OT
+4f 1d650	ok:OU
+4f 1d651	ok:OV
+4f 1d652	ok:OW
+4f 1d653	ok:OX
+4f 1d654	ok:OY
+4f 1d655	ok:OZ
+4f 1d656	ok:OA
+4f 1d657	ok:OB
+4f 1d658	ok:OC
+4f 1d659	ok:OD
+4f 1d65a	ok:OE
+4f 1d65b	ok:OF
+4f 1d65c	ok:OG
+4f 1d65d	ok:OH
+4f 1d65e	ok:OI
+4f 1d65f	ok:OJ
+4f 1d660	ok:OK
+4f 1d661	ok:OL
+4f 1d662	ok:OM
+4f 1d663	ok:ON
+4f 1d664	ok:OO
+4f 1d665	ok:OP
+4f 1d666	ok:OQ
+4f 1d667	ok:OR
+4f 1d668	ok:OS
+4f 1d669	ok:OT
+4f 1d66a	ok:OU
+4f 1d66b	ok:OV
+4f 1d66c	ok:OW
+4f 1d66d	ok:OX
+4f 1d66e	ok:OY
+4f 1d66f	ok:OZ
+4f 1d670	ok:OA
+4f 1d671	ok:OB
+4f 1d672	ok:OC
+4f 1d673	ok:OD
+4f 1d674	ok:OE
+4f 1d675	ok:OF
+4f 1d676	ok:OG
+4f 1d677	ok:OH
+4f 1d678	ok:OI
+4f 1d679	ok:OJ
+4f 1d67a	ok:OK
+4f 1d67b	ok:OL
+4f 1d67c	ok:OM
+4f 1d67d	ok:ON
+4f 1d67e	ok:OO
+4f 1d67f	ok:OP
+4f 1d680	ok:OQ
+4f 1d681	ok:OR
+4f 1d682	ok:OS
+4f 1d683	ok:OT
+4f 1d684	ok:OU
+4f 1d685	ok:OV
+4f 1d686	ok:OW
+4f 1d687	ok:OX
+4f 1d688	ok:OY
+4f 1d689	ok:OZ
+4f 1d68a	ok:OA
+4f 1d68b	ok:OB
+4f 1d68c	ok:OC
+4f 1d68d	ok:OD
+4f 1d68e	ok:OE
+4f 1d68f	ok:OF
+4f 1d690	ok:OG
+4f 1d691	ok:OH
+4f 1d692	ok:OI
+4f 1d693	ok:OJ
+4f 1d694	ok:OK
+4f 1d695	ok:OL
+4f 1d696	ok:OM
+4f 1d697	ok:ON
+4f 1d698	ok:OO
+4f 1d699	ok:OP
+4f 1d69a	ok:OQ
+4f 1d69b	ok:OR
+4f 1d69c	ok:OS
+4f 1d69d	ok:OT
+4f 1d69e	ok:OU
+4f 1d69f	ok:OV
+4f 1d6a0	ok:OW
+4f 1d6a1	ok:OX
+4f 1d6a2	ok:OY
+4f 1d6a3	ok:OZ
+4f 1d6a4	ok:OI
+4f 1d7ce	ok:O0
+4f 1d7cf	ok:O1
+4f 1d7d0	ok:O2
+4f 1d7d1	ok:O3
+4f 1d7d2	ok:O4
+4f 1d7d3	ok:O5
+4f 1d7d4	ok:O6
+4f 1d7d5	ok:O7
+4f 1d7d6	ok:O8
+4f 1d7d7	ok:O9
+4f 1d7d8	ok:O0
+4f 1d7d9	ok:O1
+4f 1d7da	ok:O2
+4f 1d7db	ok:O3
+4f 1d7dc	ok:O4
+4f 1d7dd	ok:O5
+4f 1d7de	ok:O6
+4f 1d7df	ok:O7
+4f 1d7e0	ok:O8
+4f 1d7e1	ok:O9
+4f 1d7e2	ok:O0
+4f 1d7e3	ok:O1
+4f 1d7e4	ok:O2
+4f 1d7e5	ok:O3
+4f 1d7e6	ok:O4
+4f 1d7e7	ok:O5
+4f 1d7e8	ok:O6
+4f 1d7e9	ok:O7
+4f 1d7ea	ok:O8
+4f 1d7eb	ok:O9
+4f 1d7ec	ok:O0
+4f 1d7ed	ok:O1
+4f 1d7ee	ok:O2
+4f 1d7ef	ok:O3
+4f 1d7f0	ok:O4
+4f 1d7f1	ok:O5
+4f 1d7f2	ok:O6
+4f 1d7f3	ok:O7
+4f 1d7f4	ok:O8
+4f 1d7f5	ok:O9
+4f 1d7f6	ok:O0
+4f 1d7f7	ok:O1
+4f 1d7f8	ok:O2
+4f 1d7f9	ok:O3
+4f 1d7fa	ok:O4
+4f 1d7fb	ok:O5
+4f 1d7fc	ok:O6
+4f 1d7fd	ok:O7
+4f 1d7fe	ok:O8
+4f 1d7ff	ok:O9
+4f 1f12b	ok:OC
+4f 1f12c	ok:OR
+4f 1f12d	ok:OCD
+4f 1f12e	ok:OWZ
+4f 1f130	ok:OA
+4f 1f131	ok:OB
+4f 1f132	ok:OC
+4f 1f133	ok:OD
+4f 1f134	ok:OE
+4f 1f135	ok:OF
+4f 1f136	ok:OG
+4f 1f137	ok:OH
+4f 1f138	ok:OI
+4f 1f139	ok:OJ
+4f 1f13a	ok:OK
+4f 1f13b	ok:OL
+4f 1f13c	ok:OM
+4f 1f13d	ok:ON
+4f 1f13e	ok:OO
+4f 1f13f	ok:OP
+4f 1f140	ok:OQ
+4f 1f141	ok:OR
+4f 1f142	ok:OS
+4f 1f143	ok:OT
+4f 1f144	ok:OU
+4f 1f145	ok:OV
+4f 1f146	ok:OW
+4f 1f147	ok:OX
+4f 1f148	ok:OY
+4f 1f149	ok:OZ
+4f 1f14a	ok:OHV
+4f 1f14b	ok:OMV
+4f 1f14c	ok:OSD
+4f 1f14d	ok:OSS
+4f 1f14e	ok:OPPV
+4f 1f14f	ok:OWC
+4f 1f16a	ok:OMC
+4f 1f16b	ok:OMD
+4f 1f16c	ok:OMR
+4f 1f190	ok:ODJ
+4f 1fbf0	ok:O0
+4f 1fbf1	ok:O1
+4f 1fbf2	ok:O2
+4f 1fbf3	ok:O3
+4f 1fbf4	ok:O4
+4f 1fbf5	ok:O5
+4f 1fbf6	ok:O6
+4f 1fbf7	ok:O7
+4f 1fbf8	ok:O8
+4f 1fbf9	ok:O9
+75 9	ok:U
+75 a	ok:U
+75 b	ok:U
+75 c	ok:U
+75 d	ok:U
+75 1c	ok:U
+75 1d	ok:U
+75 1e	ok:U
+75 1f	ok:U
+75 20	ok:U
+75 30	ok:U0
+75 31	ok:U1
+75 32	ok:U2
+75 33	ok:U3
+75 34	ok:U4
+75 35	ok:U5
+75 36	ok:U6
+75 37	ok:U7
+75 38	ok:U8
+75 39	ok:U9
+75 41	ok:UA
+75 42	ok:UB
+75 43	ok:UC
+75 44	ok:UD
+75 45	ok:UE
+75 46	ok:UF
+75 47	ok:UG
+75 48	ok:UH
+75 49	ok:UI
+75 4a	ok:UJ
+75 4b	ok:UK
+75 4c	ok:UL
+75 4d	ok:UM
+75 4e	ok:UN
+75 4f	ok:UO
+75 50	ok:UP
+75 51	ok:UQ
+75 52	ok:UR
+75 53	ok:US
+75 54	ok:UT
+75 55	ok:UU
+75 56	ok:UV
+75 57	ok:UW
+75 58	ok:UX
+75 59	ok:UY
+75 5a	ok:UZ
+75 61	ok:UA
+75 62	ok:UB
+75 63	ok:UC
+75 64	ok:UD
+75 65	ok:UE
+75 66	ok:UF
+75 67	ok:UG
+75 68	ok:UH
+75 69	ok:UI
+75 6a	ok:UJ
+75 6b	ok:UK
+75 6c	ok:UL
+75 6d	ok:UM
+75 6e	ok:UN
+75 6f	ok:UO
+75 70	ok:UP
+75 71	ok:UQ
+75 72	ok:UR
+75 73	ok:US
+75 74	ok:UT
+75 75	ok:UU
+75 76	ok:UV
+75 77	ok:UW
+75 78	ok:UX
+75 79	ok:UY
+75 7a	ok:UZ
+75 85	ok:U
+75 a0	ok:U
+75 aa	ok:UA
+75 b2	ok:U2
+75 b3	ok:U3
+75 b9	ok:U1
+75 ba	ok:UO
+75 c4	ok:UÄ
+75 d6	ok:UÖ
+75 dc	ok:UÜ
+75 e4	ok:UÄ
+75 f6	ok:UÖ
+75 fc	ok:UÜ
+75 131	ok:UI
+75 132	ok:UIJ
+75 133	ok:UIJ
+75 17f	ok:US
+75 1c7	ok:ULJ
+75 1c8	ok:ULJ
+75 1c9	ok:ULJ
+75 1ca	ok:UNJ
+75 1cb	ok:UNJ
+75 1cc	ok:UNJ
+75 1f1	ok:UDZ
+75 1f2	ok:UDZ
+75 1f3	ok:UDZ
+75 2b0	ok:UH
+75 2b2	ok:UJ
+75 2b3	ok:UR
+75 2b7	ok:UW
+75 2b8	ok:UY
+75 2e1	ok:UL
+75 2e2	ok:US
+75 2e3	ok:UX
+75 308	ok:Ü
+75 1680	ok:U
+75 1d2c	ok:UA
+75 1d2e	ok:UB
+75 1d30	ok:UD
+75 1d31	ok:UE
+75 1d33	ok:UG
+75 1d34	ok:UH
+75 1d35	ok:UI
+75 1d36	ok:UJ
+75 1d37	ok:UK
+75 1d38	ok:UL
+75 1d39	ok:UM
+75 1d3a	ok:UN
+75 1d3c	ok:UO
+75 1d3e	ok:UP
+75 1d3f	ok:UR
+75 1d40	ok:UT
+75 1d41	ok:UU
+75 1d42	ok:UW
+75 1d43	ok:UA
+75 1d47	ok:UB
+75 1d48	ok:UD
+75 1d49	ok:UE
+75 1d4d	ok:UG
+75 1d4f	ok:UK
+75 1d50	ok:UM
+75 1d52	ok:UO
+75 1d56	ok:UP
+75 1d57	ok:UT
+75 1d58	ok:UU
+75 1d5b	ok:UV
+75 1d62	ok:UI
+75 1d63	ok:UR
+75 1d64	ok:UU
+75 1d65	ok:UV
+75 1d9c	ok:UC
+75 1da0	ok:UF
+75 1dbb	ok:UZ
+75 2000	ok:U
+75 2001	ok:U
+75 2002	ok:U
+75 2003	ok:U
+75 2004	ok:U
+75 2005	ok:U
+75 2006	ok:U
+75 2007	ok:U
+75 2008	ok:U
+75 2009	ok:U
+75 200a	ok:U
+75 2028	ok:U
+75 2029	ok:U
+75 202f	ok:U
+75 205f	ok:U
+75 2070	ok:U0
+75 2071	ok:UI
+75 2074	ok:U4
+75 2075	ok:U5
+75 2076	ok:U6
+75 2077	ok:U7
+75 2078	ok:U8
+75 2079	ok:U9
+75 207f	ok:UN
+75 2080	ok:U0
+75 2081	ok:U1
+75 2082	ok:U2
+75 2083	ok:U3
+75 2084	ok:U4
+75 2085	ok:U5
+75 2086	ok:U6
+75 2087	ok:U7
+75 2088	ok:U8
+75 2089	ok:U9
+75 2090	ok:UA
+75 2091	ok:UE
+75 2092	ok:UO
+75 2093	ok:UX
+75 2095	ok:UH
+75 2096	ok:UK
+75 2097	ok:UL
+75 2098	ok:UM
+75 2099	ok:UN
+75 209a	ok:UP
+75 209b	ok:US
+75 209c	ok:UT
+75 20a8	ok:URS
+75 2102	ok:UC
+75 210a	ok:UG
+75 210b	ok:UH
+75 210c	ok:UH
+75 210d	ok:UH
+75 210e	ok:UH
+75 2110	ok:UI
+75 2111	ok:UI
+75 2112	ok:UL
+75 2113	ok:UL
+75 2115	ok:UN
+75 2116	ok:UNO
+75 2119	ok:UP
+75 211a	ok:UQ
+75 211b	ok:UR
+75 211c	ok:UR
+75 211d	ok:UR
+75 2120	ok:USM
+75 2121	ok:UTEL
+75 2122	ok:UTM
+75 2124	ok:UZ
+75 2128	ok:UZ
+75 212a	ok:UK
+75 212c	ok:UB
+75 212d	ok:UC
+75 212f	ok:UE
+75 2130	ok:UE
+75 2131	ok:UF
+75 2133	ok:UM
+75 2134	ok:UO
+75 2139	ok:UI
+75 213b	ok:UFAX
+75 2145	ok:UD
+75 2146	ok:UD
+75 2147	ok:UE
+75 2148	ok:UI
+75 2149	ok:UJ
+75 2160	ok:UI
+75 2161	ok:UII
+75 2162	ok:UIII
+75 2163	ok:UIV
+75 2164	ok:UV
+75 2165	ok:UVI
+75 2166	ok:UVII
+75 2167	ok:UVIII
+75 2168	ok:UIX
+75 2169	ok:UX
+75 216a	ok:UXI
+75 216b	ok:UXII
+75 216c	ok:UL
+75 216d	ok:UC
+75 216e	ok:UD
+75 216f	ok:UM
+75 2170	ok:UI
+75 2171	ok:UII
+75 2172	ok:UIII
+75 2173	ok:UIV
+75 2174	ok:UV
+75 2175	ok:UVI
+75 2176	ok:UVII
+75 2177	ok:UVIII
+75 2178	ok:UIX
+75 2179	ok:UX
+75 217a	ok:UXI
+75 217b	ok:UXII
+75 217c	ok:UL
+75 217d	ok:UC
+75 217e	ok:UD
+75 217f	ok:UM
+75 2460	ok:U1
+75 2461	ok:U2
+75 2462	ok:U3
+75 2463	ok:U4
+75 2464	ok:U5
+75 2465	ok:U6
+75 2466	ok:U7
+75 2467	ok:U8
+75 2468	ok:U9
+75 2469	ok:U10
+75 246a	ok:U11
+75 246b	ok:U12
+75 246c	ok:U13
+75 246d	ok:U14
+75 246e	ok:U15
+75 246f	ok:U16
+75 2470	ok:U17
+75 2471	ok:U18
+75 2472	ok:U19
+75 2473	ok:U20
+75 24b6	ok:UA
+75 24b7	ok:UB
+75 24b8	ok:UC
+75 24b9	ok:UD
+75 24ba	ok:UE
+75 24bb	ok:UF
+75 24bc	ok:UG
+75 24bd	ok:UH
+75 24be	ok:UI
+75 24bf	ok:UJ
+75 24c0	ok:UK
+75 24c1	ok:UL
+75 24c2	ok:UM
+75 24c3	ok:UN
+75 24c4	ok:UO
+75 24c5	ok:UP
+75 24c6	ok:UQ
+75 24c7	ok:UR
+75 24c8	ok:US
+75 24c9	ok:UT
+75 24ca	ok:UU
+75 24cb	ok:UV
+75 24cc	ok:UW
+75 24cd	ok:UX
+75 24ce	ok:UY
+75 24cf	ok:UZ
+75 24d0	ok:UA
+75 24d1	ok:UB
+75 24d2	ok:UC
+75 24d3	ok:UD
+75 24d4	ok:UE
+75 24d5	ok:UF
+75 24d6	ok:UG
+75 24d7	ok:UH
+75 24d8	ok:UI
+75 24d9	ok:UJ
+75 24da	ok:UK
+75 24db	ok:UL
+75 24dc	ok:UM
+75 24dd	ok:UN
+75 24de	ok:UO
+75 24df	ok:UP
+75 24e0	ok:UQ
+75 24e1	ok:UR
+75 24e2	ok:US
+75 24e3	ok:UT
+75 24e4	ok:UU
+75 24e5	ok:UV
+75 24e6	ok:UW
+75 24e7	ok:UX
+75 24e8	ok:UY
+75 24e9	ok:UZ
+75 24ea	ok:U0
+75 2c7c	ok:UJ
+75 2c7d	ok:UV
+75 3000	ok:U
+75 3250	ok:UPTE
+75 3251	ok:U21
+75 3252	ok:U22
+75 3253	ok:U23
+75 3254	ok:U24
+75 3255	ok:U25
+75 3256	ok:U26
+75 3257	ok:U27
+75 3258	ok:U28
+75 3259	ok:U29
+75 325a	ok:U30
+75 325b	ok:U31
+75 325c	ok:U32
+75 325d	ok:U33
+75 325e	ok:U34
+75 325f	ok:U35
+75 32b1	ok:U36
+75 32b2	ok:U37
+75 32b3	ok:U38
+75 32b4	ok:U39
+75 32b5	ok:U40
+75 32b6	ok:U41
+75 32b7	ok:U42
+75 32b8	ok:U43
+75 32b9	ok:U44
+75 32ba	ok:U45
+75 32bb	ok:U46
+75 32bc	ok:U47
+75 32bd	ok:U48
+75 32be	ok:U49
+75 32bf	ok:U50
+75 32cc	ok:UHG
+75 32cd	ok:UERG
+75 32ce	ok:UEV
+75 32cf	ok:ULTD
+75 3371	ok:UHPA
+75 3372	ok:UDA
+75 3373	ok:UAU
+75 3374	ok:UBAR
+75 3375	ok:UOV
+75 3376	ok:UPC
+75 3377	ok:UDM
+75 3378	ok:UDM2
+75 3379	ok:UDM3
+75 337a	ok:UIU
+75 3380	ok:UPA
+75 3381	ok:UNA
+75 3383	ok:UMA
+75 3384	ok:UKA
+75 3385	ok:UKB
+75 3386	ok:UMB
+75 3387	ok:UGB
+75 3388	ok:UCAL
+75 3389	ok:UKCAL
+75 338a	ok:UPF
+75 338b	ok:UNF
+75 338e	ok:UMG
+75 338f	ok:UKG
+75 3390	ok:UHZ
+75 3391	ok:UKHZ
+75 3392	ok:UMHZ
+75 3393	ok:UGHZ
+75 3394	ok:UTHZ
+75 3396	ok:UML
+75 3397	ok:UDL
+75 3398	ok:UKL
+75 3399	ok:UFM
+75 339a	ok:UNM
+75 339c	ok:UMM
+75 339d	ok:UCM
+75 339e	ok:UKM
+75 339f	ok:UMM2
+75 33a0	ok:UCM2
+75 33a1	ok:UM2
+75 33a2	ok:UKM2
+75 33a3	ok:UMM3
+75 33a4	ok:UCM3
+75 33a5	ok:UM3
+75 33a6	ok:UKM3
+75 33a9	ok:UPA
+75 33aa	ok:UKPA
+75 33ab	ok:UMPA
+75 33ac	ok:UGPA
+75 33ad	ok:URAD
+75 33b0	ok:UPS
+75 33b1	ok:UNS
+75 33b3	ok:UMS
+75 33b4	ok:UPV
+75 33b5	ok:UNV
+75 33b7	ok:UMV
+75 33b8	ok:UKV
+75 33b9	ok:UMV
+75 33ba	ok:UPW
+75 33bb	ok:UNW
+75 33bd	ok:UMW
+75 33be	ok:UKW
+75 33bf	ok:UMW
+75 33c3	ok:UBQ
+75 33c4	ok:UCC
+75 33c5	ok:UCD
+75 33c8	ok:UDB
+75 33c9	ok:UGY
+75 33ca	ok:UHA
+75 33cb	ok:UHP
+75 33cc	ok:UIN
+75 33cd	ok:UKK
+75 33ce	ok:UKM
+75 33cf	ok:UKT
+75 33d0	ok:ULM
+75 33d1	ok:ULN
+75 33d2	ok:ULOG
+75 33d3	ok:ULX
+75 33d4	ok:UMB
+75 33d5	ok:UMIL
+75 33d6	ok:UMOL
+75 33d7	ok:UPH
+75 33d9	ok:UPPM
+75 33da	ok:UPR
+75 33db	ok:USR
+75 33dc	ok:USV
+75 33dd	ok:UWB
+75 33ff	ok:UGAL
+75 a7f2	ok:UC
+75 a7f3	ok:UF
+75 a7f4	ok:UQ
+75 fb00	ok:UFF
+75 fb01	ok:UFI
+75 fb02	ok:UFL
+75 fb03	ok:UFFI
+75 fb04	ok:UFFL
+75 fb05	ok:UST
+75 fb06	ok:UST
+75 ff10	ok:U0
+75 ff11	ok:U1
+75 ff12	ok:U2
+75 ff13	ok:U3
+75 ff14	ok:U4
+75 ff15	ok:U5
+75 ff16	ok:U6
+75 ff17	ok:U7
+75 ff18	ok:U8
+75 ff19	ok:U9
+75 ff21	ok:UA
+75 ff22	ok:UB
+75 ff23	ok:UC
+75 ff24	ok:UD
+75 ff25	ok:UE
+75 ff26	ok:UF
+75 ff27	ok:UG
+75 ff28	ok:UH
+75 ff29	ok:UI
+75 ff2a	ok:UJ
+75 ff2b	ok:UK
+75 ff2c	ok:UL
+75 ff2d	ok:UM
+75 ff2e	ok:UN
+75 ff2f	ok:UO
+75 ff30	ok:UP
+75 ff31	ok:UQ
+75 ff32	ok:UR
+75 ff33	ok:US
+75 ff34	ok:UT
+75 ff35	ok:UU
+75 ff36	ok:UV
+75 ff37	ok:UW
+75 ff38	ok:UX
+75 ff39	ok:UY
+75 ff3a	ok:UZ
+75 ff41	ok:UA
+75 ff42	ok:UB
+75 ff43	ok:UC
+75 ff44	ok:UD
+75 ff45	ok:UE
+75 ff46	ok:UF
+75 ff47	ok:UG
+75 ff48	ok:UH
+75 ff49	ok:UI
+75 ff4a	ok:UJ
+75 ff4b	ok:UK
+75 ff4c	ok:UL
+75 ff4d	ok:UM
+75 ff4e	ok:UN
+75 ff4f	ok:UO
+75 ff50	ok:UP
+75 ff51	ok:UQ
+75 ff52	ok:UR
+75 ff53	ok:US
+75 ff54	ok:UT
+75 ff55	ok:UU
+75 ff56	ok:UV
+75 ff57	ok:UW
+75 ff58	ok:UX
+75 ff59	ok:UY
+75 ff5a	ok:UZ
+75 107a5	ok:UQ
+75 1ccd6	ok:UA
+75 1ccd7	ok:UB
+75 1ccd8	ok:UC
+75 1ccd9	ok:UD
+75 1ccda	ok:UE
+75 1ccdb	ok:UF
+75 1ccdc	ok:UG
+75 1ccdd	ok:UH
+75 1ccde	ok:UI
+75 1ccdf	ok:UJ
+75 1cce0	ok:UK
+75 1cce1	ok:UL
+75 1cce2	ok:UM
+75 1cce3	ok:UN
+75 1cce4	ok:UO
+75 1cce5	ok:UP
+75 1cce6	ok:UQ
+75 1cce7	ok:UR
+75 1cce8	ok:US
+75 1cce9	ok:UT
+75 1ccea	ok:UU
+75 1cceb	ok:UV
+75 1ccec	ok:UW
+75 1cced	ok:UX
+75 1ccee	ok:UY
+75 1ccef	ok:UZ
+75 1ccf0	ok:U0
+75 1ccf1	ok:U1
+75 1ccf2	ok:U2
+75 1ccf3	ok:U3
+75 1ccf4	ok:U4
+75 1ccf5	ok:U5
+75 1ccf6	ok:U6
+75 1ccf7	ok:U7
+75 1ccf8	ok:U8
+75 1ccf9	ok:U9
+75 1d400	ok:UA
+75 1d401	ok:UB
+75 1d402	ok:UC
+75 1d403	ok:UD
+75 1d404	ok:UE
+75 1d405	ok:UF
+75 1d406	ok:UG
+75 1d407	ok:UH
+75 1d408	ok:UI
+75 1d409	ok:UJ
+75 1d40a	ok:UK
+75 1d40b	ok:UL
+75 1d40c	ok:UM
+75 1d40d	ok:UN
+75 1d40e	ok:UO
+75 1d40f	ok:UP
+75 1d410	ok:UQ
+75 1d411	ok:UR
+75 1d412	ok:US
+75 1d413	ok:UT
+75 1d414	ok:UU
+75 1d415	ok:UV
+75 1d416	ok:UW
+75 1d417	ok:UX
+75 1d418	ok:UY
+75 1d419	ok:UZ
+75 1d41a	ok:UA
+75 1d41b	ok:UB
+75 1d41c	ok:UC
+75 1d41d	ok:UD
+75 1d41e	ok:UE
+75 1d41f	ok:UF
+75 1d420	ok:UG
+75 1d421	ok:UH
+75 1d422	ok:UI
+75 1d423	ok:UJ
+75 1d424	ok:UK
+75 1d425	ok:UL
+75 1d426	ok:UM
+75 1d427	ok:UN
+75 1d428	ok:UO
+75 1d429	ok:UP
+75 1d42a	ok:UQ
+75 1d42b	ok:UR
+75 1d42c	ok:US
+75 1d42d	ok:UT
+75 1d42e	ok:UU
+75 1d42f	ok:UV
+75 1d430	ok:UW
+75 1d431	ok:UX
+75 1d432	ok:UY
+75 1d433	ok:UZ
+75 1d434	ok:UA
+75 1d435	ok:UB
+75 1d436	ok:UC
+75 1d437	ok:UD
+75 1d438	ok:UE
+75 1d439	ok:UF
+75 1d43a	ok:UG
+75 1d43b	ok:UH
+75 1d43c	ok:UI
+75 1d43d	ok:UJ
+75 1d43e	ok:UK
+75 1d43f	ok:UL
+75 1d440	ok:UM
+75 1d441	ok:UN
+75 1d442	ok:UO
+75 1d443	ok:UP
+75 1d444	ok:UQ
+75 1d445	ok:UR
+75 1d446	ok:US
+75 1d447	ok:UT
+75 1d448	ok:UU
+75 1d449	ok:UV
+75 1d44a	ok:UW
+75 1d44b	ok:UX
+75 1d44c	ok:UY
+75 1d44d	ok:UZ
+75 1d44e	ok:UA
+75 1d44f	ok:UB
+75 1d450	ok:UC
+75 1d451	ok:UD
+75 1d452	ok:UE
+75 1d453	ok:UF
+75 1d454	ok:UG
+75 1d456	ok:UI
+75 1d457	ok:UJ
+75 1d458	ok:UK
+75 1d459	ok:UL
+75 1d45a	ok:UM
+75 1d45b	ok:UN
+75 1d45c	ok:UO
+75 1d45d	ok:UP
+75 1d45e	ok:UQ
+75 1d45f	ok:UR
+75 1d460	ok:US
+75 1d461	ok:UT
+75 1d462	ok:UU
+75 1d463	ok:UV
+75 1d464	ok:UW
+75 1d465	ok:UX
+75 1d466	ok:UY
+75 1d467	ok:UZ
+75 1d468	ok:UA
+75 1d469	ok:UB
+75 1d46a	ok:UC
+75 1d46b	ok:UD
+75 1d46c	ok:UE
+75 1d46d	ok:UF
+75 1d46e	ok:UG
+75 1d46f	ok:UH
+75 1d470	ok:UI
+75 1d471	ok:UJ
+75 1d472	ok:UK
+75 1d473	ok:UL
+75 1d474	ok:UM
+75 1d475	ok:UN
+75 1d476	ok:UO
+75 1d477	ok:UP
+75 1d478	ok:UQ
+75 1d479	ok:UR
+75 1d47a	ok:US
+75 1d47b	ok:UT
+75 1d47c	ok:UU
+75 1d47d	ok:UV
+75 1d47e	ok:UW
+75 1d47f	ok:UX
+75 1d480	ok:UY
+75 1d481	ok:UZ
+75 1d482	ok:UA
+75 1d483	ok:UB
+75 1d484	ok:UC
+75 1d485	ok:UD
+75 1d486	ok:UE
+75 1d487	ok:UF
+75 1d488	ok:UG
+75 1d489	ok:UH
+75 1d48a	ok:UI
+75 1d48b	ok:UJ
+75 1d48c	ok:UK
+75 1d48d	ok:UL
+75 1d48e	ok:UM
+75 1d48f	ok:UN
+75 1d490	ok:UO
+75 1d491	ok:UP
+75 1d492	ok:UQ
+75 1d493	ok:UR
+75 1d494	ok:US
+75 1d495	ok:UT
+75 1d496	ok:UU
+75 1d497	ok:UV
+75 1d498	ok:UW
+75 1d499	ok:UX
+75 1d49a	ok:UY
+75 1d49b	ok:UZ
+75 1d49c	ok:UA
+75 1d49e	ok:UC
+75 1d49f	ok:UD
+75 1d4a2	ok:UG
+75 1d4a5	ok:UJ
+75 1d4a6	ok:UK
+75 1d4a9	ok:UN
+75 1d4aa	ok:UO
+75 1d4ab	ok:UP
+75 1d4ac	ok:UQ
+75 1d4ae	ok:US
+75 1d4af	ok:UT
+75 1d4b0	ok:UU
+75 1d4b1	ok:UV
+75 1d4b2	ok:UW
+75 1d4b3	ok:UX
+75 1d4b4	ok:UY
+75 1d4b5	ok:UZ
+75 1d4b6	ok:UA
+75 1d4b7	ok:UB
+75 1d4b8	ok:UC
+75 1d4b9	ok:UD
+75 1d4bb	ok:UF
+75 1d4bd	ok:UH
+75 1d4be	ok:UI
+75 1d4bf	ok:UJ
+75 1d4c0	ok:UK
+75 1d4c1	ok:UL
+75 1d4c2	ok:UM
+75 1d4c3	ok:UN
+75 1d4c5	ok:UP
+75 1d4c6	ok:UQ
+75 1d4c7	ok:UR
+75 1d4c8	ok:US
+75 1d4c9	ok:UT
+75 1d4ca	ok:UU
+75 1d4cb	ok:UV
+75 1d4cc	ok:UW
+75 1d4cd	ok:UX
+75 1d4ce	ok:UY
+75 1d4cf	ok:UZ
+75 1d4d0	ok:UA
+75 1d4d1	ok:UB
+75 1d4d2	ok:UC
+75 1d4d3	ok:UD
+75 1d4d4	ok:UE
+75 1d4d5	ok:UF
+75 1d4d6	ok:UG
+75 1d4d7	ok:UH
+75 1d4d8	ok:UI
+75 1d4d9	ok:UJ
+75 1d4da	ok:UK
+75 1d4db	ok:UL
+75 1d4dc	ok:UM
+75 1d4dd	ok:UN
+75 1d4de	ok:UO
+75 1d4df	ok:UP
+75 1d4e0	ok:UQ
+75 1d4e1	ok:UR
+75 1d4e2	ok:US
+75 1d4e3	ok:UT
+75 1d4e4	ok:UU
+75 1d4e5	ok:UV
+75 1d4e6	ok:UW
+75 1d4e7	ok:UX
+75 1d4e8	ok:UY
+75 1d4e9	ok:UZ
+75 1d4ea	ok:UA
+75 1d4eb	ok:UB
+75 1d4ec	ok:UC
+75 1d4ed	ok:UD
+75 1d4ee	ok:UE
+75 1d4ef	ok:UF
+75 1d4f0	ok:UG
+75 1d4f1	ok:UH
+75 1d4f2	ok:UI
+75 1d4f3	ok:UJ
+75 1d4f4	ok:UK
+75 1d4f5	ok:UL
+75 1d4f6	ok:UM
+75 1d4f7	ok:UN
+75 1d4f8	ok:UO
+75 1d4f9	ok:UP
+75 1d4fa	ok:UQ
+75 1d4fb	ok:UR
+75 1d4fc	ok:US
+75 1d4fd	ok:UT
+75 1d4fe	ok:UU
+75 1d4ff	ok:UV
+75 1d500	ok:UW
+75 1d501	ok:UX
+75 1d502	ok:UY
+75 1d503	ok:UZ
+75 1d504	ok:UA
+75 1d505	ok:UB
+75 1d507	ok:UD
+75 1d508	ok:UE
+75 1d509	ok:UF
+75 1d50a	ok:UG
+75 1d50d	ok:UJ
+75 1d50e	ok:UK
+75 1d50f	ok:UL
+75 1d510	ok:UM
+75 1d511	ok:UN
+75 1d512	ok:UO
+75 1d513	ok:UP
+75 1d514	ok:UQ
+75 1d516	ok:US
+75 1d517	ok:UT
+75 1d518	ok:UU
+75 1d519	ok:UV
+75 1d51a	ok:UW
+75 1d51b	ok:UX
+75 1d51c	ok:UY
+75 1d51e	ok:UA
+75 1d51f	ok:UB
+75 1d520	ok:UC
+75 1d521	ok:UD
+75 1d522	ok:UE
+75 1d523	ok:UF
+75 1d524	ok:UG
+75 1d525	ok:UH
+75 1d526	ok:UI
+75 1d527	ok:UJ
+75 1d528	ok:UK
+75 1d529	ok:UL
+75 1d52a	ok:UM
+75 1d52b	ok:UN
+75 1d52c	ok:UO
+75 1d52d	ok:UP
+75 1d52e	ok:UQ
+75 1d52f	ok:UR
+75 1d530	ok:US
+75 1d531	ok:UT
+75 1d532	ok:UU
+75 1d533	ok:UV
+75 1d534	ok:UW
+75 1d535	ok:UX
+75 1d536	ok:UY
+75 1d537	ok:UZ
+75 1d538	ok:UA
+75 1d539	ok:UB
+75 1d53b	ok:UD
+75 1d53c	ok:UE
+75 1d53d	ok:UF
+75 1d53e	ok:UG
+75 1d540	ok:UI
+75 1d541	ok:UJ
+75 1d542	ok:UK
+75 1d543	ok:UL
+75 1d544	ok:UM
+75 1d546	ok:UO
+75 1d54a	ok:US
+75 1d54b	ok:UT
+75 1d54c	ok:UU
+75 1d54d	ok:UV
+75 1d54e	ok:UW
+75 1d54f	ok:UX
+75 1d550	ok:UY
+75 1d552	ok:UA
+75 1d553	ok:UB
+75 1d554	ok:UC
+75 1d555	ok:UD
+75 1d556	ok:UE
+75 1d557	ok:UF
+75 1d558	ok:UG
+75 1d559	ok:UH
+75 1d55a	ok:UI
+75 1d55b	ok:UJ
+75 1d55c	ok:UK
+75 1d55d	ok:UL
+75 1d55e	ok:UM
+75 1d55f	ok:UN
+75 1d560	ok:UO
+75 1d561	ok:UP
+75 1d562	ok:UQ
+75 1d563	ok:UR
+75 1d564	ok:US
+75 1d565	ok:UT
+75 1d566	ok:UU
+75 1d567	ok:UV
+75 1d568	ok:UW
+75 1d569	ok:UX
+75 1d56a	ok:UY
+75 1d56b	ok:UZ
+75 1d56c	ok:UA
+75 1d56d	ok:UB
+75 1d56e	ok:UC
+75 1d56f	ok:UD
+75 1d570	ok:UE
+75 1d571	ok:UF
+75 1d572	ok:UG
+75 1d573	ok:UH
+75 1d574	ok:UI
+75 1d575	ok:UJ
+75 1d576	ok:UK
+75 1d577	ok:UL
+75 1d578	ok:UM
+75 1d579	ok:UN
+75 1d57a	ok:UO
+75 1d57b	ok:UP
+75 1d57c	ok:UQ
+75 1d57d	ok:UR
+75 1d57e	ok:US
+75 1d57f	ok:UT
+75 1d580	ok:UU
+75 1d581	ok:UV
+75 1d582	ok:UW
+75 1d583	ok:UX
+75 1d584	ok:UY
+75 1d585	ok:UZ
+75 1d586	ok:UA
+75 1d587	ok:UB
+75 1d588	ok:UC
+75 1d589	ok:UD
+75 1d58a	ok:UE
+75 1d58b	ok:UF
+75 1d58c	ok:UG
+75 1d58d	ok:UH
+75 1d58e	ok:UI
+75 1d58f	ok:UJ
+75 1d590	ok:UK
+75 1d591	ok:UL
+75 1d592	ok:UM
+75 1d593	ok:UN
+75 1d594	ok:UO
+75 1d595	ok:UP
+75 1d596	ok:UQ
+75 1d597	ok:UR
+75 1d598	ok:US
+75 1d599	ok:UT
+75 1d59a	ok:UU
+75 1d59b	ok:UV
+75 1d59c	ok:UW
+75 1d59d	ok:UX
+75 1d59e	ok:UY
+75 1d59f	ok:UZ
+75 1d5a0	ok:UA
+75 1d5a1	ok:UB
+75 1d5a2	ok:UC
+75 1d5a3	ok:UD
+75 1d5a4	ok:UE
+75 1d5a5	ok:UF
+75 1d5a6	ok:UG
+75 1d5a7	ok:UH
+75 1d5a8	ok:UI
+75 1d5a9	ok:UJ
+75 1d5aa	ok:UK
+75 1d5ab	ok:UL
+75 1d5ac	ok:UM
+75 1d5ad	ok:UN
+75 1d5ae	ok:UO
+75 1d5af	ok:UP
+75 1d5b0	ok:UQ
+75 1d5b1	ok:UR
+75 1d5b2	ok:US
+75 1d5b3	ok:UT
+75 1d5b4	ok:UU
+75 1d5b5	ok:UV
+75 1d5b6	ok:UW
+75 1d5b7	ok:UX
+75 1d5b8	ok:UY
+75 1d5b9	ok:UZ
+75 1d5ba	ok:UA
+75 1d5bb	ok:UB
+75 1d5bc	ok:UC
+75 1d5bd	ok:UD
+75 1d5be	ok:UE
+75 1d5bf	ok:UF
+75 1d5c0	ok:UG
+75 1d5c1	ok:UH
+75 1d5c2	ok:UI
+75 1d5c3	ok:UJ
+75 1d5c4	ok:UK
+75 1d5c5	ok:UL
+75 1d5c6	ok:UM
+75 1d5c7	ok:UN
+75 1d5c8	ok:UO
+75 1d5c9	ok:UP
+75 1d5ca	ok:UQ
+75 1d5cb	ok:UR
+75 1d5cc	ok:US
+75 1d5cd	ok:UT
+75 1d5ce	ok:UU
+75 1d5cf	ok:UV
+75 1d5d0	ok:UW
+75 1d5d1	ok:UX
+75 1d5d2	ok:UY
+75 1d5d3	ok:UZ
+75 1d5d4	ok:UA
+75 1d5d5	ok:UB
+75 1d5d6	ok:UC
+75 1d5d7	ok:UD
+75 1d5d8	ok:UE
+75 1d5d9	ok:UF
+75 1d5da	ok:UG
+75 1d5db	ok:UH
+75 1d5dc	ok:UI
+75 1d5dd	ok:UJ
+75 1d5de	ok:UK
+75 1d5df	ok:UL
+75 1d5e0	ok:UM
+75 1d5e1	ok:UN
+75 1d5e2	ok:UO
+75 1d5e3	ok:UP
+75 1d5e4	ok:UQ
+75 1d5e5	ok:UR
+75 1d5e6	ok:US
+75 1d5e7	ok:UT
+75 1d5e8	ok:UU
+75 1d5e9	ok:UV
+75 1d5ea	ok:UW
+75 1d5eb	ok:UX
+75 1d5ec	ok:UY
+75 1d5ed	ok:UZ
+75 1d5ee	ok:UA
+75 1d5ef	ok:UB
+75 1d5f0	ok:UC
+75 1d5f1	ok:UD
+75 1d5f2	ok:UE
+75 1d5f3	ok:UF
+75 1d5f4	ok:UG
+75 1d5f5	ok:UH
+75 1d5f6	ok:UI
+75 1d5f7	ok:UJ
+75 1d5f8	ok:UK
+75 1d5f9	ok:UL
+75 1d5fa	ok:UM
+75 1d5fb	ok:UN
+75 1d5fc	ok:UO
+75 1d5fd	ok:UP
+75 1d5fe	ok:UQ
+75 1d5ff	ok:UR
+75 1d600	ok:US
+75 1d601	ok:UT
+75 1d602	ok:UU
+75 1d603	ok:UV
+75 1d604	ok:UW
+75 1d605	ok:UX
+75 1d606	ok:UY
+75 1d607	ok:UZ
+75 1d608	ok:UA
+75 1d609	ok:UB
+75 1d60a	ok:UC
+75 1d60b	ok:UD
+75 1d60c	ok:UE
+75 1d60d	ok:UF
+75 1d60e	ok:UG
+75 1d60f	ok:UH
+75 1d610	ok:UI
+75 1d611	ok:UJ
+75 1d612	ok:UK
+75 1d613	ok:UL
+75 1d614	ok:UM
+75 1d615	ok:UN
+75 1d616	ok:UO
+75 1d617	ok:UP
+75 1d618	ok:UQ
+75 1d619	ok:UR
+75 1d61a	ok:US
+75 1d61b	ok:UT
+75 1d61c	ok:UU
+75 1d61d	ok:UV
+75 1d61e	ok:UW
+75 1d61f	ok:UX
+75 1d620	ok:UY
+75 1d621	ok:UZ
+75 1d622	ok:UA
+75 1d623	ok:UB
+75 1d624	ok:UC
+75 1d625	ok:UD
+75 1d626	ok:UE
+75 1d627	ok:UF
+75 1d628	ok:UG
+75 1d629	ok:UH
+75 1d62a	ok:UI
+75 1d62b	ok:UJ
+75 1d62c	ok:UK
+75 1d62d	ok:UL
+75 1d62e	ok:UM
+75 1d62f	ok:UN
+75 1d630	ok:UO
+75 1d631	ok:UP
+75 1d632	ok:UQ
+75 1d633	ok:UR
+75 1d634	ok:US
+75 1d635	ok:UT
+75 1d636	ok:UU
+75 1d637	ok:UV
+75 1d638	ok:UW
+75 1d639	ok:UX
+75 1d63a	ok:UY
+75 1d63b	ok:UZ
+75 1d63c	ok:UA
+75 1d63d	ok:UB
+75 1d63e	ok:UC
+75 1d63f	ok:UD
+75 1d640	ok:UE
+75 1d641	ok:UF
+75 1d642	ok:UG
+75 1d643	ok:UH
+75 1d644	ok:UI
+75 1d645	ok:UJ
+75 1d646	ok:UK
+75 1d647	ok:UL
+75 1d648	ok:UM
+75 1d649	ok:UN
+75 1d64a	ok:UO
+75 1d64b	ok:UP
+75 1d64c	ok:UQ
+75 1d64d	ok:UR
+75 1d64e	ok:US
+75 1d64f	ok:UT
+75 1d650	ok:UU
+75 1d651	ok:UV
+75 1d652	ok:UW
+75 1d653	ok:UX
+75 1d654	ok:UY
+75 1d655	ok:UZ
+75 1d656	ok:UA
+75 1d657	ok:UB
+75 1d658	ok:UC
+75 1d659	ok:UD
+75 1d65a	ok:UE
+75 1d65b	ok:UF
+75 1d65c	ok:UG
+75 1d65d	ok:UH
+75 1d65e	ok:UI
+75 1d65f	ok:UJ
+75 1d660	ok:UK
+75 1d661	ok:UL
+75 1d662	ok:UM
+75 1d663	ok:UN
+75 1d664	ok:UO
+75 1d665	ok:UP
+75 1d666	ok:UQ
+75 1d667	ok:UR
+75 1d668	ok:US
+75 1d669	ok:UT
+75 1d66a	ok:UU
+75 1d66b	ok:UV
+75 1d66c	ok:UW
+75 1d66d	ok:UX
+75 1d66e	ok:UY
+75 1d66f	ok:UZ
+75 1d670	ok:UA
+75 1d671	ok:UB
+75 1d672	ok:UC
+75 1d673	ok:UD
+75 1d674	ok:UE
+75 1d675	ok:UF
+75 1d676	ok:UG
+75 1d677	ok:UH
+75 1d678	ok:UI
+75 1d679	ok:UJ
+75 1d67a	ok:UK
+75 1d67b	ok:UL
+75 1d67c	ok:UM
+75 1d67d	ok:UN
+75 1d67e	ok:UO
+75 1d67f	ok:UP
+75 1d680	ok:UQ
+75 1d681	ok:UR
+75 1d682	ok:US
+75 1d683	ok:UT
+75 1d684	ok:UU
+75 1d685	ok:UV
+75 1d686	ok:UW
+75 1d687	ok:UX
+75 1d688	ok:UY
+75 1d689	ok:UZ
+75 1d68a	ok:UA
+75 1d68b	ok:UB
+75 1d68c	ok:UC
+75 1d68d	ok:UD
+75 1d68e	ok:UE
+75 1d68f	ok:UF
+75 1d690	ok:UG
+75 1d691	ok:UH
+75 1d692	ok:UI
+75 1d693	ok:UJ
+75 1d694	ok:UK
+75 1d695	ok:UL
+75 1d696	ok:UM
+75 1d697	ok:UN
+75 1d698	ok:UO
+75 1d699	ok:UP
+75 1d69a	ok:UQ
+75 1d69b	ok:UR
+75 1d69c	ok:US
+75 1d69d	ok:UT
+75 1d69e	ok:UU
+75 1d69f	ok:UV
+75 1d6a0	ok:UW
+75 1d6a1	ok:UX
+75 1d6a2	ok:UY
+75 1d6a3	ok:UZ
+75 1d6a4	ok:UI
+75 1d7ce	ok:U0
+75 1d7cf	ok:U1
+75 1d7d0	ok:U2
+75 1d7d1	ok:U3
+75 1d7d2	ok:U4
+75 1d7d3	ok:U5
+75 1d7d4	ok:U6
+75 1d7d5	ok:U7
+75 1d7d6	ok:U8
+75 1d7d7	ok:U9
+75 1d7d8	ok:U0
+75 1d7d9	ok:U1
+75 1d7da	ok:U2
+75 1d7db	ok:U3
+75 1d7dc	ok:U4
+75 1d7dd	ok:U5
+75 1d7de	ok:U6
+75 1d7df	ok:U7
+75 1d7e0	ok:U8
+75 1d7e1	ok:U9
+75 1d7e2	ok:U0
+75 1d7e3	ok:U1
+75 1d7e4	ok:U2
+75 1d7e5	ok:U3
+75 1d7e6	ok:U4
+75 1d7e7	ok:U5
+75 1d7e8	ok:U6
+75 1d7e9	ok:U7
+75 1d7ea	ok:U8
+75 1d7eb	ok:U9
+75 1d7ec	ok:U0
+75 1d7ed	ok:U1
+75 1d7ee	ok:U2
+75 1d7ef	ok:U3
+75 1d7f0	ok:U4
+75 1d7f1	ok:U5
+75 1d7f2	ok:U6
+75 1d7f3	ok:U7
+75 1d7f4	ok:U8
+75 1d7f5	ok:U9
+75 1d7f6	ok:U0
+75 1d7f7	ok:U1
+75 1d7f8	ok:U2
+75 1d7f9	ok:U3
+75 1d7fa	ok:U4
+75 1d7fb	ok:U5
+75 1d7fc	ok:U6
+75 1d7fd	ok:U7
+75 1d7fe	ok:U8
+75 1d7ff	ok:U9
+75 1f12b	ok:UC
+75 1f12c	ok:UR
+75 1f12d	ok:UCD
+75 1f12e	ok:UWZ
+75 1f130	ok:UA
+75 1f131	ok:UB
+75 1f132	ok:UC
+75 1f133	ok:UD
+75 1f134	ok:UE
+75 1f135	ok:UF
+75 1f136	ok:UG
+75 1f137	ok:UH
+75 1f138	ok:UI
+75 1f139	ok:UJ
+75 1f13a	ok:UK
+75 1f13b	ok:UL
+75 1f13c	ok:UM
+75 1f13d	ok:UN
+75 1f13e	ok:UO
+75 1f13f	ok:UP
+75 1f140	ok:UQ
+75 1f141	ok:UR
+75 1f142	ok:US
+75 1f143	ok:UT
+75 1f144	ok:UU
+75 1f145	ok:UV
+75 1f146	ok:UW
+75 1f147	ok:UX
+75 1f148	ok:UY
+75 1f149	ok:UZ
+75 1f14a	ok:UHV
+75 1f14b	ok:UMV
+75 1f14c	ok:USD
+75 1f14d	ok:USS
+75 1f14e	ok:UPPV
+75 1f14f	ok:UWC
+75 1f16a	ok:UMC
+75 1f16b	ok:UMD
+75 1f16c	ok:UMR
+75 1f190	ok:UDJ
+75 1fbf0	ok:U0
+75 1fbf1	ok:U1
+75 1fbf2	ok:U2
+75 1fbf3	ok:U3
+75 1fbf4	ok:U4
+75 1fbf5	ok:U5
+75 1fbf6	ok:U6
+75 1fbf7	ok:U7
+75 1fbf8	ok:U8
+75 1fbf9	ok:U9
+49 9	ok:I
+49 a	ok:I
+49 b	ok:I
+49 c	ok:I
+49 d	ok:I
+49 1c	ok:I
+49 1d	ok:I
+49 1e	ok:I
+49 1f	ok:I
+49 20	ok:I
+49 30	ok:I0
+49 31	ok:I1
+49 32	ok:I2
+49 33	ok:I3
+49 34	ok:I4
+49 35	ok:I5
+49 36	ok:I6
+49 37	ok:I7
+49 38	ok:I8
+49 39	ok:I9
+49 41	ok:IA
+49 42	ok:IB
+49 43	ok:IC
+49 44	ok:ID
+49 45	ok:IE
+49 46	ok:IF
+49 47	ok:IG
+49 48	ok:IH
+49 49	ok:II
+49 4a	ok:IJ
+49 4b	ok:IK
+49 4c	ok:IL
+49 4d	ok:IM
+49 4e	ok:IN
+49 4f	ok:IO
+49 50	ok:IP
+49 51	ok:IQ
+49 52	ok:IR
+49 53	ok:IS
+49 54	ok:IT
+49 55	ok:IU
+49 56	ok:IV
+49 57	ok:IW
+49 58	ok:IX
+49 59	ok:IY
+49 5a	ok:IZ
+49 61	ok:IA
+49 62	ok:IB
+49 63	ok:IC
+49 64	ok:ID
+49 65	ok:IE
+49 66	ok:IF
+49 67	ok:IG
+49 68	ok:IH
+49 69	ok:II
+49 6a	ok:IJ
+49 6b	ok:IK
+49 6c	ok:IL
+49 6d	ok:IM
+49 6e	ok:IN
+49 6f	ok:IO
+49 70	ok:IP
+49 71	ok:IQ
+49 72	ok:IR
+49 73	ok:IS
+49 74	ok:IT
+49 75	ok:IU
+49 76	ok:IV
+49 77	ok:IW
+49 78	ok:IX
+49 79	ok:IY
+49 7a	ok:IZ
+49 85	ok:I
+49 a0	ok:I
+49 aa	ok:IA
+49 b2	ok:I2
+49 b3	ok:I3
+49 b9	ok:I1
+49 ba	ok:IO
+49 c4	ok:IÄ
+49 d6	ok:IÖ
+49 dc	ok:IÜ
+49 e4	ok:IÄ
+49 f6	ok:IÖ
+49 fc	ok:IÜ
+49 131	ok:II
+49 132	ok:IIJ
+49 133	ok:IIJ
+49 17f	ok:IS
+49 1c7	ok:ILJ
+49 1c8	ok:ILJ
+49 1c9	ok:ILJ
+49 1ca	ok:INJ
+49 1cb	ok:INJ
+49 1cc	ok:INJ
+49 1f1	ok:IDZ
+49 1f2	ok:IDZ
+49 1f3	ok:IDZ
+49 2b0	ok:IH
+49 2b2	ok:IJ
+49 2b3	ok:IR
+49 2b7	ok:IW
+49 2b8	ok:IY
+49 2e1	ok:IL
+49 2e2	ok:IS
+49 2e3	ok:IX
+49 1680	ok:I
+49 1d2c	ok:IA
+49 1d2e	ok:IB
+49 1d30	ok:ID
+49 1d31	ok:IE
+49 1d33	ok:IG
+49 1d34	ok:IH
+49 1d35	ok:II
+49 1d36	ok:IJ
+49 1d37	ok:IK
+49 1d38	ok:IL
+49 1d39	ok:IM
+49 1d3a	ok:IN
+49 1d3c	ok:IO
+49 1d3e	ok:IP
+49 1d3f	ok:IR
+49 1d40	ok:IT
+49 1d41	ok:IU
+49 1d42	ok:IW
+49 1d43	ok:IA
+49 1d47	ok:IB
+49 1d48	ok:ID
+49 1d49	ok:IE
+49 1d4d	ok:IG
+49 1d4f	ok:IK
+49 1d50	ok:IM
+49 1d52	ok:IO
+49 1d56	ok:IP
+49 1d57	ok:IT
+49 1d58	ok:IU
+49 1d5b	ok:IV
+49 1d62	ok:II
+49 1d63	ok:IR
+49 1d64	ok:IU
+49 1d65	ok:IV
+49 1d9c	ok:IC
+49 1da0	ok:IF
+49 1dbb	ok:IZ
+49 2000	ok:I
+49 2001	ok:I
+49 2002	ok:I
+49 2003	ok:I
+49 2004	ok:I
+49 2005	ok:I
+49 2006	ok:I
+49 2007	ok:I
+49 2008	ok:I
+49 2009	ok:I
+49 200a	ok:I
+49 2028	ok:I
+49 2029	ok:I
+49 202f	ok:I
+49 205f	ok:I
+49 2070	ok:I0
+49 2071	ok:II
+49 2074	ok:I4
+49 2075	ok:I5
+49 2076	ok:I6
+49 2077	ok:I7
+49 2078	ok:I8
+49 2079	ok:I9
+49 207f	ok:IN
+49 2080	ok:I0
+49 2081	ok:I1
+49 2082	ok:I2
+49 2083	ok:I3
+49 2084	ok:I4
+49 2085	ok:I5
+49 2086	ok:I6
+49 2087	ok:I7
+49 2088	ok:I8
+49 2089	ok:I9
+49 2090	ok:IA
+49 2091	ok:IE
+49 2092	ok:IO
+49 2093	ok:IX
+49 2095	ok:IH
+49 2096	ok:IK
+49 2097	ok:IL
+49 2098	ok:IM
+49 2099	ok:IN
+49 209a	ok:IP
+49 209b	ok:IS
+49 209c	ok:IT
+49 20a8	ok:IRS
+49 2102	ok:IC
+49 210a	ok:IG
+49 210b	ok:IH
+49 210c	ok:IH
+49 210d	ok:IH
+49 210e	ok:IH
+49 2110	ok:II
+49 2111	ok:II
+49 2112	ok:IL
+49 2113	ok:IL
+49 2115	ok:IN
+49 2116	ok:INO
+49 2119	ok:IP
+49 211a	ok:IQ
+49 211b	ok:IR
+49 211c	ok:IR
+49 211d	ok:IR
+49 2120	ok:ISM
+49 2121	ok:ITEL
+49 2122	ok:ITM
+49 2124	ok:IZ
+49 2128	ok:IZ
+49 212a	ok:IK
+49 212c	ok:IB
+49 212d	ok:IC
+49 212f	ok:IE
+49 2130	ok:IE
+49 2131	ok:IF
+49 2133	ok:IM
+49 2134	ok:IO
+49 2139	ok:II
+49 213b	ok:IFAX
+49 2145	ok:ID
+49 2146	ok:ID
+49 2147	ok:IE
+49 2148	ok:II
+49 2149	ok:IJ
+49 2160	ok:II
+49 2161	ok:III
+49 2162	ok:IIII
+49 2163	ok:IIV
+49 2164	ok:IV
+49 2165	ok:IVI
+49 2166	ok:IVII
+49 2167	ok:IVIII
+49 2168	ok:IIX
+49 2169	ok:IX
+49 216a	ok:IXI
+49 216b	ok:IXII
+49 216c	ok:IL
+49 216d	ok:IC
+49 216e	ok:ID
+49 216f	ok:IM
+49 2170	ok:II
+49 2171	ok:III
+49 2172	ok:IIII
+49 2173	ok:IIV
+49 2174	ok:IV
+49 2175	ok:IVI
+49 2176	ok:IVII
+49 2177	ok:IVIII
+49 2178	ok:IIX
+49 2179	ok:IX
+49 217a	ok:IXI
+49 217b	ok:IXII
+49 217c	ok:IL
+49 217d	ok:IC
+49 217e	ok:ID
+49 217f	ok:IM
+49 2460	ok:I1
+49 2461	ok:I2
+49 2462	ok:I3
+49 2463	ok:I4
+49 2464	ok:I5
+49 2465	ok:I6
+49 2466	ok:I7
+49 2467	ok:I8
+49 2468	ok:I9
+49 2469	ok:I10
+49 246a	ok:I11
+49 246b	ok:I12
+49 246c	ok:I13
+49 246d	ok:I14
+49 246e	ok:I15
+49 246f	ok:I16
+49 2470	ok:I17
+49 2471	ok:I18
+49 2472	ok:I19
+49 2473	ok:I20
+49 24b6	ok:IA
+49 24b7	ok:IB
+49 24b8	ok:IC
+49 24b9	ok:ID
+49 24ba	ok:IE
+49 24bb	ok:IF
+49 24bc	ok:IG
+49 24bd	ok:IH
+49 24be	ok:II
+49 24bf	ok:IJ
+49 24c0	ok:IK
+49 24c1	ok:IL
+49 24c2	ok:IM
+49 24c3	ok:IN
+49 24c4	ok:IO
+49 24c5	ok:IP
+49 24c6	ok:IQ
+49 24c7	ok:IR
+49 24c8	ok:IS
+49 24c9	ok:IT
+49 24ca	ok:IU
+49 24cb	ok:IV
+49 24cc	ok:IW
+49 24cd	ok:IX
+49 24ce	ok:IY
+49 24cf	ok:IZ
+49 24d0	ok:IA
+49 24d1	ok:IB
+49 24d2	ok:IC
+49 24d3	ok:ID
+49 24d4	ok:IE
+49 24d5	ok:IF
+49 24d6	ok:IG
+49 24d7	ok:IH
+49 24d8	ok:II
+49 24d9	ok:IJ
+49 24da	ok:IK
+49 24db	ok:IL
+49 24dc	ok:IM
+49 24dd	ok:IN
+49 24de	ok:IO
+49 24df	ok:IP
+49 24e0	ok:IQ
+49 24e1	ok:IR
+49 24e2	ok:IS
+49 24e3	ok:IT
+49 24e4	ok:IU
+49 24e5	ok:IV
+49 24e6	ok:IW
+49 24e7	ok:IX
+49 24e8	ok:IY
+49 24e9	ok:IZ
+49 24ea	ok:I0
+49 2c7c	ok:IJ
+49 2c7d	ok:IV
+49 3000	ok:I
+49 3250	ok:IPTE
+49 3251	ok:I21
+49 3252	ok:I22
+49 3253	ok:I23
+49 3254	ok:I24
+49 3255	ok:I25
+49 3256	ok:I26
+49 3257	ok:I27
+49 3258	ok:I28
+49 3259	ok:I29
+49 325a	ok:I30
+49 325b	ok:I31
+49 325c	ok:I32
+49 325d	ok:I33
+49 325e	ok:I34
+49 325f	ok:I35
+49 32b1	ok:I36
+49 32b2	ok:I37
+49 32b3	ok:I38
+49 32b4	ok:I39
+49 32b5	ok:I40
+49 32b6	ok:I41
+49 32b7	ok:I42
+49 32b8	ok:I43
+49 32b9	ok:I44
+49 32ba	ok:I45
+49 32bb	ok:I46
+49 32bc	ok:I47
+49 32bd	ok:I48
+49 32be	ok:I49
+49 32bf	ok:I50
+49 32cc	ok:IHG
+49 32cd	ok:IERG
+49 32ce	ok:IEV
+49 32cf	ok:ILTD
+49 3371	ok:IHPA
+49 3372	ok:IDA
+49 3373	ok:IAU
+49 3374	ok:IBAR
+49 3375	ok:IOV
+49 3376	ok:IPC
+49 3377	ok:IDM
+49 3378	ok:IDM2
+49 3379	ok:IDM3
+49 337a	ok:IIU
+49 3380	ok:IPA
+49 3381	ok:INA
+49 3383	ok:IMA
+49 3384	ok:IKA
+49 3385	ok:IKB
+49 3386	ok:IMB
+49 3387	ok:IGB
+49 3388	ok:ICAL
+49 3389	ok:IKCAL
+49 338a	ok:IPF
+49 338b	ok:INF
+49 338e	ok:IMG
+49 338f	ok:IKG
+49 3390	ok:IHZ
+49 3391	ok:IKHZ
+49 3392	ok:IMHZ
+49 3393	ok:IGHZ
+49 3394	ok:ITHZ
+49 3396	ok:IML
+49 3397	ok:IDL
+49 3398	ok:IKL
+49 3399	ok:IFM
+49 339a	ok:INM
+49 339c	ok:IMM
+49 339d	ok:ICM
+49 339e	ok:IKM
+49 339f	ok:IMM2
+49 33a0	ok:ICM2
+49 33a1	ok:IM2
+49 33a2	ok:IKM2
+49 33a3	ok:IMM3
+49 33a4	ok:ICM3
+49 33a5	ok:IM3
+49 33a6	ok:IKM3
+49 33a9	ok:IPA
+49 33aa	ok:IKPA
+49 33ab	ok:IMPA
+49 33ac	ok:IGPA
+49 33ad	ok:IRAD
+49 33b0	ok:IPS
+49 33b1	ok:INS
+49 33b3	ok:IMS
+49 33b4	ok:IPV
+49 33b5	ok:INV
+49 33b7	ok:IMV
+49 33b8	ok:IKV
+49 33b9	ok:IMV
+49 33ba	ok:IPW
+49 33bb	ok:INW
+49 33bd	ok:IMW
+49 33be	ok:IKW
+49 33bf	ok:IMW
+49 33c3	ok:IBQ
+49 33c4	ok:ICC
+49 33c5	ok:ICD
+49 33c8	ok:IDB
+49 33c9	ok:IGY
+49 33ca	ok:IHA
+49 33cb	ok:IHP
+49 33cc	ok:IIN
+49 33cd	ok:IKK
+49 33ce	ok:IKM
+49 33cf	ok:IKT
+49 33d0	ok:ILM
+49 33d1	ok:ILN
+49 33d2	ok:ILOG
+49 33d3	ok:ILX
+49 33d4	ok:IMB
+49 33d5	ok:IMIL
+49 33d6	ok:IMOL
+49 33d7	ok:IPH
+49 33d9	ok:IPPM
+49 33da	ok:IPR
+49 33db	ok:ISR
+49 33dc	ok:ISV
+49 33dd	ok:IWB
+49 33ff	ok:IGAL
+49 a7f2	ok:IC
+49 a7f3	ok:IF
+49 a7f4	ok:IQ
+49 fb00	ok:IFF
+49 fb01	ok:IFI
+49 fb02	ok:IFL
+49 fb03	ok:IFFI
+49 fb04	ok:IFFL
+49 fb05	ok:IST
+49 fb06	ok:IST
+49 ff10	ok:I0
+49 ff11	ok:I1
+49 ff12	ok:I2
+49 ff13	ok:I3
+49 ff14	ok:I4
+49 ff15	ok:I5
+49 ff16	ok:I6
+49 ff17	ok:I7
+49 ff18	ok:I8
+49 ff19	ok:I9
+49 ff21	ok:IA
+49 ff22	ok:IB
+49 ff23	ok:IC
+49 ff24	ok:ID
+49 ff25	ok:IE
+49 ff26	ok:IF
+49 ff27	ok:IG
+49 ff28	ok:IH
+49 ff29	ok:II
+49 ff2a	ok:IJ
+49 ff2b	ok:IK
+49 ff2c	ok:IL
+49 ff2d	ok:IM
+49 ff2e	ok:IN
+49 ff2f	ok:IO
+49 ff30	ok:IP
+49 ff31	ok:IQ
+49 ff32	ok:IR
+49 ff33	ok:IS
+49 ff34	ok:IT
+49 ff35	ok:IU
+49 ff36	ok:IV
+49 ff37	ok:IW
+49 ff38	ok:IX
+49 ff39	ok:IY
+49 ff3a	ok:IZ
+49 ff41	ok:IA
+49 ff42	ok:IB
+49 ff43	ok:IC
+49 ff44	ok:ID
+49 ff45	ok:IE
+49 ff46	ok:IF
+49 ff47	ok:IG
+49 ff48	ok:IH
+49 ff49	ok:II
+49 ff4a	ok:IJ
+49 ff4b	ok:IK
+49 ff4c	ok:IL
+49 ff4d	ok:IM
+49 ff4e	ok:IN
+49 ff4f	ok:IO
+49 ff50	ok:IP
+49 ff51	ok:IQ
+49 ff52	ok:IR
+49 ff53	ok:IS
+49 ff54	ok:IT
+49 ff55	ok:IU
+49 ff56	ok:IV
+49 ff57	ok:IW
+49 ff58	ok:IX
+49 ff59	ok:IY
+49 ff5a	ok:IZ
+49 107a5	ok:IQ
+49 1ccd6	ok:IA
+49 1ccd7	ok:IB
+49 1ccd8	ok:IC
+49 1ccd9	ok:ID
+49 1ccda	ok:IE
+49 1ccdb	ok:IF
+49 1ccdc	ok:IG
+49 1ccdd	ok:IH
+49 1ccde	ok:II
+49 1ccdf	ok:IJ
+49 1cce0	ok:IK
+49 1cce1	ok:IL
+49 1cce2	ok:IM
+49 1cce3	ok:IN
+49 1cce4	ok:IO
+49 1cce5	ok:IP
+49 1cce6	ok:IQ
+49 1cce7	ok:IR
+49 1cce8	ok:IS
+49 1cce9	ok:IT
+49 1ccea	ok:IU
+49 1cceb	ok:IV
+49 1ccec	ok:IW
+49 1cced	ok:IX
+49 1ccee	ok:IY
+49 1ccef	ok:IZ
+49 1ccf0	ok:I0
+49 1ccf1	ok:I1
+49 1ccf2	ok:I2
+49 1ccf3	ok:I3
+49 1ccf4	ok:I4
+49 1ccf5	ok:I5
+49 1ccf6	ok:I6
+49 1ccf7	ok:I7
+49 1ccf8	ok:I8
+49 1ccf9	ok:I9
+49 1d400	ok:IA
+49 1d401	ok:IB
+49 1d402	ok:IC
+49 1d403	ok:ID
+49 1d404	ok:IE
+49 1d405	ok:IF
+49 1d406	ok:IG
+49 1d407	ok:IH
+49 1d408	ok:II
+49 1d409	ok:IJ
+49 1d40a	ok:IK
+49 1d40b	ok:IL
+49 1d40c	ok:IM
+49 1d40d	ok:IN
+49 1d40e	ok:IO
+49 1d40f	ok:IP
+49 1d410	ok:IQ
+49 1d411	ok:IR
+49 1d412	ok:IS
+49 1d413	ok:IT
+49 1d414	ok:IU
+49 1d415	ok:IV
+49 1d416	ok:IW
+49 1d417	ok:IX
+49 1d418	ok:IY
+49 1d419	ok:IZ
+49 1d41a	ok:IA
+49 1d41b	ok:IB
+49 1d41c	ok:IC
+49 1d41d	ok:ID
+49 1d41e	ok:IE
+49 1d41f	ok:IF
+49 1d420	ok:IG
+49 1d421	ok:IH
+49 1d422	ok:II
+49 1d423	ok:IJ
+49 1d424	ok:IK
+49 1d425	ok:IL
+49 1d426	ok:IM
+49 1d427	ok:IN
+49 1d428	ok:IO
+49 1d429	ok:IP
+49 1d42a	ok:IQ
+49 1d42b	ok:IR
+49 1d42c	ok:IS
+49 1d42d	ok:IT
+49 1d42e	ok:IU
+49 1d42f	ok:IV
+49 1d430	ok:IW
+49 1d431	ok:IX
+49 1d432	ok:IY
+49 1d433	ok:IZ
+49 1d434	ok:IA
+49 1d435	ok:IB
+49 1d436	ok:IC
+49 1d437	ok:ID
+49 1d438	ok:IE
+49 1d439	ok:IF
+49 1d43a	ok:IG
+49 1d43b	ok:IH
+49 1d43c	ok:II
+49 1d43d	ok:IJ
+49 1d43e	ok:IK
+49 1d43f	ok:IL
+49 1d440	ok:IM
+49 1d441	ok:IN
+49 1d442	ok:IO
+49 1d443	ok:IP
+49 1d444	ok:IQ
+49 1d445	ok:IR
+49 1d446	ok:IS
+49 1d447	ok:IT
+49 1d448	ok:IU
+49 1d449	ok:IV
+49 1d44a	ok:IW
+49 1d44b	ok:IX
+49 1d44c	ok:IY
+49 1d44d	ok:IZ
+49 1d44e	ok:IA
+49 1d44f	ok:IB
+49 1d450	ok:IC
+49 1d451	ok:ID
+49 1d452	ok:IE
+49 1d453	ok:IF
+49 1d454	ok:IG
+49 1d456	ok:II
+49 1d457	ok:IJ
+49 1d458	ok:IK
+49 1d459	ok:IL
+49 1d45a	ok:IM
+49 1d45b	ok:IN
+49 1d45c	ok:IO
+49 1d45d	ok:IP
+49 1d45e	ok:IQ
+49 1d45f	ok:IR
+49 1d460	ok:IS
+49 1d461	ok:IT
+49 1d462	ok:IU
+49 1d463	ok:IV
+49 1d464	ok:IW
+49 1d465	ok:IX
+49 1d466	ok:IY
+49 1d467	ok:IZ
+49 1d468	ok:IA
+49 1d469	ok:IB
+49 1d46a	ok:IC
+49 1d46b	ok:ID
+49 1d46c	ok:IE
+49 1d46d	ok:IF
+49 1d46e	ok:IG
+49 1d46f	ok:IH
+49 1d470	ok:II
+49 1d471	ok:IJ
+49 1d472	ok:IK
+49 1d473	ok:IL
+49 1d474	ok:IM
+49 1d475	ok:IN
+49 1d476	ok:IO
+49 1d477	ok:IP
+49 1d478	ok:IQ
+49 1d479	ok:IR
+49 1d47a	ok:IS
+49 1d47b	ok:IT
+49 1d47c	ok:IU
+49 1d47d	ok:IV
+49 1d47e	ok:IW
+49 1d47f	ok:IX
+49 1d480	ok:IY
+49 1d481	ok:IZ
+49 1d482	ok:IA
+49 1d483	ok:IB
+49 1d484	ok:IC
+49 1d485	ok:ID
+49 1d486	ok:IE
+49 1d487	ok:IF
+49 1d488	ok:IG
+49 1d489	ok:IH
+49 1d48a	ok:II
+49 1d48b	ok:IJ
+49 1d48c	ok:IK
+49 1d48d	ok:IL
+49 1d48e	ok:IM
+49 1d48f	ok:IN
+49 1d490	ok:IO
+49 1d491	ok:IP
+49 1d492	ok:IQ
+49 1d493	ok:IR
+49 1d494	ok:IS
+49 1d495	ok:IT
+49 1d496	ok:IU
+49 1d497	ok:IV
+49 1d498	ok:IW
+49 1d499	ok:IX
+49 1d49a	ok:IY
+49 1d49b	ok:IZ
+49 1d49c	ok:IA
+49 1d49e	ok:IC
+49 1d49f	ok:ID
+49 1d4a2	ok:IG
+49 1d4a5	ok:IJ
+49 1d4a6	ok:IK
+49 1d4a9	ok:IN
+49 1d4aa	ok:IO
+49 1d4ab	ok:IP
+49 1d4ac	ok:IQ
+49 1d4ae	ok:IS
+49 1d4af	ok:IT
+49 1d4b0	ok:IU
+49 1d4b1	ok:IV
+49 1d4b2	ok:IW
+49 1d4b3	ok:IX
+49 1d4b4	ok:IY
+49 1d4b5	ok:IZ
+49 1d4b6	ok:IA
+49 1d4b7	ok:IB
+49 1d4b8	ok:IC
+49 1d4b9	ok:ID
+49 1d4bb	ok:IF
+49 1d4bd	ok:IH
+49 1d4be	ok:II
+49 1d4bf	ok:IJ
+49 1d4c0	ok:IK
+49 1d4c1	ok:IL
+49 1d4c2	ok:IM
+49 1d4c3	ok:IN
+49 1d4c5	ok:IP
+49 1d4c6	ok:IQ
+49 1d4c7	ok:IR
+49 1d4c8	ok:IS
+49 1d4c9	ok:IT
+49 1d4ca	ok:IU
+49 1d4cb	ok:IV
+49 1d4cc	ok:IW
+49 1d4cd	ok:IX
+49 1d4ce	ok:IY
+49 1d4cf	ok:IZ
+49 1d4d0	ok:IA
+49 1d4d1	ok:IB
+49 1d4d2	ok:IC
+49 1d4d3	ok:ID
+49 1d4d4	ok:IE
+49 1d4d5	ok:IF
+49 1d4d6	ok:IG
+49 1d4d7	ok:IH
+49 1d4d8	ok:II
+49 1d4d9	ok:IJ
+49 1d4da	ok:IK
+49 1d4db	ok:IL
+49 1d4dc	ok:IM
+49 1d4dd	ok:IN
+49 1d4de	ok:IO
+49 1d4df	ok:IP
+49 1d4e0	ok:IQ
+49 1d4e1	ok:IR
+49 1d4e2	ok:IS
+49 1d4e3	ok:IT
+49 1d4e4	ok:IU
+49 1d4e5	ok:IV
+49 1d4e6	ok:IW
+49 1d4e7	ok:IX
+49 1d4e8	ok:IY
+49 1d4e9	ok:IZ
+49 1d4ea	ok:IA
+49 1d4eb	ok:IB
+49 1d4ec	ok:IC
+49 1d4ed	ok:ID
+49 1d4ee	ok:IE
+49 1d4ef	ok:IF
+49 1d4f0	ok:IG
+49 1d4f1	ok:IH
+49 1d4f2	ok:II
+49 1d4f3	ok:IJ
+49 1d4f4	ok:IK
+49 1d4f5	ok:IL
+49 1d4f6	ok:IM
+49 1d4f7	ok:IN
+49 1d4f8	ok:IO
+49 1d4f9	ok:IP
+49 1d4fa	ok:IQ
+49 1d4fb	ok:IR
+49 1d4fc	ok:IS
+49 1d4fd	ok:IT
+49 1d4fe	ok:IU
+49 1d4ff	ok:IV
+49 1d500	ok:IW
+49 1d501	ok:IX
+49 1d502	ok:IY
+49 1d503	ok:IZ
+49 1d504	ok:IA
+49 1d505	ok:IB
+49 1d507	ok:ID
+49 1d508	ok:IE
+49 1d509	ok:IF
+49 1d50a	ok:IG
+49 1d50d	ok:IJ
+49 1d50e	ok:IK
+49 1d50f	ok:IL
+49 1d510	ok:IM
+49 1d511	ok:IN
+49 1d512	ok:IO
+49 1d513	ok:IP
+49 1d514	ok:IQ
+49 1d516	ok:IS
+49 1d517	ok:IT
+49 1d518	ok:IU
+49 1d519	ok:IV
+49 1d51a	ok:IW
+49 1d51b	ok:IX
+49 1d51c	ok:IY
+49 1d51e	ok:IA
+49 1d51f	ok:IB
+49 1d520	ok:IC
+49 1d521	ok:ID
+49 1d522	ok:IE
+49 1d523	ok:IF
+49 1d524	ok:IG
+49 1d525	ok:IH
+49 1d526	ok:II
+49 1d527	ok:IJ
+49 1d528	ok:IK
+49 1d529	ok:IL
+49 1d52a	ok:IM
+49 1d52b	ok:IN
+49 1d52c	ok:IO
+49 1d52d	ok:IP
+49 1d52e	ok:IQ
+49 1d52f	ok:IR
+49 1d530	ok:IS
+49 1d531	ok:IT
+49 1d532	ok:IU
+49 1d533	ok:IV
+49 1d534	ok:IW
+49 1d535	ok:IX
+49 1d536	ok:IY
+49 1d537	ok:IZ
+49 1d538	ok:IA
+49 1d539	ok:IB
+49 1d53b	ok:ID
+49 1d53c	ok:IE
+49 1d53d	ok:IF
+49 1d53e	ok:IG
+49 1d540	ok:II
+49 1d541	ok:IJ
+49 1d542	ok:IK
+49 1d543	ok:IL
+49 1d544	ok:IM
+49 1d546	ok:IO
+49 1d54a	ok:IS
+49 1d54b	ok:IT
+49 1d54c	ok:IU
+49 1d54d	ok:IV
+49 1d54e	ok:IW
+49 1d54f	ok:IX
+49 1d550	ok:IY
+49 1d552	ok:IA
+49 1d553	ok:IB
+49 1d554	ok:IC
+49 1d555	ok:ID
+49 1d556	ok:IE
+49 1d557	ok:IF
+49 1d558	ok:IG
+49 1d559	ok:IH
+49 1d55a	ok:II
+49 1d55b	ok:IJ
+49 1d55c	ok:IK
+49 1d55d	ok:IL
+49 1d55e	ok:IM
+49 1d55f	ok:IN
+49 1d560	ok:IO
+49 1d561	ok:IP
+49 1d562	ok:IQ
+49 1d563	ok:IR
+49 1d564	ok:IS
+49 1d565	ok:IT
+49 1d566	ok:IU
+49 1d567	ok:IV
+49 1d568	ok:IW
+49 1d569	ok:IX
+49 1d56a	ok:IY
+49 1d56b	ok:IZ
+49 1d56c	ok:IA
+49 1d56d	ok:IB
+49 1d56e	ok:IC
+49 1d56f	ok:ID
+49 1d570	ok:IE
+49 1d571	ok:IF
+49 1d572	ok:IG
+49 1d573	ok:IH
+49 1d574	ok:II
+49 1d575	ok:IJ
+49 1d576	ok:IK
+49 1d577	ok:IL
+49 1d578	ok:IM
+49 1d579	ok:IN
+49 1d57a	ok:IO
+49 1d57b	ok:IP
+49 1d57c	ok:IQ
+49 1d57d	ok:IR
+49 1d57e	ok:IS
+49 1d57f	ok:IT
+49 1d580	ok:IU
+49 1d581	ok:IV
+49 1d582	ok:IW
+49 1d583	ok:IX
+49 1d584	ok:IY
+49 1d585	ok:IZ
+49 1d586	ok:IA
+49 1d587	ok:IB
+49 1d588	ok:IC
+49 1d589	ok:ID
+49 1d58a	ok:IE
+49 1d58b	ok:IF
+49 1d58c	ok:IG
+49 1d58d	ok:IH
+49 1d58e	ok:II
+49 1d58f	ok:IJ
+49 1d590	ok:IK
+49 1d591	ok:IL
+49 1d592	ok:IM
+49 1d593	ok:IN
+49 1d594	ok:IO
+49 1d595	ok:IP
+49 1d596	ok:IQ
+49 1d597	ok:IR
+49 1d598	ok:IS
+49 1d599	ok:IT
+49 1d59a	ok:IU
+49 1d59b	ok:IV
+49 1d59c	ok:IW
+49 1d59d	ok:IX
+49 1d59e	ok:IY
+49 1d59f	ok:IZ
+49 1d5a0	ok:IA
+49 1d5a1	ok:IB
+49 1d5a2	ok:IC
+49 1d5a3	ok:ID
+49 1d5a4	ok:IE
+49 1d5a5	ok:IF
+49 1d5a6	ok:IG
+49 1d5a7	ok:IH
+49 1d5a8	ok:II
+49 1d5a9	ok:IJ
+49 1d5aa	ok:IK
+49 1d5ab	ok:IL
+49 1d5ac	ok:IM
+49 1d5ad	ok:IN
+49 1d5ae	ok:IO
+49 1d5af	ok:IP
+49 1d5b0	ok:IQ
+49 1d5b1	ok:IR
+49 1d5b2	ok:IS
+49 1d5b3	ok:IT
+49 1d5b4	ok:IU
+49 1d5b5	ok:IV
+49 1d5b6	ok:IW
+49 1d5b7	ok:IX
+49 1d5b8	ok:IY
+49 1d5b9	ok:IZ
+49 1d5ba	ok:IA
+49 1d5bb	ok:IB
+49 1d5bc	ok:IC
+49 1d5bd	ok:ID
+49 1d5be	ok:IE
+49 1d5bf	ok:IF
+49 1d5c0	ok:IG
+49 1d5c1	ok:IH
+49 1d5c2	ok:II
+49 1d5c3	ok:IJ
+49 1d5c4	ok:IK
+49 1d5c5	ok:IL
+49 1d5c6	ok:IM
+49 1d5c7	ok:IN
+49 1d5c8	ok:IO
+49 1d5c9	ok:IP
+49 1d5ca	ok:IQ
+49 1d5cb	ok:IR
+49 1d5cc	ok:IS
+49 1d5cd	ok:IT
+49 1d5ce	ok:IU
+49 1d5cf	ok:IV
+49 1d5d0	ok:IW
+49 1d5d1	ok:IX
+49 1d5d2	ok:IY
+49 1d5d3	ok:IZ
+49 1d5d4	ok:IA
+49 1d5d5	ok:IB
+49 1d5d6	ok:IC
+49 1d5d7	ok:ID
+49 1d5d8	ok:IE
+49 1d5d9	ok:IF
+49 1d5da	ok:IG
+49 1d5db	ok:IH
+49 1d5dc	ok:II
+49 1d5dd	ok:IJ
+49 1d5de	ok:IK
+49 1d5df	ok:IL
+49 1d5e0	ok:IM
+49 1d5e1	ok:IN
+49 1d5e2	ok:IO
+49 1d5e3	ok:IP
+49 1d5e4	ok:IQ
+49 1d5e5	ok:IR
+49 1d5e6	ok:IS
+49 1d5e7	ok:IT
+49 1d5e8	ok:IU
+49 1d5e9	ok:IV
+49 1d5ea	ok:IW
+49 1d5eb	ok:IX
+49 1d5ec	ok:IY
+49 1d5ed	ok:IZ
+49 1d5ee	ok:IA
+49 1d5ef	ok:IB
+49 1d5f0	ok:IC
+49 1d5f1	ok:ID
+49 1d5f2	ok:IE
+49 1d5f3	ok:IF
+49 1d5f4	ok:IG
+49 1d5f5	ok:IH
+49 1d5f6	ok:II
+49 1d5f7	ok:IJ
+49 1d5f8	ok:IK
+49 1d5f9	ok:IL
+49 1d5fa	ok:IM
+49 1d5fb	ok:IN
+49 1d5fc	ok:IO
+49 1d5fd	ok:IP
+49 1d5fe	ok:IQ
+49 1d5ff	ok:IR
+49 1d600	ok:IS
+49 1d601	ok:IT
+49 1d602	ok:IU
+49 1d603	ok:IV
+49 1d604	ok:IW
+49 1d605	ok:IX
+49 1d606	ok:IY
+49 1d607	ok:IZ
+49 1d608	ok:IA
+49 1d609	ok:IB
+49 1d60a	ok:IC
+49 1d60b	ok:ID
+49 1d60c	ok:IE
+49 1d60d	ok:IF
+49 1d60e	ok:IG
+49 1d60f	ok:IH
+49 1d610	ok:II
+49 1d611	ok:IJ
+49 1d612	ok:IK
+49 1d613	ok:IL
+49 1d614	ok:IM
+49 1d615	ok:IN
+49 1d616	ok:IO
+49 1d617	ok:IP
+49 1d618	ok:IQ
+49 1d619	ok:IR
+49 1d61a	ok:IS
+49 1d61b	ok:IT
+49 1d61c	ok:IU
+49 1d61d	ok:IV
+49 1d61e	ok:IW
+49 1d61f	ok:IX
+49 1d620	ok:IY
+49 1d621	ok:IZ
+49 1d622	ok:IA
+49 1d623	ok:IB
+49 1d624	ok:IC
+49 1d625	ok:ID
+49 1d626	ok:IE
+49 1d627	ok:IF
+49 1d628	ok:IG
+49 1d629	ok:IH
+49 1d62a	ok:II
+49 1d62b	ok:IJ
+49 1d62c	ok:IK
+49 1d62d	ok:IL
+49 1d62e	ok:IM
+49 1d62f	ok:IN
+49 1d630	ok:IO
+49 1d631	ok:IP
+49 1d632	ok:IQ
+49 1d633	ok:IR
+49 1d634	ok:IS
+49 1d635	ok:IT
+49 1d636	ok:IU
+49 1d637	ok:IV
+49 1d638	ok:IW
+49 1d639	ok:IX
+49 1d63a	ok:IY
+49 1d63b	ok:IZ
+49 1d63c	ok:IA
+49 1d63d	ok:IB
+49 1d63e	ok:IC
+49 1d63f	ok:ID
+49 1d640	ok:IE
+49 1d641	ok:IF
+49 1d642	ok:IG
+49 1d643	ok:IH
+49 1d644	ok:II
+49 1d645	ok:IJ
+49 1d646	ok:IK
+49 1d647	ok:IL
+49 1d648	ok:IM
+49 1d649	ok:IN
+49 1d64a	ok:IO
+49 1d64b	ok:IP
+49 1d64c	ok:IQ
+49 1d64d	ok:IR
+49 1d64e	ok:IS
+49 1d64f	ok:IT
+49 1d650	ok:IU
+49 1d651	ok:IV
+49 1d652	ok:IW
+49 1d653	ok:IX
+49 1d654	ok:IY
+49 1d655	ok:IZ
+49 1d656	ok:IA
+49 1d657	ok:IB
+49 1d658	ok:IC
+49 1d659	ok:ID
+49 1d65a	ok:IE
+49 1d65b	ok:IF
+49 1d65c	ok:IG
+49 1d65d	ok:IH
+49 1d65e	ok:II
+49 1d65f	ok:IJ
+49 1d660	ok:IK
+49 1d661	ok:IL
+49 1d662	ok:IM
+49 1d663	ok:IN
+49 1d664	ok:IO
+49 1d665	ok:IP
+49 1d666	ok:IQ
+49 1d667	ok:IR
+49 1d668	ok:IS
+49 1d669	ok:IT
+49 1d66a	ok:IU
+49 1d66b	ok:IV
+49 1d66c	ok:IW
+49 1d66d	ok:IX
+49 1d66e	ok:IY
+49 1d66f	ok:IZ
+49 1d670	ok:IA
+49 1d671	ok:IB
+49 1d672	ok:IC
+49 1d673	ok:ID
+49 1d674	ok:IE
+49 1d675	ok:IF
+49 1d676	ok:IG
+49 1d677	ok:IH
+49 1d678	ok:II
+49 1d679	ok:IJ
+49 1d67a	ok:IK
+49 1d67b	ok:IL
+49 1d67c	ok:IM
+49 1d67d	ok:IN
+49 1d67e	ok:IO
+49 1d67f	ok:IP
+49 1d680	ok:IQ
+49 1d681	ok:IR
+49 1d682	ok:IS
+49 1d683	ok:IT
+49 1d684	ok:IU
+49 1d685	ok:IV
+49 1d686	ok:IW
+49 1d687	ok:IX
+49 1d688	ok:IY
+49 1d689	ok:IZ
+49 1d68a	ok:IA
+49 1d68b	ok:IB
+49 1d68c	ok:IC
+49 1d68d	ok:ID
+49 1d68e	ok:IE
+49 1d68f	ok:IF
+49 1d690	ok:IG
+49 1d691	ok:IH
+49 1d692	ok:II
+49 1d693	ok:IJ
+49 1d694	ok:IK
+49 1d695	ok:IL
+49 1d696	ok:IM
+49 1d697	ok:IN
+49 1d698	ok:IO
+49 1d699	ok:IP
+49 1d69a	ok:IQ
+49 1d69b	ok:IR
+49 1d69c	ok:IS
+49 1d69d	ok:IT
+49 1d69e	ok:IU
+49 1d69f	ok:IV
+49 1d6a0	ok:IW
+49 1d6a1	ok:IX
+49 1d6a2	ok:IY
+49 1d6a3	ok:IZ
+49 1d6a4	ok:II
+49 1d7ce	ok:I0
+49 1d7cf	ok:I1
+49 1d7d0	ok:I2
+49 1d7d1	ok:I3
+49 1d7d2	ok:I4
+49 1d7d3	ok:I5
+49 1d7d4	ok:I6
+49 1d7d5	ok:I7
+49 1d7d6	ok:I8
+49 1d7d7	ok:I9
+49 1d7d8	ok:I0
+49 1d7d9	ok:I1
+49 1d7da	ok:I2
+49 1d7db	ok:I3
+49 1d7dc	ok:I4
+49 1d7dd	ok:I5
+49 1d7de	ok:I6
+49 1d7df	ok:I7
+49 1d7e0	ok:I8
+49 1d7e1	ok:I9
+49 1d7e2	ok:I0
+49 1d7e3	ok:I1
+49 1d7e4	ok:I2
+49 1d7e5	ok:I3
+49 1d7e6	ok:I4
+49 1d7e7	ok:I5
+49 1d7e8	ok:I6
+49 1d7e9	ok:I7
+49 1d7ea	ok:I8
+49 1d7eb	ok:I9
+49 1d7ec	ok:I0
+49 1d7ed	ok:I1
+49 1d7ee	ok:I2
+49 1d7ef	ok:I3
+49 1d7f0	ok:I4
+49 1d7f1	ok:I5
+49 1d7f2	ok:I6
+49 1d7f3	ok:I7
+49 1d7f4	ok:I8
+49 1d7f5	ok:I9
+49 1d7f6	ok:I0
+49 1d7f7	ok:I1
+49 1d7f8	ok:I2
+49 1d7f9	ok:I3
+49 1d7fa	ok:I4
+49 1d7fb	ok:I5
+49 1d7fc	ok:I6
+49 1d7fd	ok:I7
+49 1d7fe	ok:I8
+49 1d7ff	ok:I9
+49 1f12b	ok:IC
+49 1f12c	ok:IR
+49 1f12d	ok:ICD
+49 1f12e	ok:IWZ
+49 1f130	ok:IA
+49 1f131	ok:IB
+49 1f132	ok:IC
+49 1f133	ok:ID
+49 1f134	ok:IE
+49 1f135	ok:IF
+49 1f136	ok:IG
+49 1f137	ok:IH
+49 1f138	ok:II
+49 1f139	ok:IJ
+49 1f13a	ok:IK
+49 1f13b	ok:IL
+49 1f13c	ok:IM
+49 1f13d	ok:IN
+49 1f13e	ok:IO
+49 1f13f	ok:IP
+49 1f140	ok:IQ
+49 1f141	ok:IR
+49 1f142	ok:IS
+49 1f143	ok:IT
+49 1f144	ok:IU
+49 1f145	ok:IV
+49 1f146	ok:IW
+49 1f147	ok:IX
+49 1f148	ok:IY
+49 1f149	ok:IZ
+49 1f14a	ok:IHV
+49 1f14b	ok:IMV
+49 1f14c	ok:ISD
+49 1f14d	ok:ISS
+49 1f14e	ok:IPPV
+49 1f14f	ok:IWC
+49 1f16a	ok:IMC
+49 1f16b	ok:IMD
+49 1f16c	ok:IMR
+49 1f190	ok:IDJ
+49 1fbf0	ok:I0
+49 1fbf1	ok:I1
+49 1fbf2	ok:I2
+49 1fbf3	ok:I3
+49 1fbf4	ok:I4
+49 1fbf5	ok:I5
+49 1fbf6	ok:I6
+49 1fbf7	ok:I7
+49 1fbf8	ok:I8
+49 1fbf9	ok:I9
+73 9	ok:S
+73 a	ok:S
+73 b	ok:S
+73 c	ok:S
+73 d	ok:S
+73 1c	ok:S
+73 1d	ok:S
+73 1e	ok:S
+73 1f	ok:S
+73 20	ok:S
+73 30	ok:S0
+73 31	ok:S1
+73 32	ok:S2
+73 33	ok:S3
+73 34	ok:S4
+73 35	ok:S5
+73 36	ok:S6
+73 37	ok:S7
+73 38	ok:S8
+73 39	ok:S9
+73 41	ok:SA
+73 42	ok:SB
+73 43	ok:SC
+73 44	ok:SD
+73 45	ok:SE
+73 46	ok:SF
+73 47	ok:SG
+73 48	ok:SH
+73 49	ok:SI
+73 4a	ok:SJ
+73 4b	ok:SK
+73 4c	ok:SL
+73 4d	ok:SM
+73 4e	ok:SN
+73 4f	ok:SO
+73 50	ok:SP
+73 51	ok:SQ
+73 52	ok:SR
+73 53	ok:SS
+73 54	ok:ST
+73 55	ok:SU
+73 56	ok:SV
+73 57	ok:SW
+73 58	ok:SX
+73 59	ok:SY
+73 5a	ok:SZ
+73 61	ok:SA
+73 62	ok:SB
+73 63	ok:SC
+73 64	ok:SD
+73 65	ok:SE
+73 66	ok:SF
+73 67	ok:SG
+73 68	ok:SH
+73 69	ok:SI
+73 6a	ok:SJ
+73 6b	ok:SK
+73 6c	ok:SL
+73 6d	ok:SM
+73 6e	ok:SN
+73 6f	ok:SO
+73 70	ok:SP
+73 71	ok:SQ
+73 72	ok:SR
+73 73	ok:SS
+73 74	ok:ST
+73 75	ok:SU
+73 76	ok:SV
+73 77	ok:SW
+73 78	ok:SX
+73 79	ok:SY
+73 7a	ok:SZ
+73 85	ok:S
+73 a0	ok:S
+73 aa	ok:SA
+73 b2	ok:S2
+73 b3	ok:S3
+73 b9	ok:S1
+73 ba	ok:SO
+73 c4	ok:SÄ
+73 d6	ok:SÖ
+73 dc	ok:SÜ
+73 e4	ok:SÄ
+73 f6	ok:SÖ
+73 fc	ok:SÜ
+73 131	ok:SI
+73 132	ok:SIJ
+73 133	ok:SIJ
+73 17f	ok:SS
+73 1c7	ok:SLJ
+73 1c8	ok:SLJ
+73 1c9	ok:SLJ
+73 1ca	ok:SNJ
+73 1cb	ok:SNJ
+73 1cc	ok:SNJ
+73 1f1	ok:SDZ
+73 1f2	ok:SDZ
+73 1f3	ok:SDZ
+73 2b0	ok:SH
+73 2b2	ok:SJ
+73 2b3	ok:SR
+73 2b7	ok:SW
+73 2b8	ok:SY
+73 2e1	ok:SL
+73 2e2	ok:SS
+73 2e3	ok:SX
+73 1680	ok:S
+73 1d2c	ok:SA
+73 1d2e	ok:SB
+73 1d30	ok:SD
+73 1d31	ok:SE
+73 1d33	ok:SG
+73 1d34	ok:SH
+73 1d35	ok:SI
+73 1d36	ok:SJ
+73 1d37	ok:SK
+73 1d38	ok:SL
+73 1d39	ok:SM
+73 1d3a	ok:SN
+73 1d3c	ok:SO
+73 1d3e	ok:SP
+73 1d3f	ok:SR
+73 1d40	ok:ST
+73 1d41	ok:SU
+73 1d42	ok:SW
+73 1d43	ok:SA
+73 1d47	ok:SB
+73 1d48	ok:SD
+73 1d49	ok:SE
+73 1d4d	ok:SG
+73 1d4f	ok:SK
+73 1d50	ok:SM
+73 1d52	ok:SO
+73 1d56	ok:SP
+73 1d57	ok:ST
+73 1d58	ok:SU
+73 1d5b	ok:SV
+73 1d62	ok:SI
+73 1d63	ok:SR
+73 1d64	ok:SU
+73 1d65	ok:SV
+73 1d9c	ok:SC
+73 1da0	ok:SF
+73 1dbb	ok:SZ
+73 2000	ok:S
+73 2001	ok:S
+73 2002	ok:S
+73 2003	ok:S
+73 2004	ok:S
+73 2005	ok:S
+73 2006	ok:S
+73 2007	ok:S
+73 2008	ok:S
+73 2009	ok:S
+73 200a	ok:S
+73 2028	ok:S
+73 2029	ok:S
+73 202f	ok:S
+73 205f	ok:S
+73 2070	ok:S0
+73 2071	ok:SI
+73 2074	ok:S4
+73 2075	ok:S5
+73 2076	ok:S6
+73 2077	ok:S7
+73 2078	ok:S8
+73 2079	ok:S9
+73 207f	ok:SN
+73 2080	ok:S0
+73 2081	ok:S1
+73 2082	ok:S2
+73 2083	ok:S3
+73 2084	ok:S4
+73 2085	ok:S5
+73 2086	ok:S6
+73 2087	ok:S7
+73 2088	ok:S8
+73 2089	ok:S9
+73 2090	ok:SA
+73 2091	ok:SE
+73 2092	ok:SO
+73 2093	ok:SX
+73 2095	ok:SH
+73 2096	ok:SK
+73 2097	ok:SL
+73 2098	ok:SM
+73 2099	ok:SN
+73 209a	ok:SP
+73 209b	ok:SS
+73 209c	ok:ST
+73 20a8	ok:SRS
+73 2102	ok:SC
+73 210a	ok:SG
+73 210b	ok:SH
+73 210c	ok:SH
+73 210d	ok:SH
+73 210e	ok:SH
+73 2110	ok:SI
+73 2111	ok:SI
+73 2112	ok:SL
+73 2113	ok:SL
+73 2115	ok:SN
+73 2116	ok:SNO
+73 2119	ok:SP
+73 211a	ok:SQ
+73 211b	ok:SR
+73 211c	ok:SR
+73 211d	ok:SR
+73 2120	ok:SSM
+73 2121	ok:STEL
+73 2122	ok:STM
+73 2124	ok:SZ
+73 2128	ok:SZ
+73 212a	ok:SK
+73 212c	ok:SB
+73 212d	ok:SC
+73 212f	ok:SE
+73 2130	ok:SE
+73 2131	ok:SF
+73 2133	ok:SM
+73 2134	ok:SO
+73 2139	ok:SI
+73 213b	ok:SFAX
+73 2145	ok:SD
+73 2146	ok:SD
+73 2147	ok:SE
+73 2148	ok:SI
+73 2149	ok:SJ
+73 2160	ok:SI
+73 2161	ok:SII
+73 2162	ok:SIII
+73 2163	ok:SIV
+73 2164	ok:SV
+73 2165	ok:SVI
+73 2166	ok:SVII
+73 2167	ok:SVIII
+73 2168	ok:SIX
+73 2169	ok:SX
+73 216a	ok:SXI
+73 216b	ok:SXII
+73 216c	ok:SL
+73 216d	ok:SC
+73 216e	ok:SD
+73 216f	ok:SM
+73 2170	ok:SI
+73 2171	ok:SII
+73 2172	ok:SIII
+73 2173	ok:SIV
+73 2174	ok:SV
+73 2175	ok:SVI
+73 2176	ok:SVII
+73 2177	ok:SVIII
+73 2178	ok:SIX
+73 2179	ok:SX
+73 217a	ok:SXI
+73 217b	ok:SXII
+73 217c	ok:SL
+73 217d	ok:SC
+73 217e	ok:SD
+73 217f	ok:SM
+73 2460	ok:S1
+73 2461	ok:S2
+73 2462	ok:S3
+73 2463	ok:S4
+73 2464	ok:S5
+73 2465	ok:S6
+73 2466	ok:S7
+73 2467	ok:S8
+73 2468	ok:S9
+73 2469	ok:S10
+73 246a	ok:S11
+73 246b	ok:S12
+73 246c	ok:S13
+73 246d	ok:S14
+73 246e	ok:S15
+73 246f	ok:S16
+73 2470	ok:S17
+73 2471	ok:S18
+73 2472	ok:S19
+73 2473	ok:S20
+73 24b6	ok:SA
+73 24b7	ok:SB
+73 24b8	ok:SC
+73 24b9	ok:SD
+73 24ba	ok:SE
+73 24bb	ok:SF
+73 24bc	ok:SG
+73 24bd	ok:SH
+73 24be	ok:SI
+73 24bf	ok:SJ
+73 24c0	ok:SK
+73 24c1	ok:SL
+73 24c2	ok:SM
+73 24c3	ok:SN
+73 24c4	ok:SO
+73 24c5	ok:SP
+73 24c6	ok:SQ
+73 24c7	ok:SR
+73 24c8	ok:SS
+73 24c9	ok:ST
+73 24ca	ok:SU
+73 24cb	ok:SV
+73 24cc	ok:SW
+73 24cd	ok:SX
+73 24ce	ok:SY
+73 24cf	ok:SZ
+73 24d0	ok:SA
+73 24d1	ok:SB
+73 24d2	ok:SC
+73 24d3	ok:SD
+73 24d4	ok:SE
+73 24d5	ok:SF
+73 24d6	ok:SG
+73 24d7	ok:SH
+73 24d8	ok:SI
+73 24d9	ok:SJ
+73 24da	ok:SK
+73 24db	ok:SL
+73 24dc	ok:SM
+73 24dd	ok:SN
+73 24de	ok:SO
+73 24df	ok:SP
+73 24e0	ok:SQ
+73 24e1	ok:SR
+73 24e2	ok:SS
+73 24e3	ok:ST
+73 24e4	ok:SU
+73 24e5	ok:SV
+73 24e6	ok:SW
+73 24e7	ok:SX
+73 24e8	ok:SY
+73 24e9	ok:SZ
+73 24ea	ok:S0
+73 2c7c	ok:SJ
+73 2c7d	ok:SV
+73 3000	ok:S
+73 3250	ok:SPTE
+73 3251	ok:S21
+73 3252	ok:S22
+73 3253	ok:S23
+73 3254	ok:S24
+73 3255	ok:S25
+73 3256	ok:S26
+73 3257	ok:S27
+73 3258	ok:S28
+73 3259	ok:S29
+73 325a	ok:S30
+73 325b	ok:S31
+73 325c	ok:S32
+73 325d	ok:S33
+73 325e	ok:S34
+73 325f	ok:S35
+73 32b1	ok:S36
+73 32b2	ok:S37
+73 32b3	ok:S38
+73 32b4	ok:S39
+73 32b5	ok:S40
+73 32b6	ok:S41
+73 32b7	ok:S42
+73 32b8	ok:S43
+73 32b9	ok:S44
+73 32ba	ok:S45
+73 32bb	ok:S46
+73 32bc	ok:S47
+73 32bd	ok:S48
+73 32be	ok:S49
+73 32bf	ok:S50
+73 32cc	ok:SHG
+73 32cd	ok:SERG
+73 32ce	ok:SEV
+73 32cf	ok:SLTD
+73 3371	ok:SHPA
+73 3372	ok:SDA
+73 3373	ok:SAU
+73 3374	ok:SBAR
+73 3375	ok:SOV
+73 3376	ok:SPC
+73 3377	ok:SDM
+73 3378	ok:SDM2
+73 3379	ok:SDM3
+73 337a	ok:SIU
+73 3380	ok:SPA
+73 3381	ok:SNA
+73 3383	ok:SMA
+73 3384	ok:SKA
+73 3385	ok:SKB
+73 3386	ok:SMB
+73 3387	ok:SGB
+73 3388	ok:SCAL
+73 3389	ok:SKCAL
+73 338a	ok:SPF
+73 338b	ok:SNF
+73 338e	ok:SMG
+73 338f	ok:SKG
+73 3390	ok:SHZ
+73 3391	ok:SKHZ
+73 3392	ok:SMHZ
+73 3393	ok:SGHZ
+73 3394	ok:STHZ
+73 3396	ok:SML
+73 3397	ok:SDL
+73 3398	ok:SKL
+73 3399	ok:SFM
+73 339a	ok:SNM
+73 339c	ok:SMM
+73 339d	ok:SCM
+73 339e	ok:SKM
+73 339f	ok:SMM2
+73 33a0	ok:SCM2
+73 33a1	ok:SM2
+73 33a2	ok:SKM2
+73 33a3	ok:SMM3
+73 33a4	ok:SCM3
+73 33a5	ok:SM3
+73 33a6	ok:SKM3
+73 33a9	ok:SPA
+73 33aa	ok:SKPA
+73 33ab	ok:SMPA
+73 33ac	ok:SGPA
+73 33ad	ok:SRAD
+73 33b0	ok:SPS
+73 33b1	ok:SNS
+73 33b3	ok:SMS
+73 33b4	ok:SPV
+73 33b5	ok:SNV
+73 33b7	ok:SMV
+73 33b8	ok:SKV
+73 33b9	ok:SMV
+73 33ba	ok:SPW
+73 33bb	ok:SNW
+73 33bd	ok:SMW
+73 33be	ok:SKW
+73 33bf	ok:SMW
+73 33c3	ok:SBQ
+73 33c4	ok:SCC
+73 33c5	ok:SCD
+73 33c8	ok:SDB
+73 33c9	ok:SGY
+73 33ca	ok:SHA
+73 33cb	ok:SHP
+73 33cc	ok:SIN
+73 33cd	ok:SKK
+73 33ce	ok:SKM
+73 33cf	ok:SKT
+73 33d0	ok:SLM
+73 33d1	ok:SLN
+73 33d2	ok:SLOG
+73 33d3	ok:SLX
+73 33d4	ok:SMB
+73 33d5	ok:SMIL
+73 33d6	ok:SMOL
+73 33d7	ok:SPH
+73 33d9	ok:SPPM
+73 33da	ok:SPR
+73 33db	ok:SSR
+73 33dc	ok:SSV
+73 33dd	ok:SWB
+73 33ff	ok:SGAL
+73 a7f2	ok:SC
+73 a7f3	ok:SF
+73 a7f4	ok:SQ
+73 fb00	ok:SFF
+73 fb01	ok:SFI
+73 fb02	ok:SFL
+73 fb03	ok:SFFI
+73 fb04	ok:SFFL
+73 fb05	ok:SST
+73 fb06	ok:SST
+73 ff10	ok:S0
+73 ff11	ok:S1
+73 ff12	ok:S2
+73 ff13	ok:S3
+73 ff14	ok:S4
+73 ff15	ok:S5
+73 ff16	ok:S6
+73 ff17	ok:S7
+73 ff18	ok:S8
+73 ff19	ok:S9
+73 ff21	ok:SA
+73 ff22	ok:SB
+73 ff23	ok:SC
+73 ff24	ok:SD
+73 ff25	ok:SE
+73 ff26	ok:SF
+73 ff27	ok:SG
+73 ff28	ok:SH
+73 ff29	ok:SI
+73 ff2a	ok:SJ
+73 ff2b	ok:SK
+73 ff2c	ok:SL
+73 ff2d	ok:SM
+73 ff2e	ok:SN
+73 ff2f	ok:SO
+73 ff30	ok:SP
+73 ff31	ok:SQ
+73 ff32	ok:SR
+73 ff33	ok:SS
+73 ff34	ok:ST
+73 ff35	ok:SU
+73 ff36	ok:SV
+73 ff37	ok:SW
+73 ff38	ok:SX
+73 ff39	ok:SY
+73 ff3a	ok:SZ
+73 ff41	ok:SA
+73 ff42	ok:SB
+73 ff43	ok:SC
+73 ff44	ok:SD
+73 ff45	ok:SE
+73 ff46	ok:SF
+73 ff47	ok:SG
+73 ff48	ok:SH
+73 ff49	ok:SI
+73 ff4a	ok:SJ
+73 ff4b	ok:SK
+73 ff4c	ok:SL
+73 ff4d	ok:SM
+73 ff4e	ok:SN
+73 ff4f	ok:SO
+73 ff50	ok:SP
+73 ff51	ok:SQ
+73 ff52	ok:SR
+73 ff53	ok:SS
+73 ff54	ok:ST
+73 ff55	ok:SU
+73 ff56	ok:SV
+73 ff57	ok:SW
+73 ff58	ok:SX
+73 ff59	ok:SY
+73 ff5a	ok:SZ
+73 107a5	ok:SQ
+73 1ccd6	ok:SA
+73 1ccd7	ok:SB
+73 1ccd8	ok:SC
+73 1ccd9	ok:SD
+73 1ccda	ok:SE
+73 1ccdb	ok:SF
+73 1ccdc	ok:SG
+73 1ccdd	ok:SH
+73 1ccde	ok:SI
+73 1ccdf	ok:SJ
+73 1cce0	ok:SK
+73 1cce1	ok:SL
+73 1cce2	ok:SM
+73 1cce3	ok:SN
+73 1cce4	ok:SO
+73 1cce5	ok:SP
+73 1cce6	ok:SQ
+73 1cce7	ok:SR
+73 1cce8	ok:SS
+73 1cce9	ok:ST
+73 1ccea	ok:SU
+73 1cceb	ok:SV
+73 1ccec	ok:SW
+73 1cced	ok:SX
+73 1ccee	ok:SY
+73 1ccef	ok:SZ
+73 1ccf0	ok:S0
+73 1ccf1	ok:S1
+73 1ccf2	ok:S2
+73 1ccf3	ok:S3
+73 1ccf4	ok:S4
+73 1ccf5	ok:S5
+73 1ccf6	ok:S6
+73 1ccf7	ok:S7
+73 1ccf8	ok:S8
+73 1ccf9	ok:S9
+73 1d400	ok:SA
+73 1d401	ok:SB
+73 1d402	ok:SC
+73 1d403	ok:SD
+73 1d404	ok:SE
+73 1d405	ok:SF
+73 1d406	ok:SG
+73 1d407	ok:SH
+73 1d408	ok:SI
+73 1d409	ok:SJ
+73 1d40a	ok:SK
+73 1d40b	ok:SL
+73 1d40c	ok:SM
+73 1d40d	ok:SN
+73 1d40e	ok:SO
+73 1d40f	ok:SP
+73 1d410	ok:SQ
+73 1d411	ok:SR
+73 1d412	ok:SS
+73 1d413	ok:ST
+73 1d414	ok:SU
+73 1d415	ok:SV
+73 1d416	ok:SW
+73 1d417	ok:SX
+73 1d418	ok:SY
+73 1d419	ok:SZ
+73 1d41a	ok:SA
+73 1d41b	ok:SB
+73 1d41c	ok:SC
+73 1d41d	ok:SD
+73 1d41e	ok:SE
+73 1d41f	ok:SF
+73 1d420	ok:SG
+73 1d421	ok:SH
+73 1d422	ok:SI
+73 1d423	ok:SJ
+73 1d424	ok:SK
+73 1d425	ok:SL
+73 1d426	ok:SM
+73 1d427	ok:SN
+73 1d428	ok:SO
+73 1d429	ok:SP
+73 1d42a	ok:SQ
+73 1d42b	ok:SR
+73 1d42c	ok:SS
+73 1d42d	ok:ST
+73 1d42e	ok:SU
+73 1d42f	ok:SV
+73 1d430	ok:SW
+73 1d431	ok:SX
+73 1d432	ok:SY
+73 1d433	ok:SZ
+73 1d434	ok:SA
+73 1d435	ok:SB
+73 1d436	ok:SC
+73 1d437	ok:SD
+73 1d438	ok:SE
+73 1d439	ok:SF
+73 1d43a	ok:SG
+73 1d43b	ok:SH
+73 1d43c	ok:SI
+73 1d43d	ok:SJ
+73 1d43e	ok:SK
+73 1d43f	ok:SL
+73 1d440	ok:SM
+73 1d441	ok:SN
+73 1d442	ok:SO
+73 1d443	ok:SP
+73 1d444	ok:SQ
+73 1d445	ok:SR
+73 1d446	ok:SS
+73 1d447	ok:ST
+73 1d448	ok:SU
+73 1d449	ok:SV
+73 1d44a	ok:SW
+73 1d44b	ok:SX
+73 1d44c	ok:SY
+73 1d44d	ok:SZ
+73 1d44e	ok:SA
+73 1d44f	ok:SB
+73 1d450	ok:SC
+73 1d451	ok:SD
+73 1d452	ok:SE
+73 1d453	ok:SF
+73 1d454	ok:SG
+73 1d456	ok:SI
+73 1d457	ok:SJ
+73 1d458	ok:SK
+73 1d459	ok:SL
+73 1d45a	ok:SM
+73 1d45b	ok:SN
+73 1d45c	ok:SO
+73 1d45d	ok:SP
+73 1d45e	ok:SQ
+73 1d45f	ok:SR
+73 1d460	ok:SS
+73 1d461	ok:ST
+73 1d462	ok:SU
+73 1d463	ok:SV
+73 1d464	ok:SW
+73 1d465	ok:SX
+73 1d466	ok:SY
+73 1d467	ok:SZ
+73 1d468	ok:SA
+73 1d469	ok:SB
+73 1d46a	ok:SC
+73 1d46b	ok:SD
+73 1d46c	ok:SE
+73 1d46d	ok:SF
+73 1d46e	ok:SG
+73 1d46f	ok:SH
+73 1d470	ok:SI
+73 1d471	ok:SJ
+73 1d472	ok:SK
+73 1d473	ok:SL
+73 1d474	ok:SM
+73 1d475	ok:SN
+73 1d476	ok:SO
+73 1d477	ok:SP
+73 1d478	ok:SQ
+73 1d479	ok:SR
+73 1d47a	ok:SS
+73 1d47b	ok:ST
+73 1d47c	ok:SU
+73 1d47d	ok:SV
+73 1d47e	ok:SW
+73 1d47f	ok:SX
+73 1d480	ok:SY
+73 1d481	ok:SZ
+73 1d482	ok:SA
+73 1d483	ok:SB
+73 1d484	ok:SC
+73 1d485	ok:SD
+73 1d486	ok:SE
+73 1d487	ok:SF
+73 1d488	ok:SG
+73 1d489	ok:SH
+73 1d48a	ok:SI
+73 1d48b	ok:SJ
+73 1d48c	ok:SK
+73 1d48d	ok:SL
+73 1d48e	ok:SM
+73 1d48f	ok:SN
+73 1d490	ok:SO
+73 1d491	ok:SP
+73 1d492	ok:SQ
+73 1d493	ok:SR
+73 1d494	ok:SS
+73 1d495	ok:ST
+73 1d496	ok:SU
+73 1d497	ok:SV
+73 1d498	ok:SW
+73 1d499	ok:SX
+73 1d49a	ok:SY
+73 1d49b	ok:SZ
+73 1d49c	ok:SA
+73 1d49e	ok:SC
+73 1d49f	ok:SD
+73 1d4a2	ok:SG
+73 1d4a5	ok:SJ
+73 1d4a6	ok:SK
+73 1d4a9	ok:SN
+73 1d4aa	ok:SO
+73 1d4ab	ok:SP
+73 1d4ac	ok:SQ
+73 1d4ae	ok:SS
+73 1d4af	ok:ST
+73 1d4b0	ok:SU
+73 1d4b1	ok:SV
+73 1d4b2	ok:SW
+73 1d4b3	ok:SX
+73 1d4b4	ok:SY
+73 1d4b5	ok:SZ
+73 1d4b6	ok:SA
+73 1d4b7	ok:SB
+73 1d4b8	ok:SC
+73 1d4b9	ok:SD
+73 1d4bb	ok:SF
+73 1d4bd	ok:SH
+73 1d4be	ok:SI
+73 1d4bf	ok:SJ
+73 1d4c0	ok:SK
+73 1d4c1	ok:SL
+73 1d4c2	ok:SM
+73 1d4c3	ok:SN
+73 1d4c5	ok:SP
+73 1d4c6	ok:SQ
+73 1d4c7	ok:SR
+73 1d4c8	ok:SS
+73 1d4c9	ok:ST
+73 1d4ca	ok:SU
+73 1d4cb	ok:SV
+73 1d4cc	ok:SW
+73 1d4cd	ok:SX
+73 1d4ce	ok:SY
+73 1d4cf	ok:SZ
+73 1d4d0	ok:SA
+73 1d4d1	ok:SB
+73 1d4d2	ok:SC
+73 1d4d3	ok:SD
+73 1d4d4	ok:SE
+73 1d4d5	ok:SF
+73 1d4d6	ok:SG
+73 1d4d7	ok:SH
+73 1d4d8	ok:SI
+73 1d4d9	ok:SJ
+73 1d4da	ok:SK
+73 1d4db	ok:SL
+73 1d4dc	ok:SM
+73 1d4dd	ok:SN
+73 1d4de	ok:SO
+73 1d4df	ok:SP
+73 1d4e0	ok:SQ
+73 1d4e1	ok:SR
+73 1d4e2	ok:SS
+73 1d4e3	ok:ST
+73 1d4e4	ok:SU
+73 1d4e5	ok:SV
+73 1d4e6	ok:SW
+73 1d4e7	ok:SX
+73 1d4e8	ok:SY
+73 1d4e9	ok:SZ
+73 1d4ea	ok:SA
+73 1d4eb	ok:SB
+73 1d4ec	ok:SC
+73 1d4ed	ok:SD
+73 1d4ee	ok:SE
+73 1d4ef	ok:SF
+73 1d4f0	ok:SG
+73 1d4f1	ok:SH
+73 1d4f2	ok:SI
+73 1d4f3	ok:SJ
+73 1d4f4	ok:SK
+73 1d4f5	ok:SL
+73 1d4f6	ok:SM
+73 1d4f7	ok:SN
+73 1d4f8	ok:SO
+73 1d4f9	ok:SP
+73 1d4fa	ok:SQ
+73 1d4fb	ok:SR
+73 1d4fc	ok:SS
+73 1d4fd	ok:ST
+73 1d4fe	ok:SU
+73 1d4ff	ok:SV
+73 1d500	ok:SW
+73 1d501	ok:SX
+73 1d502	ok:SY
+73 1d503	ok:SZ
+73 1d504	ok:SA
+73 1d505	ok:SB
+73 1d507	ok:SD
+73 1d508	ok:SE
+73 1d509	ok:SF
+73 1d50a	ok:SG
+73 1d50d	ok:SJ
+73 1d50e	ok:SK
+73 1d50f	ok:SL
+73 1d510	ok:SM
+73 1d511	ok:SN
+73 1d512	ok:SO
+73 1d513	ok:SP
+73 1d514	ok:SQ
+73 1d516	ok:SS
+73 1d517	ok:ST
+73 1d518	ok:SU
+73 1d519	ok:SV
+73 1d51a	ok:SW
+73 1d51b	ok:SX
+73 1d51c	ok:SY
+73 1d51e	ok:SA
+73 1d51f	ok:SB
+73 1d520	ok:SC
+73 1d521	ok:SD
+73 1d522	ok:SE
+73 1d523	ok:SF
+73 1d524	ok:SG
+73 1d525	ok:SH
+73 1d526	ok:SI
+73 1d527	ok:SJ
+73 1d528	ok:SK
+73 1d529	ok:SL
+73 1d52a	ok:SM
+73 1d52b	ok:SN
+73 1d52c	ok:SO
+73 1d52d	ok:SP
+73 1d52e	ok:SQ
+73 1d52f	ok:SR
+73 1d530	ok:SS
+73 1d531	ok:ST
+73 1d532	ok:SU
+73 1d533	ok:SV
+73 1d534	ok:SW
+73 1d535	ok:SX
+73 1d536	ok:SY
+73 1d537	ok:SZ
+73 1d538	ok:SA
+73 1d539	ok:SB
+73 1d53b	ok:SD
+73 1d53c	ok:SE
+73 1d53d	ok:SF
+73 1d53e	ok:SG
+73 1d540	ok:SI
+73 1d541	ok:SJ
+73 1d542	ok:SK
+73 1d543	ok:SL
+73 1d544	ok:SM
+73 1d546	ok:SO
+73 1d54a	ok:SS
+73 1d54b	ok:ST
+73 1d54c	ok:SU
+73 1d54d	ok:SV
+73 1d54e	ok:SW
+73 1d54f	ok:SX
+73 1d550	ok:SY
+73 1d552	ok:SA
+73 1d553	ok:SB
+73 1d554	ok:SC
+73 1d555	ok:SD
+73 1d556	ok:SE
+73 1d557	ok:SF
+73 1d558	ok:SG
+73 1d559	ok:SH
+73 1d55a	ok:SI
+73 1d55b	ok:SJ
+73 1d55c	ok:SK
+73 1d55d	ok:SL
+73 1d55e	ok:SM
+73 1d55f	ok:SN
+73 1d560	ok:SO
+73 1d561	ok:SP
+73 1d562	ok:SQ
+73 1d563	ok:SR
+73 1d564	ok:SS
+73 1d565	ok:ST
+73 1d566	ok:SU
+73 1d567	ok:SV
+73 1d568	ok:SW
+73 1d569	ok:SX
+73 1d56a	ok:SY
+73 1d56b	ok:SZ
+73 1d56c	ok:SA
+73 1d56d	ok:SB
+73 1d56e	ok:SC
+73 1d56f	ok:SD
+73 1d570	ok:SE
+73 1d571	ok:SF
+73 1d572	ok:SG
+73 1d573	ok:SH
+73 1d574	ok:SI
+73 1d575	ok:SJ
+73 1d576	ok:SK
+73 1d577	ok:SL
+73 1d578	ok:SM
+73 1d579	ok:SN
+73 1d57a	ok:SO
+73 1d57b	ok:SP
+73 1d57c	ok:SQ
+73 1d57d	ok:SR
+73 1d57e	ok:SS
+73 1d57f	ok:ST
+73 1d580	ok:SU
+73 1d581	ok:SV
+73 1d582	ok:SW
+73 1d583	ok:SX
+73 1d584	ok:SY
+73 1d585	ok:SZ
+73 1d586	ok:SA
+73 1d587	ok:SB
+73 1d588	ok:SC
+73 1d589	ok:SD
+73 1d58a	ok:SE
+73 1d58b	ok:SF
+73 1d58c	ok:SG
+73 1d58d	ok:SH
+73 1d58e	ok:SI
+73 1d58f	ok:SJ
+73 1d590	ok:SK
+73 1d591	ok:SL
+73 1d592	ok:SM
+73 1d593	ok:SN
+73 1d594	ok:SO
+73 1d595	ok:SP
+73 1d596	ok:SQ
+73 1d597	ok:SR
+73 1d598	ok:SS
+73 1d599	ok:ST
+73 1d59a	ok:SU
+73 1d59b	ok:SV
+73 1d59c	ok:SW
+73 1d59d	ok:SX
+73 1d59e	ok:SY
+73 1d59f	ok:SZ
+73 1d5a0	ok:SA
+73 1d5a1	ok:SB
+73 1d5a2	ok:SC
+73 1d5a3	ok:SD
+73 1d5a4	ok:SE
+73 1d5a5	ok:SF
+73 1d5a6	ok:SG
+73 1d5a7	ok:SH
+73 1d5a8	ok:SI
+73 1d5a9	ok:SJ
+73 1d5aa	ok:SK
+73 1d5ab	ok:SL
+73 1d5ac	ok:SM
+73 1d5ad	ok:SN
+73 1d5ae	ok:SO
+73 1d5af	ok:SP
+73 1d5b0	ok:SQ
+73 1d5b1	ok:SR
+73 1d5b2	ok:SS
+73 1d5b3	ok:ST
+73 1d5b4	ok:SU
+73 1d5b5	ok:SV
+73 1d5b6	ok:SW
+73 1d5b7	ok:SX
+73 1d5b8	ok:SY
+73 1d5b9	ok:SZ
+73 1d5ba	ok:SA
+73 1d5bb	ok:SB
+73 1d5bc	ok:SC
+73 1d5bd	ok:SD
+73 1d5be	ok:SE
+73 1d5bf	ok:SF
+73 1d5c0	ok:SG
+73 1d5c1	ok:SH
+73 1d5c2	ok:SI
+73 1d5c3	ok:SJ
+73 1d5c4	ok:SK
+73 1d5c5	ok:SL
+73 1d5c6	ok:SM
+73 1d5c7	ok:SN
+73 1d5c8	ok:SO
+73 1d5c9	ok:SP
+73 1d5ca	ok:SQ
+73 1d5cb	ok:SR
+73 1d5cc	ok:SS
+73 1d5cd	ok:ST
+73 1d5ce	ok:SU
+73 1d5cf	ok:SV
+73 1d5d0	ok:SW
+73 1d5d1	ok:SX
+73 1d5d2	ok:SY
+73 1d5d3	ok:SZ
+73 1d5d4	ok:SA
+73 1d5d5	ok:SB
+73 1d5d6	ok:SC
+73 1d5d7	ok:SD
+73 1d5d8	ok:SE
+73 1d5d9	ok:SF
+73 1d5da	ok:SG
+73 1d5db	ok:SH
+73 1d5dc	ok:SI
+73 1d5dd	ok:SJ
+73 1d5de	ok:SK
+73 1d5df	ok:SL
+73 1d5e0	ok:SM
+73 1d5e1	ok:SN
+73 1d5e2	ok:SO
+73 1d5e3	ok:SP
+73 1d5e4	ok:SQ
+73 1d5e5	ok:SR
+73 1d5e6	ok:SS
+73 1d5e7	ok:ST
+73 1d5e8	ok:SU
+73 1d5e9	ok:SV
+73 1d5ea	ok:SW
+73 1d5eb	ok:SX
+73 1d5ec	ok:SY
+73 1d5ed	ok:SZ
+73 1d5ee	ok:SA
+73 1d5ef	ok:SB
+73 1d5f0	ok:SC
+73 1d5f1	ok:SD
+73 1d5f2	ok:SE
+73 1d5f3	ok:SF
+73 1d5f4	ok:SG
+73 1d5f5	ok:SH
+73 1d5f6	ok:SI
+73 1d5f7	ok:SJ
+73 1d5f8	ok:SK
+73 1d5f9	ok:SL
+73 1d5fa	ok:SM
+73 1d5fb	ok:SN
+73 1d5fc	ok:SO
+73 1d5fd	ok:SP
+73 1d5fe	ok:SQ
+73 1d5ff	ok:SR
+73 1d600	ok:SS
+73 1d601	ok:ST
+73 1d602	ok:SU
+73 1d603	ok:SV
+73 1d604	ok:SW
+73 1d605	ok:SX
+73 1d606	ok:SY
+73 1d607	ok:SZ
+73 1d608	ok:SA
+73 1d609	ok:SB
+73 1d60a	ok:SC
+73 1d60b	ok:SD
+73 1d60c	ok:SE
+73 1d60d	ok:SF
+73 1d60e	ok:SG
+73 1d60f	ok:SH
+73 1d610	ok:SI
+73 1d611	ok:SJ
+73 1d612	ok:SK
+73 1d613	ok:SL
+73 1d614	ok:SM
+73 1d615	ok:SN
+73 1d616	ok:SO
+73 1d617	ok:SP
+73 1d618	ok:SQ
+73 1d619	ok:SR
+73 1d61a	ok:SS
+73 1d61b	ok:ST
+73 1d61c	ok:SU
+73 1d61d	ok:SV
+73 1d61e	ok:SW
+73 1d61f	ok:SX
+73 1d620	ok:SY
+73 1d621	ok:SZ
+73 1d622	ok:SA
+73 1d623	ok:SB
+73 1d624	ok:SC
+73 1d625	ok:SD
+73 1d626	ok:SE
+73 1d627	ok:SF
+73 1d628	ok:SG
+73 1d629	ok:SH
+73 1d62a	ok:SI
+73 1d62b	ok:SJ
+73 1d62c	ok:SK
+73 1d62d	ok:SL
+73 1d62e	ok:SM
+73 1d62f	ok:SN
+73 1d630	ok:SO
+73 1d631	ok:SP
+73 1d632	ok:SQ
+73 1d633	ok:SR
+73 1d634	ok:SS
+73 1d635	ok:ST
+73 1d636	ok:SU
+73 1d637	ok:SV
+73 1d638	ok:SW
+73 1d639	ok:SX
+73 1d63a	ok:SY
+73 1d63b	ok:SZ
+73 1d63c	ok:SA
+73 1d63d	ok:SB
+73 1d63e	ok:SC
+73 1d63f	ok:SD
+73 1d640	ok:SE
+73 1d641	ok:SF
+73 1d642	ok:SG
+73 1d643	ok:SH
+73 1d644	ok:SI
+73 1d645	ok:SJ
+73 1d646	ok:SK
+73 1d647	ok:SL
+73 1d648	ok:SM
+73 1d649	ok:SN
+73 1d64a	ok:SO
+73 1d64b	ok:SP
+73 1d64c	ok:SQ
+73 1d64d	ok:SR
+73 1d64e	ok:SS
+73 1d64f	ok:ST
+73 1d650	ok:SU
+73 1d651	ok:SV
+73 1d652	ok:SW
+73 1d653	ok:SX
+73 1d654	ok:SY
+73 1d655	ok:SZ
+73 1d656	ok:SA
+73 1d657	ok:SB
+73 1d658	ok:SC
+73 1d659	ok:SD
+73 1d65a	ok:SE
+73 1d65b	ok:SF
+73 1d65c	ok:SG
+73 1d65d	ok:SH
+73 1d65e	ok:SI
+73 1d65f	ok:SJ
+73 1d660	ok:SK
+73 1d661	ok:SL
+73 1d662	ok:SM
+73 1d663	ok:SN
+73 1d664	ok:SO
+73 1d665	ok:SP
+73 1d666	ok:SQ
+73 1d667	ok:SR
+73 1d668	ok:SS
+73 1d669	ok:ST
+73 1d66a	ok:SU
+73 1d66b	ok:SV
+73 1d66c	ok:SW
+73 1d66d	ok:SX
+73 1d66e	ok:SY
+73 1d66f	ok:SZ
+73 1d670	ok:SA
+73 1d671	ok:SB
+73 1d672	ok:SC
+73 1d673	ok:SD
+73 1d674	ok:SE
+73 1d675	ok:SF
+73 1d676	ok:SG
+73 1d677	ok:SH
+73 1d678	ok:SI
+73 1d679	ok:SJ
+73 1d67a	ok:SK
+73 1d67b	ok:SL
+73 1d67c	ok:SM
+73 1d67d	ok:SN
+73 1d67e	ok:SO
+73 1d67f	ok:SP
+73 1d680	ok:SQ
+73 1d681	ok:SR
+73 1d682	ok:SS
+73 1d683	ok:ST
+73 1d684	ok:SU
+73 1d685	ok:SV
+73 1d686	ok:SW
+73 1d687	ok:SX
+73 1d688	ok:SY
+73 1d689	ok:SZ
+73 1d68a	ok:SA
+73 1d68b	ok:SB
+73 1d68c	ok:SC
+73 1d68d	ok:SD
+73 1d68e	ok:SE
+73 1d68f	ok:SF
+73 1d690	ok:SG
+73 1d691	ok:SH
+73 1d692	ok:SI
+73 1d693	ok:SJ
+73 1d694	ok:SK
+73 1d695	ok:SL
+73 1d696	ok:SM
+73 1d697	ok:SN
+73 1d698	ok:SO
+73 1d699	ok:SP
+73 1d69a	ok:SQ
+73 1d69b	ok:SR
+73 1d69c	ok:SS
+73 1d69d	ok:ST
+73 1d69e	ok:SU
+73 1d69f	ok:SV
+73 1d6a0	ok:SW
+73 1d6a1	ok:SX
+73 1d6a2	ok:SY
+73 1d6a3	ok:SZ
+73 1d6a4	ok:SI
+73 1d7ce	ok:S0
+73 1d7cf	ok:S1
+73 1d7d0	ok:S2
+73 1d7d1	ok:S3
+73 1d7d2	ok:S4
+73 1d7d3	ok:S5
+73 1d7d4	ok:S6
+73 1d7d5	ok:S7
+73 1d7d6	ok:S8
+73 1d7d7	ok:S9
+73 1d7d8	ok:S0
+73 1d7d9	ok:S1
+73 1d7da	ok:S2
+73 1d7db	ok:S3
+73 1d7dc	ok:S4
+73 1d7dd	ok:S5
+73 1d7de	ok:S6
+73 1d7df	ok:S7
+73 1d7e0	ok:S8
+73 1d7e1	ok:S9
+73 1d7e2	ok:S0
+73 1d7e3	ok:S1
+73 1d7e4	ok:S2
+73 1d7e5	ok:S3
+73 1d7e6	ok:S4
+73 1d7e7	ok:S5
+73 1d7e8	ok:S6
+73 1d7e9	ok:S7
+73 1d7ea	ok:S8
+73 1d7eb	ok:S9
+73 1d7ec	ok:S0
+73 1d7ed	ok:S1
+73 1d7ee	ok:S2
+73 1d7ef	ok:S3
+73 1d7f0	ok:S4
+73 1d7f1	ok:S5
+73 1d7f2	ok:S6
+73 1d7f3	ok:S7
+73 1d7f4	ok:S8
+73 1d7f5	ok:S9
+73 1d7f6	ok:S0
+73 1d7f7	ok:S1
+73 1d7f8	ok:S2
+73 1d7f9	ok:S3
+73 1d7fa	ok:S4
+73 1d7fb	ok:S5
+73 1d7fc	ok:S6
+73 1d7fd	ok:S7
+73 1d7fe	ok:S8
+73 1d7ff	ok:S9
+73 1f12b	ok:SC
+73 1f12c	ok:SR
+73 1f12d	ok:SCD
+73 1f12e	ok:SWZ
+73 1f130	ok:SA
+73 1f131	ok:SB
+73 1f132	ok:SC
+73 1f133	ok:SD
+73 1f134	ok:SE
+73 1f135	ok:SF
+73 1f136	ok:SG
+73 1f137	ok:SH
+73 1f138	ok:SI
+73 1f139	ok:SJ
+73 1f13a	ok:SK
+73 1f13b	ok:SL
+73 1f13c	ok:SM
+73 1f13d	ok:SN
+73 1f13e	ok:SO
+73 1f13f	ok:SP
+73 1f140	ok:SQ
+73 1f141	ok:SR
+73 1f142	ok:SS
+73 1f143	ok:ST
+73 1f144	ok:SU
+73 1f145	ok:SV
+73 1f146	ok:SW
+73 1f147	ok:SX
+73 1f148	ok:SY
+73 1f149	ok:SZ
+73 1f14a	ok:SHV
+73 1f14b	ok:SMV
+73 1f14c	ok:SSD
+73 1f14d	ok:SSS
+73 1f14e	ok:SPPV
+73 1f14f	ok:SWC
+73 1f16a	ok:SMC
+73 1f16b	ok:SMD
+73 1f16c	ok:SMR
+73 1f190	ok:SDJ
+73 1fbf0	ok:S0
+73 1fbf1	ok:S1
+73 1fbf2	ok:S2
+73 1fbf3	ok:S3
+73 1fbf4	ok:S4
+73 1fbf5	ok:S5
+73 1fbf6	ok:S6
+73 1fbf7	ok:S7
+73 1fbf8	ok:S8
+73 1fbf9	ok:S9
+66 9	ok:F
+66 a	ok:F
+66 b	ok:F
+66 c	ok:F
+66 d	ok:F
+66 1c	ok:F
+66 1d	ok:F
+66 1e	ok:F
+66 1f	ok:F
+66 20	ok:F
+66 30	ok:F0
+66 31	ok:F1
+66 32	ok:F2
+66 33	ok:F3
+66 34	ok:F4
+66 35	ok:F5
+66 36	ok:F6
+66 37	ok:F7
+66 38	ok:F8
+66 39	ok:F9
+66 41	ok:FA
+66 42	ok:FB
+66 43	ok:FC
+66 44	ok:FD
+66 45	ok:FE
+66 46	ok:FF
+66 47	ok:FG
+66 48	ok:FH
+66 49	ok:FI
+66 4a	ok:FJ
+66 4b	ok:FK
+66 4c	ok:FL
+66 4d	ok:FM
+66 4e	ok:FN
+66 4f	ok:FO
+66 50	ok:FP
+66 51	ok:FQ
+66 52	ok:FR
+66 53	ok:FS
+66 54	ok:FT
+66 55	ok:FU
+66 56	ok:FV
+66 57	ok:FW
+66 58	ok:FX
+66 59	ok:FY
+66 5a	ok:FZ
+66 61	ok:FA
+66 62	ok:FB
+66 63	ok:FC
+66 64	ok:FD
+66 65	ok:FE
+66 66	ok:FF
+66 67	ok:FG
+66 68	ok:FH
+66 69	ok:FI
+66 6a	ok:FJ
+66 6b	ok:FK
+66 6c	ok:FL
+66 6d	ok:FM
+66 6e	ok:FN
+66 6f	ok:FO
+66 70	ok:FP
+66 71	ok:FQ
+66 72	ok:FR
+66 73	ok:FS
+66 74	ok:FT
+66 75	ok:FU
+66 76	ok:FV
+66 77	ok:FW
+66 78	ok:FX
+66 79	ok:FY
+66 7a	ok:FZ
+66 85	ok:F
+66 a0	ok:F
+66 aa	ok:FA
+66 b2	ok:F2
+66 b3	ok:F3
+66 b9	ok:F1
+66 ba	ok:FO
+66 c4	ok:FÄ
+66 d6	ok:FÖ
+66 dc	ok:FÜ
+66 e4	ok:FÄ
+66 f6	ok:FÖ
+66 fc	ok:FÜ
+66 131	ok:FI
+66 132	ok:FIJ
+66 133	ok:FIJ
+66 17f	ok:FS
+66 1c7	ok:FLJ
+66 1c8	ok:FLJ
+66 1c9	ok:FLJ
+66 1ca	ok:FNJ
+66 1cb	ok:FNJ
+66 1cc	ok:FNJ
+66 1f1	ok:FDZ
+66 1f2	ok:FDZ
+66 1f3	ok:FDZ
+66 2b0	ok:FH
+66 2b2	ok:FJ
+66 2b3	ok:FR
+66 2b7	ok:FW
+66 2b8	ok:FY
+66 2e1	ok:FL
+66 2e2	ok:FS
+66 2e3	ok:FX
+66 1680	ok:F
+66 1d2c	ok:FA
+66 1d2e	ok:FB
+66 1d30	ok:FD
+66 1d31	ok:FE
+66 1d33	ok:FG
+66 1d34	ok:FH
+66 1d35	ok:FI
+66 1d36	ok:FJ
+66 1d37	ok:FK
+66 1d38	ok:FL
+66 1d39	ok:FM
+66 1d3a	ok:FN
+66 1d3c	ok:FO
+66 1d3e	ok:FP
+66 1d3f	ok:FR
+66 1d40	ok:FT
+66 1d41	ok:FU
+66 1d42	ok:FW
+66 1d43	ok:FA
+66 1d47	ok:FB
+66 1d48	ok:FD
+66 1d49	ok:FE
+66 1d4d	ok:FG
+66 1d4f	ok:FK
+66 1d50	ok:FM
+66 1d52	ok:FO
+66 1d56	ok:FP
+66 1d57	ok:FT
+66 1d58	ok:FU
+66 1d5b	ok:FV
+66 1d62	ok:FI
+66 1d63	ok:FR
+66 1d64	ok:FU
+66 1d65	ok:FV
+66 1d9c	ok:FC
+66 1da0	ok:FF
+66 1dbb	ok:FZ
+66 2000	ok:F
+66 2001	ok:F
+66 2002	ok:F
+66 2003	ok:F
+66 2004	ok:F
+66 2005	ok:F
+66 2006	ok:F
+66 2007	ok:F
+66 2008	ok:F
+66 2009	ok:F
+66 200a	ok:F
+66 2028	ok:F
+66 2029	ok:F
+66 202f	ok:F
+66 205f	ok:F
+66 2070	ok:F0
+66 2071	ok:FI
+66 2074	ok:F4
+66 2075	ok:F5
+66 2076	ok:F6
+66 2077	ok:F7
+66 2078	ok:F8
+66 2079	ok:F9
+66 207f	ok:FN
+66 2080	ok:F0
+66 2081	ok:F1
+66 2082	ok:F2
+66 2083	ok:F3
+66 2084	ok:F4
+66 2085	ok:F5
+66 2086	ok:F6
+66 2087	ok:F7
+66 2088	ok:F8
+66 2089	ok:F9
+66 2090	ok:FA
+66 2091	ok:FE
+66 2092	ok:FO
+66 2093	ok:FX
+66 2095	ok:FH
+66 2096	ok:FK
+66 2097	ok:FL
+66 2098	ok:FM
+66 2099	ok:FN
+66 209a	ok:FP
+66 209b	ok:FS
+66 209c	ok:FT
+66 20a8	ok:FRS
+66 2102	ok:FC
+66 210a	ok:FG
+66 210b	ok:FH
+66 210c	ok:FH
+66 210d	ok:FH
+66 210e	ok:FH
+66 2110	ok:FI
+66 2111	ok:FI
+66 2112	ok:FL
+66 2113	ok:FL
+66 2115	ok:FN
+66 2116	ok:FNO
+66 2119	ok:FP
+66 211a	ok:FQ
+66 211b	ok:FR
+66 211c	ok:FR
+66 211d	ok:FR
+66 2120	ok:FSM
+66 2121	ok:FTEL
+66 2122	ok:FTM
+66 2124	ok:FZ
+66 2128	ok:FZ
+66 212a	ok:FK
+66 212c	ok:FB
+66 212d	ok:FC
+66 212f	ok:FE
+66 2130	ok:FE
+66 2131	ok:FF
+66 2133	ok:FM
+66 2134	ok:FO
+66 2139	ok:FI
+66 213b	ok:FFAX
+66 2145	ok:FD
+66 2146	ok:FD
+66 2147	ok:FE
+66 2148	ok:FI
+66 2149	ok:FJ
+66 2160	ok:FI
+66 2161	ok:FII
+66 2162	ok:FIII
+66 2163	ok:FIV
+66 2164	ok:FV
+66 2165	ok:FVI
+66 2166	ok:FVII
+66 2167	ok:FVIII
+66 2168	ok:FIX
+66 2169	ok:FX
+66 216a	ok:FXI
+66 216b	ok:FXII
+66 216c	ok:FL
+66 216d	ok:FC
+66 216e	ok:FD
+66 216f	ok:FM
+66 2170	ok:FI
+66 2171	ok:FII
+66 2172	ok:FIII
+66 2173	ok:FIV
+66 2174	ok:FV
+66 2175	ok:FVI
+66 2176	ok:FVII
+66 2177	ok:FVIII
+66 2178	ok:FIX
+66 2179	ok:FX
+66 217a	ok:FXI
+66 217b	ok:FXII
+66 217c	ok:FL
+66 217d	ok:FC
+66 217e	ok:FD
+66 217f	ok:FM
+66 2460	ok:F1
+66 2461	ok:F2
+66 2462	ok:F3
+66 2463	ok:F4
+66 2464	ok:F5
+66 2465	ok:F6
+66 2466	ok:F7
+66 2467	ok:F8
+66 2468	ok:F9
+66 2469	ok:F10
+66 246a	ok:F11
+66 246b	ok:F12
+66 246c	ok:F13
+66 246d	ok:F14
+66 246e	ok:F15
+66 246f	ok:F16
+66 2470	ok:F17
+66 2471	ok:F18
+66 2472	ok:F19
+66 2473	ok:F20
+66 24b6	ok:FA
+66 24b7	ok:FB
+66 24b8	ok:FC
+66 24b9	ok:FD
+66 24ba	ok:FE
+66 24bb	ok:FF
+66 24bc	ok:FG
+66 24bd	ok:FH
+66 24be	ok:FI
+66 24bf	ok:FJ
+66 24c0	ok:FK
+66 24c1	ok:FL
+66 24c2	ok:FM
+66 24c3	ok:FN
+66 24c4	ok:FO
+66 24c5	ok:FP
+66 24c6	ok:FQ
+66 24c7	ok:FR
+66 24c8	ok:FS
+66 24c9	ok:FT
+66 24ca	ok:FU
+66 24cb	ok:FV
+66 24cc	ok:FW
+66 24cd	ok:FX
+66 24ce	ok:FY
+66 24cf	ok:FZ
+66 24d0	ok:FA
+66 24d1	ok:FB
+66 24d2	ok:FC
+66 24d3	ok:FD
+66 24d4	ok:FE
+66 24d5	ok:FF
+66 24d6	ok:FG
+66 24d7	ok:FH
+66 24d8	ok:FI
+66 24d9	ok:FJ
+66 24da	ok:FK
+66 24db	ok:FL
+66 24dc	ok:FM
+66 24dd	ok:FN
+66 24de	ok:FO
+66 24df	ok:FP
+66 24e0	ok:FQ
+66 24e1	ok:FR
+66 24e2	ok:FS
+66 24e3	ok:FT
+66 24e4	ok:FU
+66 24e5	ok:FV
+66 24e6	ok:FW
+66 24e7	ok:FX
+66 24e8	ok:FY
+66 24e9	ok:FZ
+66 24ea	ok:F0
+66 2c7c	ok:FJ
+66 2c7d	ok:FV
+66 3000	ok:F
+66 3250	ok:FPTE
+66 3251	ok:F21
+66 3252	ok:F22
+66 3253	ok:F23
+66 3254	ok:F24
+66 3255	ok:F25
+66 3256	ok:F26
+66 3257	ok:F27
+66 3258	ok:F28
+66 3259	ok:F29
+66 325a	ok:F30
+66 325b	ok:F31
+66 325c	ok:F32
+66 325d	ok:F33
+66 325e	ok:F34
+66 325f	ok:F35
+66 32b1	ok:F36
+66 32b2	ok:F37
+66 32b3	ok:F38
+66 32b4	ok:F39
+66 32b5	ok:F40
+66 32b6	ok:F41
+66 32b7	ok:F42
+66 32b8	ok:F43
+66 32b9	ok:F44
+66 32ba	ok:F45
+66 32bb	ok:F46
+66 32bc	ok:F47
+66 32bd	ok:F48
+66 32be	ok:F49
+66 32bf	ok:F50
+66 32cc	ok:FHG
+66 32cd	ok:FERG
+66 32ce	ok:FEV
+66 32cf	ok:FLTD
+66 3371	ok:FHPA
+66 3372	ok:FDA
+66 3373	ok:FAU
+66 3374	ok:FBAR
+66 3375	ok:FOV
+66 3376	ok:FPC
+66 3377	ok:FDM
+66 3378	ok:FDM2
+66 3379	ok:FDM3
+66 337a	ok:FIU
+66 3380	ok:FPA
+66 3381	ok:FNA
+66 3383	ok:FMA
+66 3384	ok:FKA
+66 3385	ok:FKB
+66 3386	ok:FMB
+66 3387	ok:FGB
+66 3388	ok:FCAL
+66 3389	ok:FKCAL
+66 338a	ok:FPF
+66 338b	ok:FNF
+66 338e	ok:FMG
+66 338f	ok:FKG
+66 3390	ok:FHZ
+66 3391	ok:FKHZ
+66 3392	ok:FMHZ
+66 3393	ok:FGHZ
+66 3394	ok:FTHZ
+66 3396	ok:FML
+66 3397	ok:FDL
+66 3398	ok:FKL
+66 3399	ok:FFM
+66 339a	ok:FNM
+66 339c	ok:FMM
+66 339d	ok:FCM
+66 339e	ok:FKM
+66 339f	ok:FMM2
+66 33a0	ok:FCM2
+66 33a1	ok:FM2
+66 33a2	ok:FKM2
+66 33a3	ok:FMM3
+66 33a4	ok:FCM3
+66 33a5	ok:FM3
+66 33a6	ok:FKM3
+66 33a9	ok:FPA
+66 33aa	ok:FKPA
+66 33ab	ok:FMPA
+66 33ac	ok:FGPA
+66 33ad	ok:FRAD
+66 33b0	ok:FPS
+66 33b1	ok:FNS
+66 33b3	ok:FMS
+66 33b4	ok:FPV
+66 33b5	ok:FNV
+66 33b7	ok:FMV
+66 33b8	ok:FKV
+66 33b9	ok:FMV
+66 33ba	ok:FPW
+66 33bb	ok:FNW
+66 33bd	ok:FMW
+66 33be	ok:FKW
+66 33bf	ok:FMW
+66 33c3	ok:FBQ
+66 33c4	ok:FCC
+66 33c5	ok:FCD
+66 33c8	ok:FDB
+66 33c9	ok:FGY
+66 33ca	ok:FHA
+66 33cb	ok:FHP
+66 33cc	ok:FIN
+66 33cd	ok:FKK
+66 33ce	ok:FKM
+66 33cf	ok:FKT
+66 33d0	ok:FLM
+66 33d1	ok:FLN
+66 33d2	ok:FLOG
+66 33d3	ok:FLX
+66 33d4	ok:FMB
+66 33d5	ok:FMIL
+66 33d6	ok:FMOL
+66 33d7	ok:FPH
+66 33d9	ok:FPPM
+66 33da	ok:FPR
+66 33db	ok:FSR
+66 33dc	ok:FSV
+66 33dd	ok:FWB
+66 33ff	ok:FGAL
+66 a7f2	ok:FC
+66 a7f3	ok:FF
+66 a7f4	ok:FQ
+66 fb00	ok:FFF
+66 fb01	ok:FFI
+66 fb02	ok:FFL
+66 fb03	ok:FFFI
+66 fb04	ok:FFFL
+66 fb05	ok:FST
+66 fb06	ok:FST
+66 ff10	ok:F0
+66 ff11	ok:F1
+66 ff12	ok:F2
+66 ff13	ok:F3
+66 ff14	ok:F4
+66 ff15	ok:F5
+66 ff16	ok:F6
+66 ff17	ok:F7
+66 ff18	ok:F8
+66 ff19	ok:F9
+66 ff21	ok:FA
+66 ff22	ok:FB
+66 ff23	ok:FC
+66 ff24	ok:FD
+66 ff25	ok:FE
+66 ff26	ok:FF
+66 ff27	ok:FG
+66 ff28	ok:FH
+66 ff29	ok:FI
+66 ff2a	ok:FJ
+66 ff2b	ok:FK
+66 ff2c	ok:FL
+66 ff2d	ok:FM
+66 ff2e	ok:FN
+66 ff2f	ok:FO
+66 ff30	ok:FP
+66 ff31	ok:FQ
+66 ff32	ok:FR
+66 ff33	ok:FS
+66 ff34	ok:FT
+66 ff35	ok:FU
+66 ff36	ok:FV
+66 ff37	ok:FW
+66 ff38	ok:FX
+66 ff39	ok:FY
+66 ff3a	ok:FZ
+66 ff41	ok:FA
+66 ff42	ok:FB
+66 ff43	ok:FC
+66 ff44	ok:FD
+66 ff45	ok:FE
+66 ff46	ok:FF
+66 ff47	ok:FG
+66 ff48	ok:FH
+66 ff49	ok:FI
+66 ff4a	ok:FJ
+66 ff4b	ok:FK
+66 ff4c	ok:FL
+66 ff4d	ok:FM
+66 ff4e	ok:FN
+66 ff4f	ok:FO
+66 ff50	ok:FP
+66 ff51	ok:FQ
+66 ff52	ok:FR
+66 ff53	ok:FS
+66 ff54	ok:FT
+66 ff55	ok:FU
+66 ff56	ok:FV
+66 ff57	ok:FW
+66 ff58	ok:FX
+66 ff59	ok:FY
+66 ff5a	ok:FZ
+66 107a5	ok:FQ
+66 1ccd6	ok:FA
+66 1ccd7	ok:FB
+66 1ccd8	ok:FC
+66 1ccd9	ok:FD
+66 1ccda	ok:FE
+66 1ccdb	ok:FF
+66 1ccdc	ok:FG
+66 1ccdd	ok:FH
+66 1ccde	ok:FI
+66 1ccdf	ok:FJ
+66 1cce0	ok:FK
+66 1cce1	ok:FL
+66 1cce2	ok:FM
+66 1cce3	ok:FN
+66 1cce4	ok:FO
+66 1cce5	ok:FP
+66 1cce6	ok:FQ
+66 1cce7	ok:FR
+66 1cce8	ok:FS
+66 1cce9	ok:FT
+66 1ccea	ok:FU
+66 1cceb	ok:FV
+66 1ccec	ok:FW
+66 1cced	ok:FX
+66 1ccee	ok:FY
+66 1ccef	ok:FZ
+66 1ccf0	ok:F0
+66 1ccf1	ok:F1
+66 1ccf2	ok:F2
+66 1ccf3	ok:F3
+66 1ccf4	ok:F4
+66 1ccf5	ok:F5
+66 1ccf6	ok:F6
+66 1ccf7	ok:F7
+66 1ccf8	ok:F8
+66 1ccf9	ok:F9
+66 1d400	ok:FA
+66 1d401	ok:FB
+66 1d402	ok:FC
+66 1d403	ok:FD
+66 1d404	ok:FE
+66 1d405	ok:FF
+66 1d406	ok:FG
+66 1d407	ok:FH
+66 1d408	ok:FI
+66 1d409	ok:FJ
+66 1d40a	ok:FK
+66 1d40b	ok:FL
+66 1d40c	ok:FM
+66 1d40d	ok:FN
+66 1d40e	ok:FO
+66 1d40f	ok:FP
+66 1d410	ok:FQ
+66 1d411	ok:FR
+66 1d412	ok:FS
+66 1d413	ok:FT
+66 1d414	ok:FU
+66 1d415	ok:FV
+66 1d416	ok:FW
+66 1d417	ok:FX
+66 1d418	ok:FY
+66 1d419	ok:FZ
+66 1d41a	ok:FA
+66 1d41b	ok:FB
+66 1d41c	ok:FC
+66 1d41d	ok:FD
+66 1d41e	ok:FE
+66 1d41f	ok:FF
+66 1d420	ok:FG
+66 1d421	ok:FH
+66 1d422	ok:FI
+66 1d423	ok:FJ
+66 1d424	ok:FK
+66 1d425	ok:FL
+66 1d426	ok:FM
+66 1d427	ok:FN
+66 1d428	ok:FO
+66 1d429	ok:FP
+66 1d42a	ok:FQ
+66 1d42b	ok:FR
+66 1d42c	ok:FS
+66 1d42d	ok:FT
+66 1d42e	ok:FU
+66 1d42f	ok:FV
+66 1d430	ok:FW
+66 1d431	ok:FX
+66 1d432	ok:FY
+66 1d433	ok:FZ
+66 1d434	ok:FA
+66 1d435	ok:FB
+66 1d436	ok:FC
+66 1d437	ok:FD
+66 1d438	ok:FE
+66 1d439	ok:FF
+66 1d43a	ok:FG
+66 1d43b	ok:FH
+66 1d43c	ok:FI
+66 1d43d	ok:FJ
+66 1d43e	ok:FK
+66 1d43f	ok:FL
+66 1d440	ok:FM
+66 1d441	ok:FN
+66 1d442	ok:FO
+66 1d443	ok:FP
+66 1d444	ok:FQ
+66 1d445	ok:FR
+66 1d446	ok:FS
+66 1d447	ok:FT
+66 1d448	ok:FU
+66 1d449	ok:FV
+66 1d44a	ok:FW
+66 1d44b	ok:FX
+66 1d44c	ok:FY
+66 1d44d	ok:FZ
+66 1d44e	ok:FA
+66 1d44f	ok:FB
+66 1d450	ok:FC
+66 1d451	ok:FD
+66 1d452	ok:FE
+66 1d453	ok:FF
+66 1d454	ok:FG
+66 1d456	ok:FI
+66 1d457	ok:FJ
+66 1d458	ok:FK
+66 1d459	ok:FL
+66 1d45a	ok:FM
+66 1d45b	ok:FN
+66 1d45c	ok:FO
+66 1d45d	ok:FP
+66 1d45e	ok:FQ
+66 1d45f	ok:FR
+66 1d460	ok:FS
+66 1d461	ok:FT
+66 1d462	ok:FU
+66 1d463	ok:FV
+66 1d464	ok:FW
+66 1d465	ok:FX
+66 1d466	ok:FY
+66 1d467	ok:FZ
+66 1d468	ok:FA
+66 1d469	ok:FB
+66 1d46a	ok:FC
+66 1d46b	ok:FD
+66 1d46c	ok:FE
+66 1d46d	ok:FF
+66 1d46e	ok:FG
+66 1d46f	ok:FH
+66 1d470	ok:FI
+66 1d471	ok:FJ
+66 1d472	ok:FK
+66 1d473	ok:FL
+66 1d474	ok:FM
+66 1d475	ok:FN
+66 1d476	ok:FO
+66 1d477	ok:FP
+66 1d478	ok:FQ
+66 1d479	ok:FR
+66 1d47a	ok:FS
+66 1d47b	ok:FT
+66 1d47c	ok:FU
+66 1d47d	ok:FV
+66 1d47e	ok:FW
+66 1d47f	ok:FX
+66 1d480	ok:FY
+66 1d481	ok:FZ
+66 1d482	ok:FA
+66 1d483	ok:FB
+66 1d484	ok:FC
+66 1d485	ok:FD
+66 1d486	ok:FE
+66 1d487	ok:FF
+66 1d488	ok:FG
+66 1d489	ok:FH
+66 1d48a	ok:FI
+66 1d48b	ok:FJ
+66 1d48c	ok:FK
+66 1d48d	ok:FL
+66 1d48e	ok:FM
+66 1d48f	ok:FN
+66 1d490	ok:FO
+66 1d491	ok:FP
+66 1d492	ok:FQ
+66 1d493	ok:FR
+66 1d494	ok:FS
+66 1d495	ok:FT
+66 1d496	ok:FU
+66 1d497	ok:FV
+66 1d498	ok:FW
+66 1d499	ok:FX
+66 1d49a	ok:FY
+66 1d49b	ok:FZ
+66 1d49c	ok:FA
+66 1d49e	ok:FC
+66 1d49f	ok:FD
+66 1d4a2	ok:FG
+66 1d4a5	ok:FJ
+66 1d4a6	ok:FK
+66 1d4a9	ok:FN
+66 1d4aa	ok:FO
+66 1d4ab	ok:FP
+66 1d4ac	ok:FQ
+66 1d4ae	ok:FS
+66 1d4af	ok:FT
+66 1d4b0	ok:FU
+66 1d4b1	ok:FV
+66 1d4b2	ok:FW
+66 1d4b3	ok:FX
+66 1d4b4	ok:FY
+66 1d4b5	ok:FZ
+66 1d4b6	ok:FA
+66 1d4b7	ok:FB
+66 1d4b8	ok:FC
+66 1d4b9	ok:FD
+66 1d4bb	ok:FF
+66 1d4bd	ok:FH
+66 1d4be	ok:FI
+66 1d4bf	ok:FJ
+66 1d4c0	ok:FK
+66 1d4c1	ok:FL
+66 1d4c2	ok:FM
+66 1d4c3	ok:FN
+66 1d4c5	ok:FP
+66 1d4c6	ok:FQ
+66 1d4c7	ok:FR
+66 1d4c8	ok:FS
+66 1d4c9	ok:FT
+66 1d4ca	ok:FU
+66 1d4cb	ok:FV
+66 1d4cc	ok:FW
+66 1d4cd	ok:FX
+66 1d4ce	ok:FY
+66 1d4cf	ok:FZ
+66 1d4d0	ok:FA
+66 1d4d1	ok:FB
+66 1d4d2	ok:FC
+66 1d4d3	ok:FD
+66 1d4d4	ok:FE
+66 1d4d5	ok:FF
+66 1d4d6	ok:FG
+66 1d4d7	ok:FH
+66 1d4d8	ok:FI
+66 1d4d9	ok:FJ
+66 1d4da	ok:FK
+66 1d4db	ok:FL
+66 1d4dc	ok:FM
+66 1d4dd	ok:FN
+66 1d4de	ok:FO
+66 1d4df	ok:FP
+66 1d4e0	ok:FQ
+66 1d4e1	ok:FR
+66 1d4e2	ok:FS
+66 1d4e3	ok:FT
+66 1d4e4	ok:FU
+66 1d4e5	ok:FV
+66 1d4e6	ok:FW
+66 1d4e7	ok:FX
+66 1d4e8	ok:FY
+66 1d4e9	ok:FZ
+66 1d4ea	ok:FA
+66 1d4eb	ok:FB
+66 1d4ec	ok:FC
+66 1d4ed	ok:FD
+66 1d4ee	ok:FE
+66 1d4ef	ok:FF
+66 1d4f0	ok:FG
+66 1d4f1	ok:FH
+66 1d4f2	ok:FI
+66 1d4f3	ok:FJ
+66 1d4f4	ok:FK
+66 1d4f5	ok:FL
+66 1d4f6	ok:FM
+66 1d4f7	ok:FN
+66 1d4f8	ok:FO
+66 1d4f9	ok:FP
+66 1d4fa	ok:FQ
+66 1d4fb	ok:FR
+66 1d4fc	ok:FS
+66 1d4fd	ok:FT
+66 1d4fe	ok:FU
+66 1d4ff	ok:FV
+66 1d500	ok:FW
+66 1d501	ok:FX
+66 1d502	ok:FY
+66 1d503	ok:FZ
+66 1d504	ok:FA
+66 1d505	ok:FB
+66 1d507	ok:FD
+66 1d508	ok:FE
+66 1d509	ok:FF
+66 1d50a	ok:FG
+66 1d50d	ok:FJ
+66 1d50e	ok:FK
+66 1d50f	ok:FL
+66 1d510	ok:FM
+66 1d511	ok:FN
+66 1d512	ok:FO
+66 1d513	ok:FP
+66 1d514	ok:FQ
+66 1d516	ok:FS
+66 1d517	ok:FT
+66 1d518	ok:FU
+66 1d519	ok:FV
+66 1d51a	ok:FW
+66 1d51b	ok:FX
+66 1d51c	ok:FY
+66 1d51e	ok:FA
+66 1d51f	ok:FB
+66 1d520	ok:FC
+66 1d521	ok:FD
+66 1d522	ok:FE
+66 1d523	ok:FF
+66 1d524	ok:FG
+66 1d525	ok:FH
+66 1d526	ok:FI
+66 1d527	ok:FJ
+66 1d528	ok:FK
+66 1d529	ok:FL
+66 1d52a	ok:FM
+66 1d52b	ok:FN
+66 1d52c	ok:FO
+66 1d52d	ok:FP
+66 1d52e	ok:FQ
+66 1d52f	ok:FR
+66 1d530	ok:FS
+66 1d531	ok:FT
+66 1d532	ok:FU
+66 1d533	ok:FV
+66 1d534	ok:FW
+66 1d535	ok:FX
+66 1d536	ok:FY
+66 1d537	ok:FZ
+66 1d538	ok:FA
+66 1d539	ok:FB
+66 1d53b	ok:FD
+66 1d53c	ok:FE
+66 1d53d	ok:FF
+66 1d53e	ok:FG
+66 1d540	ok:FI
+66 1d541	ok:FJ
+66 1d542	ok:FK
+66 1d543	ok:FL
+66 1d544	ok:FM
+66 1d546	ok:FO
+66 1d54a	ok:FS
+66 1d54b	ok:FT
+66 1d54c	ok:FU
+66 1d54d	ok:FV
+66 1d54e	ok:FW
+66 1d54f	ok:FX
+66 1d550	ok:FY
+66 1d552	ok:FA
+66 1d553	ok:FB
+66 1d554	ok:FC
+66 1d555	ok:FD
+66 1d556	ok:FE
+66 1d557	ok:FF
+66 1d558	ok:FG
+66 1d559	ok:FH
+66 1d55a	ok:FI
+66 1d55b	ok:FJ
+66 1d55c	ok:FK
+66 1d55d	ok:FL
+66 1d55e	ok:FM
+66 1d55f	ok:FN
+66 1d560	ok:FO
+66 1d561	ok:FP
+66 1d562	ok:FQ
+66 1d563	ok:FR
+66 1d564	ok:FS
+66 1d565	ok:FT
+66 1d566	ok:FU
+66 1d567	ok:FV
+66 1d568	ok:FW
+66 1d569	ok:FX
+66 1d56a	ok:FY
+66 1d56b	ok:FZ
+66 1d56c	ok:FA
+66 1d56d	ok:FB
+66 1d56e	ok:FC
+66 1d56f	ok:FD
+66 1d570	ok:FE
+66 1d571	ok:FF
+66 1d572	ok:FG
+66 1d573	ok:FH
+66 1d574	ok:FI
+66 1d575	ok:FJ
+66 1d576	ok:FK
+66 1d577	ok:FL
+66 1d578	ok:FM
+66 1d579	ok:FN
+66 1d57a	ok:FO
+66 1d57b	ok:FP
+66 1d57c	ok:FQ
+66 1d57d	ok:FR
+66 1d57e	ok:FS
+66 1d57f	ok:FT
+66 1d580	ok:FU
+66 1d581	ok:FV
+66 1d582	ok:FW
+66 1d583	ok:FX
+66 1d584	ok:FY
+66 1d585	ok:FZ
+66 1d586	ok:FA
+66 1d587	ok:FB
+66 1d588	ok:FC
+66 1d589	ok:FD
+66 1d58a	ok:FE
+66 1d58b	ok:FF
+66 1d58c	ok:FG
+66 1d58d	ok:FH
+66 1d58e	ok:FI
+66 1d58f	ok:FJ
+66 1d590	ok:FK
+66 1d591	ok:FL
+66 1d592	ok:FM
+66 1d593	ok:FN
+66 1d594	ok:FO
+66 1d595	ok:FP
+66 1d596	ok:FQ
+66 1d597	ok:FR
+66 1d598	ok:FS
+66 1d599	ok:FT
+66 1d59a	ok:FU
+66 1d59b	ok:FV
+66 1d59c	ok:FW
+66 1d59d	ok:FX
+66 1d59e	ok:FY
+66 1d59f	ok:FZ
+66 1d5a0	ok:FA
+66 1d5a1	ok:FB
+66 1d5a2	ok:FC
+66 1d5a3	ok:FD
+66 1d5a4	ok:FE
+66 1d5a5	ok:FF
+66 1d5a6	ok:FG
+66 1d5a7	ok:FH
+66 1d5a8	ok:FI
+66 1d5a9	ok:FJ
+66 1d5aa	ok:FK
+66 1d5ab	ok:FL
+66 1d5ac	ok:FM
+66 1d5ad	ok:FN
+66 1d5ae	ok:FO
+66 1d5af	ok:FP
+66 1d5b0	ok:FQ
+66 1d5b1	ok:FR
+66 1d5b2	ok:FS
+66 1d5b3	ok:FT
+66 1d5b4	ok:FU
+66 1d5b5	ok:FV
+66 1d5b6	ok:FW
+66 1d5b7	ok:FX
+66 1d5b8	ok:FY
+66 1d5b9	ok:FZ
+66 1d5ba	ok:FA
+66 1d5bb	ok:FB
+66 1d5bc	ok:FC
+66 1d5bd	ok:FD
+66 1d5be	ok:FE
+66 1d5bf	ok:FF
+66 1d5c0	ok:FG
+66 1d5c1	ok:FH
+66 1d5c2	ok:FI
+66 1d5c3	ok:FJ
+66 1d5c4	ok:FK
+66 1d5c5	ok:FL
+66 1d5c6	ok:FM
+66 1d5c7	ok:FN
+66 1d5c8	ok:FO
+66 1d5c9	ok:FP
+66 1d5ca	ok:FQ
+66 1d5cb	ok:FR
+66 1d5cc	ok:FS
+66 1d5cd	ok:FT
+66 1d5ce	ok:FU
+66 1d5cf	ok:FV
+66 1d5d0	ok:FW
+66 1d5d1	ok:FX
+66 1d5d2	ok:FY
+66 1d5d3	ok:FZ
+66 1d5d4	ok:FA
+66 1d5d5	ok:FB
+66 1d5d6	ok:FC
+66 1d5d7	ok:FD
+66 1d5d8	ok:FE
+66 1d5d9	ok:FF
+66 1d5da	ok:FG
+66 1d5db	ok:FH
+66 1d5dc	ok:FI
+66 1d5dd	ok:FJ
+66 1d5de	ok:FK
+66 1d5df	ok:FL
+66 1d5e0	ok:FM
+66 1d5e1	ok:FN
+66 1d5e2	ok:FO
+66 1d5e3	ok:FP
+66 1d5e4	ok:FQ
+66 1d5e5	ok:FR
+66 1d5e6	ok:FS
+66 1d5e7	ok:FT
+66 1d5e8	ok:FU
+66 1d5e9	ok:FV
+66 1d5ea	ok:FW
+66 1d5eb	ok:FX
+66 1d5ec	ok:FY
+66 1d5ed	ok:FZ
+66 1d5ee	ok:FA
+66 1d5ef	ok:FB
+66 1d5f0	ok:FC
+66 1d5f1	ok:FD
+66 1d5f2	ok:FE
+66 1d5f3	ok:FF
+66 1d5f4	ok:FG
+66 1d5f5	ok:FH
+66 1d5f6	ok:FI
+66 1d5f7	ok:FJ
+66 1d5f8	ok:FK
+66 1d5f9	ok:FL
+66 1d5fa	ok:FM
+66 1d5fb	ok:FN
+66 1d5fc	ok:FO
+66 1d5fd	ok:FP
+66 1d5fe	ok:FQ
+66 1d5ff	ok:FR
+66 1d600	ok:FS
+66 1d601	ok:FT
+66 1d602	ok:FU
+66 1d603	ok:FV
+66 1d604	ok:FW
+66 1d605	ok:FX
+66 1d606	ok:FY
+66 1d607	ok:FZ
+66 1d608	ok:FA
+66 1d609	ok:FB
+66 1d60a	ok:FC
+66 1d60b	ok:FD
+66 1d60c	ok:FE
+66 1d60d	ok:FF
+66 1d60e	ok:FG
+66 1d60f	ok:FH
+66 1d610	ok:FI
+66 1d611	ok:FJ
+66 1d612	ok:FK
+66 1d613	ok:FL
+66 1d614	ok:FM
+66 1d615	ok:FN
+66 1d616	ok:FO
+66 1d617	ok:FP
+66 1d618	ok:FQ
+66 1d619	ok:FR
+66 1d61a	ok:FS
+66 1d61b	ok:FT
+66 1d61c	ok:FU
+66 1d61d	ok:FV
+66 1d61e	ok:FW
+66 1d61f	ok:FX
+66 1d620	ok:FY
+66 1d621	ok:FZ
+66 1d622	ok:FA
+66 1d623	ok:FB
+66 1d624	ok:FC
+66 1d625	ok:FD
+66 1d626	ok:FE
+66 1d627	ok:FF
+66 1d628	ok:FG
+66 1d629	ok:FH
+66 1d62a	ok:FI
+66 1d62b	ok:FJ
+66 1d62c	ok:FK
+66 1d62d	ok:FL
+66 1d62e	ok:FM
+66 1d62f	ok:FN
+66 1d630	ok:FO
+66 1d631	ok:FP
+66 1d632	ok:FQ
+66 1d633	ok:FR
+66 1d634	ok:FS
+66 1d635	ok:FT
+66 1d636	ok:FU
+66 1d637	ok:FV
+66 1d638	ok:FW
+66 1d639	ok:FX
+66 1d63a	ok:FY
+66 1d63b	ok:FZ
+66 1d63c	ok:FA
+66 1d63d	ok:FB
+66 1d63e	ok:FC
+66 1d63f	ok:FD
+66 1d640	ok:FE
+66 1d641	ok:FF
+66 1d642	ok:FG
+66 1d643	ok:FH
+66 1d644	ok:FI
+66 1d645	ok:FJ
+66 1d646	ok:FK
+66 1d647	ok:FL
+66 1d648	ok:FM
+66 1d649	ok:FN
+66 1d64a	ok:FO
+66 1d64b	ok:FP
+66 1d64c	ok:FQ
+66 1d64d	ok:FR
+66 1d64e	ok:FS
+66 1d64f	ok:FT
+66 1d650	ok:FU
+66 1d651	ok:FV
+66 1d652	ok:FW
+66 1d653	ok:FX
+66 1d654	ok:FY
+66 1d655	ok:FZ
+66 1d656	ok:FA
+66 1d657	ok:FB
+66 1d658	ok:FC
+66 1d659	ok:FD
+66 1d65a	ok:FE
+66 1d65b	ok:FF
+66 1d65c	ok:FG
+66 1d65d	ok:FH
+66 1d65e	ok:FI
+66 1d65f	ok:FJ
+66 1d660	ok:FK
+66 1d661	ok:FL
+66 1d662	ok:FM
+66 1d663	ok:FN
+66 1d664	ok:FO
+66 1d665	ok:FP
+66 1d666	ok:FQ
+66 1d667	ok:FR
+66 1d668	ok:FS
+66 1d669	ok:FT
+66 1d66a	ok:FU
+66 1d66b	ok:FV
+66 1d66c	ok:FW
+66 1d66d	ok:FX
+66 1d66e	ok:FY
+66 1d66f	ok:FZ
+66 1d670	ok:FA
+66 1d671	ok:FB
+66 1d672	ok:FC
+66 1d673	ok:FD
+66 1d674	ok:FE
+66 1d675	ok:FF
+66 1d676	ok:FG
+66 1d677	ok:FH
+66 1d678	ok:FI
+66 1d679	ok:FJ
+66 1d67a	ok:FK
+66 1d67b	ok:FL
+66 1d67c	ok:FM
+66 1d67d	ok:FN
+66 1d67e	ok:FO
+66 1d67f	ok:FP
+66 1d680	ok:FQ
+66 1d681	ok:FR
+66 1d682	ok:FS
+66 1d683	ok:FT
+66 1d684	ok:FU
+66 1d685	ok:FV
+66 1d686	ok:FW
+66 1d687	ok:FX
+66 1d688	ok:FY
+66 1d689	ok:FZ
+66 1d68a	ok:FA
+66 1d68b	ok:FB
+66 1d68c	ok:FC
+66 1d68d	ok:FD
+66 1d68e	ok:FE
+66 1d68f	ok:FF
+66 1d690	ok:FG
+66 1d691	ok:FH
+66 1d692	ok:FI
+66 1d693	ok:FJ
+66 1d694	ok:FK
+66 1d695	ok:FL
+66 1d696	ok:FM
+66 1d697	ok:FN
+66 1d698	ok:FO
+66 1d699	ok:FP
+66 1d69a	ok:FQ
+66 1d69b	ok:FR
+66 1d69c	ok:FS
+66 1d69d	ok:FT
+66 1d69e	ok:FU
+66 1d69f	ok:FV
+66 1d6a0	ok:FW
+66 1d6a1	ok:FX
+66 1d6a2	ok:FY
+66 1d6a3	ok:FZ
+66 1d6a4	ok:FI
+66 1d7ce	ok:F0
+66 1d7cf	ok:F1
+66 1d7d0	ok:F2
+66 1d7d1	ok:F3
+66 1d7d2	ok:F4
+66 1d7d3	ok:F5
+66 1d7d4	ok:F6
+66 1d7d5	ok:F7
+66 1d7d6	ok:F8
+66 1d7d7	ok:F9
+66 1d7d8	ok:F0
+66 1d7d9	ok:F1
+66 1d7da	ok:F2
+66 1d7db	ok:F3
+66 1d7dc	ok:F4
+66 1d7dd	ok:F5
+66 1d7de	ok:F6
+66 1d7df	ok:F7
+66 1d7e0	ok:F8
+66 1d7e1	ok:F9
+66 1d7e2	ok:F0
+66 1d7e3	ok:F1
+66 1d7e4	ok:F2
+66 1d7e5	ok:F3
+66 1d7e6	ok:F4
+66 1d7e7	ok:F5
+66 1d7e8	ok:F6
+66 1d7e9	ok:F7
+66 1d7ea	ok:F8
+66 1d7eb	ok:F9
+66 1d7ec	ok:F0
+66 1d7ed	ok:F1
+66 1d7ee	ok:F2
+66 1d7ef	ok:F3
+66 1d7f0	ok:F4
+66 1d7f1	ok:F5
+66 1d7f2	ok:F6
+66 1d7f3	ok:F7
+66 1d7f4	ok:F8
+66 1d7f5	ok:F9
+66 1d7f6	ok:F0
+66 1d7f7	ok:F1
+66 1d7f8	ok:F2
+66 1d7f9	ok:F3
+66 1d7fa	ok:F4
+66 1d7fb	ok:F5
+66 1d7fc	ok:F6
+66 1d7fd	ok:F7
+66 1d7fe	ok:F8
+66 1d7ff	ok:F9
+66 1f12b	ok:FC
+66 1f12c	ok:FR
+66 1f12d	ok:FCD
+66 1f12e	ok:FWZ
+66 1f130	ok:FA
+66 1f131	ok:FB
+66 1f132	ok:FC
+66 1f133	ok:FD
+66 1f134	ok:FE
+66 1f135	ok:FF
+66 1f136	ok:FG
+66 1f137	ok:FH
+66 1f138	ok:FI
+66 1f139	ok:FJ
+66 1f13a	ok:FK
+66 1f13b	ok:FL
+66 1f13c	ok:FM
+66 1f13d	ok:FN
+66 1f13e	ok:FO
+66 1f13f	ok:FP
+66 1f140	ok:FQ
+66 1f141	ok:FR
+66 1f142	ok:FS
+66 1f143	ok:FT
+66 1f144	ok:FU
+66 1f145	ok:FV
+66 1f146	ok:FW
+66 1f147	ok:FX
+66 1f148	ok:FY
+66 1f149	ok:FZ
+66 1f14a	ok:FHV
+66 1f14b	ok:FMV
+66 1f14c	ok:FSD
+66 1f14d	ok:FSS
+66 1f14e	ok:FPPV
+66 1f14f	ok:FWC
+66 1f16a	ok:FMC
+66 1f16b	ok:FMD
+66 1f16c	ok:FMR
+66 1f190	ok:FDJ
+66 1fbf0	ok:F0
+66 1fbf1	ok:F1
+66 1fbf2	ok:F2
+66 1fbf3	ok:F3
+66 1fbf4	ok:F4
+66 1fbf5	ok:F5
+66 1fbf6	ok:F6
+66 1fbf7	ok:F7
+66 1fbf8	ok:F8
+66 1fbf9	ok:F9
+61 20 20 62	ok:A B
+61 a0 62	ok:A B
+2003 61 2003	ok:A
+61 1c 62	ok:A B
+fb01 fb02	ok:FIFL
+ff41 ff42 ff43 ff11 ff12 ff13	ok:ABC123

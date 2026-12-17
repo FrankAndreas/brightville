@@ -60,3 +60,41 @@ updates:
     groups:
       docker-non-major:
         update-types: ["minor", "patch"]
+
+  # Go modules of the Go backend
+  - package-ecosystem: "gomod"
+    directory: "/backend-go"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    # Wait a few days after a release before proposing it
+    cooldown:
+      default-days: 3
+      semver-major-days: 7
+    labels:
+      - "dependencies"
+      - "go"
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    groups:
+      go-non-major:
+        update-types: ["minor", "patch"]
+
+  # Docker: the Go backend's image (its Dockerfile is not in the root folder)
+  - package-ecosystem: "docker"
+    directory: "/backend-go"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    # Wait a few days after a release before proposing it
+    cooldown:
+      default-days: 3
+    labels:
+      - "dependencies"
+      - "docker"
+    commit-message:
+      prefix: "chore(docker)"
+    groups:
+      docker-go-non-major:
+        update-types: ["minor", "patch"]
