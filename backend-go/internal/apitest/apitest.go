@@ -4,7 +4,6 @@ package apitest
 
 import (
 	"bytes"
-	"context"
 	"database/sql"
 	"encoding/json"
 	"io"
@@ -13,35 +12,18 @@ import (
 	"net/http/httptest"
 	"os"
 	"reflect"
-	"strings"
 	"testing"
 	"time"
-
-	"github.com/danielgtaylor/huma/v2"
-	"github.com/danielgtaylor/huma/v2/adapters/humago"
 
 	"github.com/frankandreas/family-hub/go/hub"
 	"github.com/frankandreas/family-hub/go/hub/fakehub"
 
 	"github.com/frankandreas/brightville/backend-go/internal/api"
-	"github.com/frankandreas/brightville/backend-go/internal/apierr"
 	"github.com/frankandreas/brightville/backend-go/internal/auth"
 	"github.com/frankandreas/brightville/backend-go/internal/clock"
 	"github.com/frankandreas/brightville/backend-go/internal/db"
-	"github.com/frankandreas/brightville/backend-go/internal/db/q"
-	"github.com/frankandreas/brightville/backend-go/internal/people"
-)
-
-// The test routes: only the test handler has them (see testRoutes). They stand where the routes of later areas
-// will: one behind the login, one for changes, one for parents.
-const (
-	// LoginRoute answers GET with the person who is logged in.
-	LoginRoute = "/api/_test/login"
-	// ChangeRoute takes POST, PUT and DELETE behind the login and answers {"changed": true}.
-	ChangeRoute = "/api/_test/change"
-	// PeopleRoute is for parents: GET and PUT bring the people up to date (auth.RefreshPeople) and answer the names of
-	// everyone who may play, children first.
-	PeopleRoute = "/api/_test/people"
+	"github.com/frankandreas/brightville/backend-go/internal/game"
+	"github.com/frankandreas/brightville/backend-go/internal/shared"
 )
 
 // Headers are request headers.
@@ -57,7 +39,22 @@ type World struct {
 	Client  *hub.Client
 	Hub     *fakehub.Hub
 	Auth    *auth.Auth
+	Shared  *shared.Data
 	Handler http.Handler
+}
+
+// Shared is the data of the repository's shared/ folder, found from the test's working directory.
+func Shared(t *testing.T) *shared.Data {
+	t.Helper()
+	dir, err := shared.Find(".")
+	if err != nil {
+		t.Fatal(err)
+	}
+	data, err := shared.Load(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return data
 }
 
 // unset removes an environment variable for the test.
@@ -101,14 +98,14 @@ func New(t *testing.T) *World {
 	w.Hub.Add("Mia", "CHILD", fakehub.Color("#ff66aa"))
 	w.Hub.Add("Ben", "CHILD")
 
-	handler, err := api.New(api.Deps{DB: conn, Auth: a})
+	w.Shared = Shared(t)
+	handler, err := api.New(api.Deps{DB: conn, Auth: a, Shared: w.Shared})
 	if err != nil {
 		t.Fatal(err)
 	}
-	mux := http.NewServeMux()
-	mux.Handle("/api/_test/", testRoutes(a))
-	mux.Handle("/", handler)
-	w.Handler = mux
+	w.Handler = handler
+	// The clock stands still in tests: the cool-down between visits is tested on its own
+	t.Cleanup(game.SetCooldown(false))
 	t.Cleanup(func() {
 		client.Forget(nil)
 		a.Forget()
@@ -128,51 +125,14 @@ func SetTime(t *testing.T, text string) {
 	if err != nil {
 		t.Fatal(err)
 	}
+	SetMoment(t, moment)
+}
+
+// SetMoment stops the clock at the moment for the rest of the test.
+func SetMoment(t *testing.T, moment time.Time) {
+	t.Helper()
 	t.Cleanup(clock.Set(func() time.Time { return moment }))
 }
-
-func testRoutes(a *auth.Auth) http.Handler {
-	mux := http.NewServeMux()
-	config := huma.DefaultConfig("test", "0")
-	config.CreateHooks = nil
-	h := humago.New(mux, config)
-	person := huma.Middlewares{a.Middleware(h, false)}
-	parent := huma.Middlewares{a.Middleware(h, true)}
-	type login struct{ Body people.Person }
-	huma.Register(h, huma.Operation{
-		OperationID: "test-login", Method: http.MethodGet, Path: LoginRoute, Middlewares: person,
-	}, func(ctx context.Context, _ *struct{}) (*login, error) {
-		return &login{auth.PersonFrom(ctx)}, nil
-	})
-	for _, method := range []string{http.MethodPost, http.MethodPut, http.MethodDelete} {
-		huma.Register(h, huma.Operation{
-			OperationID: "test-change-" + strings.ToLower(method), Method: method, Path: ChangeRoute, Middlewares: person,
-		}, func(ctx context.Context, _ *struct{}) (*struct{ Body map[string]bool }, error) {
-			return &struct{ Body map[string]bool }{map[string]bool{"changed": true}}, nil
-		})
-	}
-	for _, method := range []string{http.MethodGet, http.MethodPut} {
-		huma.Register(h, huma.Operation{
-			OperationID: "test-people-" + strings.ToLower(method), Method: method, Path: PeopleRoute, Middlewares: parent,
-		}, func(ctx context.Context, _ *struct{}) (*struct{ Body []string }, error) {
-			if err := a.RefreshPeople(ctx, requestOf(ctx)); err != nil {
-				return nil, err
-			}
-			rows, err := q.New(a.DB).ActivePeople(ctx)
-			if err != nil {
-				return nil, apierr.Failed(ctx, "the people", err)
-			}
-			names := []string{}
-			for _, row := range rows {
-				names = append(names, row.Name)
-			}
-			return &struct{ Body []string }{names}, nil
-		})
-	}
-	return mux
-}
-
-func requestOf(ctx context.Context) *http.Request { return auth.RequestFrom(ctx) }
 
 // Response is an answer of the handler.
 type Response struct {
@@ -190,6 +150,60 @@ func (r *Response) JSON() map[string]any {
 		r.t.Fatalf("answer %d is not a JSON object (%v): %s", r.Status, err, r.Body)
 	}
 	return m
+}
+
+// At is the value in the body at path: a key of an object (string) or a place in a list (int); nil when it isn't there.
+func (r *Response) At(path ...any) any {
+	r.t.Helper()
+	var value any
+	if err := json.Unmarshal(r.Body, &value); err != nil {
+		r.t.Fatalf("answer %d is not JSON (%v): %s", r.Status, err, r.Body)
+	}
+	for _, step := range path {
+		switch step := step.(type) {
+		case string:
+			object, _ := value.(map[string]any)
+			value = object[step]
+		case int:
+			list, _ := value.([]any)
+			if step < 0 || step >= len(list) {
+				return nil
+			}
+			value = list[step]
+		}
+	}
+	return value
+}
+
+// Int is the whole number in the body at path (see At); it fails the test when it isn't one.
+func (r *Response) Int(path ...any) int {
+	r.t.Helper()
+	number, ok := r.At(path...).(float64)
+	if !ok || number != float64(int(number)) {
+		r.t.Fatalf("no whole number at %v: %s", path, r.Body)
+	}
+	return int(number)
+}
+
+// List is the body as a JSON list.
+func (r *Response) List() []any {
+	r.t.Helper()
+	var l []any
+	if err := json.Unmarshal(r.Body, &l); err != nil {
+		r.t.Fatalf("answer %d is not a JSON list (%v): %s", r.Status, err, r.Body)
+	}
+	return l
+}
+
+// Names are the "name" of each member of a list body (the tests' names(answer)).
+func (r *Response) Names() []string {
+	r.t.Helper()
+	names := []string{}
+	for _, item := range r.List() {
+		name, _ := item.(map[string]any)["name"].(string)
+		names = append(names, name)
+	}
+	return names
 }
 
 // Detail is the body's "detail".
@@ -323,12 +337,9 @@ func (b *Browser) Put(path string, body any, extra ...Headers) *Response {
 // Rebuild makes the app's handler again, as a start does: for settings read only then (ALLOWED_HOSTS).
 func (w *World) Rebuild(t *testing.T) {
 	t.Helper()
-	handler, err := api.New(api.Deps{DB: w.DB, Auth: w.Auth})
+	handler, err := api.New(api.Deps{DB: w.DB, Auth: w.Auth, Shared: w.Shared})
 	if err != nil {
 		t.Fatal(err)
 	}
-	mux := http.NewServeMux()
-	mux.Handle("/api/_test/", testRoutes(w.Auth))
-	mux.Handle("/", handler)
-	w.Handler = mux
+	w.Handler = handler
 }

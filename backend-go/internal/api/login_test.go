@@ -10,8 +10,7 @@ import (
 	"github.com/frankandreas/brightville/backend-go/internal/apitest"
 )
 
-// tests/test_login.py. The routes the Python tests used for "a login is needed" (/api/state, /api/visits, /api/plays,
-// /api/playtime, /api/players) come with the later tasks; until then the test routes stand in for them.
+// tests/test_login.py.
 
 func TestHealthNeedsNoLogin(t *testing.T) {
 	w := apitest.New(t)
@@ -73,7 +72,7 @@ func TestNobodyGetsInWhileTheHubIsDown(t *testing.T) {
 	mia := w.As("Mia")
 	w.Hub.Down(true)
 	w.Client.Forget(nil)
-	answer := mia.Get(apitest.LoginRoute)
+	answer := mia.Get("/api/state")
 	if answer.Status != 503 || answer.Code() != "hub_unavailable" {
 		t.Errorf("%d %s", answer.Status, answer.Body)
 	}
@@ -100,11 +99,11 @@ func TestAChangeNeedsTheHeaderAnotherSiteCannotSend(t *testing.T) {
 	w := apitest.New(t)
 	browser := w.Browser()
 	browser.SetCookie("hub_session", "tok-Mia")
-	answer := browser.Post(apitest.ChangeRoute, map[string]any{"building": "school", "stars": 3, "key": "a"})
+	answer := browser.Post("/api/visits", map[string]any{"building": "school", "stars": 3, "key": "a"})
 	if answer.Status != 403 || answer.Code() != "csrf" {
 		t.Errorf("%d %s", answer.Status, answer.Body)
 	}
-	if got := browser.Post(apitest.ChangeRoute, map[string]any{"building": "school", "stars": 3, "key": "a"},
+	if got := browser.Post("/api/visits", map[string]any{"building": "school", "stars": 3, "key": "a"},
 		apitest.CSRF).Status; got != 200 {
 		t.Errorf("with the header: %d", got)
 	}
@@ -122,7 +121,7 @@ func TestALoginInItsLastWeekAsksToBeRenewed(t *testing.T) {
 		t.Errorf("X-Hub-Renew = %q", got)
 	}
 	// On a route behind the login, too; an answer that is an error doesn't ask
-	if got := mia.Get(apitest.LoginRoute).Header.Get("X-Hub-Renew"); got != "1" {
+	if got := mia.Get("/api/state").Header.Get("X-Hub-Renew"); got != "1" {
 		t.Errorf("X-Hub-Renew on a route = %q", got)
 	}
 }
@@ -139,12 +138,19 @@ func TestANewNameOrRoleInTheHubShowsAtOnce(t *testing.T) {
 }
 
 func TestEveryChangeNeedsTheHeader(t *testing.T) {
-	for _, method := range []string{"POST", "PUT", "DELETE"} {
-		t.Run(method, func(t *testing.T) {
+	for _, c := range []struct {
+		method, path string
+		body         map[string]any
+	}{
+		{"POST", "/api/plays", map[string]any{"building": "arcade", "key": "p"}},
+		{"POST", "/api/playtime", map[string]any{"seconds": 5}},
+		{"PUT", "/api/players/2", map[string]any{"daily_goal": 1, "play_minutes": nil, "stars": 1}},
+	} {
+		t.Run(c.method+" "+c.path, func(t *testing.T) {
 			w := apitest.New(t)
 			browser := w.Browser()
 			browser.SetCookie("hub_session", "tok-Papa")
-			answer := browser.Do(method, apitest.ChangeRoute, map[string]any{"seconds": 5})
+			answer := browser.Do(c.method, c.path, c.body)
 			if answer.Status != 403 || answer.Code() != "csrf" {
 				t.Errorf("%d %s", answer.Status, answer.Body)
 			}
@@ -155,7 +161,9 @@ func TestEveryChangeNeedsTheHeader(t *testing.T) {
 func TestAnEndedParentLoginDoesNotHideTheChildren(t *testing.T) {
 	w := apitest.New(t)
 	papa := w.As("Papa")
-	papa.Get(apitest.PeopleRoute).EqualJSON(`["Ben", "Mia", "Papa"]`)
+	if got := len(papa.Get("/api/players").List()); got != 3 {
+		t.Errorf("%d people", got)
+	}
 	// Ask the hub again rather than the copy of a moment ago
 	w.Auth.Forget()
 	w.Client.Transport = func(path string, headers map[string]string) (int, []byte, error) {

@@ -2,12 +2,13 @@ package api_test
 
 import (
 	"os"
+	"reflect"
 	"testing"
 
 	"github.com/frankandreas/brightville/backend-go/internal/apitest"
 )
 
-// tests/test_local.py. Where Python asked /api/state or /api/players, the test routes stand in (see login_test.go).
+// tests/test_local.py.
 
 // localBrowser is the `browser` fixture: no hub, LOCAL_MODE=1.
 func localBrowser(t *testing.T) *apitest.Browser {
@@ -48,7 +49,7 @@ func TestWithoutAHubNobodyPlaysUntilSomeoneIsChosen(t *testing.T) {
 			t.Errorf("person %d: %v", i, got)
 		}
 	}
-	if got := browser.Get(apitest.LoginRoute).Status; got != 401 {
+	if got := browser.Get("/api/state").Status; got != 401 {
 		t.Errorf("a route behind the login: %d", got)
 	}
 }
@@ -63,9 +64,8 @@ func TestChoosingSomeoneLogsThemIn(t *testing.T) {
 		"people": [{"id": 1, "name": "Kind", "role": "CHILD", "color": "#ff9a3c"},
 		           {"id": 2, "name": "Eltern", "role": "PARENT", "color": "#4f8fe8"}],
 		"login_url": null, "logout_url": null}`)
-	// Python: /api/state's "stars" is 0; /api/state comes with the later tasks
-	if got := browser.Get(apitest.LoginRoute).Status; got != 200 {
-		t.Errorf("a route behind the login: %d", got)
+	if got := browser.Get("/api/state").JSON()["stars"]; got != float64(0) {
+		t.Errorf("stars: %v", got)
 	}
 	browser.Post("/api/local/choose", map[string]any{"id": 2})
 	if role := person(browser.Get("/api/me")).(map[string]any)["role"]; role != "PARENT" {
@@ -136,12 +136,13 @@ func TestACookieForSomeoneNoLongerNamedIsNoLogin(t *testing.T) {
 func TestTheLocalParentSeesTheChildren(t *testing.T) {
 	browser := localBrowser(t)
 	browser.Post("/api/local/choose", map[string]any{"id": 2})
-	// Python: /api/players; it comes with the later tasks. The test route brings the people up to date as it does
-	answer := browser.Get(apitest.PeopleRoute)
+	answer := browser.Get("/api/players")
 	if answer.Status != 200 {
 		t.Errorf("%d %s", answer.Status, answer.Body)
 	}
-	answer.EqualJSON(`["Kind", "Eltern"]`)
+	if got := answer.Names(); !reflect.DeepEqual(got, []string{"Kind", "Eltern"}) {
+		t.Errorf("names: %v", got)
+	}
 }
 
 func TestWithoutAHubAndWithoutLocalModeNobodyGetsIn(t *testing.T) {
@@ -152,7 +153,7 @@ func TestWithoutAHubAndWithoutLocalModeNobodyGetsIn(t *testing.T) {
 	browser.Headers["X-Requested-With"] = "brightville"
 	for _, answer := range []*apitest.Response{
 		browser.Get("/api/me"),
-		browser.Get(apitest.LoginRoute), // Python: /api/state
+		browser.Get("/api/state"),
 		browser.Post("/api/local/choose", map[string]any{"id": 2}),
 	} {
 		if answer.Status != 503 || answer.Code() != "not_configured" {

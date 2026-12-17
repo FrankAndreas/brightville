@@ -19,6 +19,7 @@ import (
 	"github.com/frankandreas/brightville/backend-go/internal/api"
 	"github.com/frankandreas/brightville/backend-go/internal/clock"
 	"github.com/frankandreas/brightville/backend-go/internal/db"
+	"github.com/frankandreas/brightville/backend-go/internal/shared"
 	"github.com/frankandreas/brightville/backend-go/internal/startup"
 )
 
@@ -53,6 +54,11 @@ func serve(ctx context.Context, args []string) error {
 	if err := clock.Check(); err != nil {
 		return err
 	}
+	// The files of shared/ are read once, before anything else is touched; one that is missing or broken refuses the start
+	data, err := shared.Load(shared.Dir)
+	if err != nil {
+		return err
+	}
 	path, err := db.Path()
 	if err != nil {
 		return err
@@ -62,7 +68,7 @@ func serve(ctx context.Context, args []string) error {
 		return err
 	}
 	defer conn.Close() // for a start that fails; app.serve closes it itself
-	handler, err := api.New(api.Deps{DB: conn})
+	handler, err := api.New(api.Deps{DB: conn, Shared: data})
 	if err != nil {
 		return err
 	}

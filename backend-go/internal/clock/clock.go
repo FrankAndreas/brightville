@@ -53,6 +53,10 @@ func Now() time.Time {
 // Today is the calendar day at home, "YYYY-MM-DD": the daily goal and the play time start over when it changes.
 func Today() string { return Now().Format("2006-01-02") }
 
+// Stamp is Now as Python's isoformat(timespec="seconds") writes it, "2026-11-12T10:00:00+01:00": what the tables keep
+// as the time of an event, a sticker, a purchase.
+func Stamp() string { return Now().Format("2006-01-02T15:04:05-07:00") }
+
 // Set puts a fixed clock in Now's place (tests); the returned function puts the real one back.
 func Set(fn func() time.Time) (restore func()) {
 	mu.Lock()

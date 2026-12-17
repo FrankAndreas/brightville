@@ -5,11 +5,15 @@ import (
 	"io"
 	"net"
 	"net/http"
+	"os"
+	"path/filepath"
+	"strings"
 	"sync/atomic"
 	"testing"
 	"time"
 
 	"github.com/frankandreas/brightville/backend-go/internal/db"
+	"github.com/frankandreas/brightville/backend-go/internal/shared"
 )
 
 func TestTheServerWaitsForARunningRequestAtTheStop(t *testing.T) {
@@ -76,5 +80,54 @@ func TestServeAddr(t *testing.T) {
 		if _, err := serveAddr(bad); err == nil {
 			t.Errorf("serveAddr(%v) accepted", bad)
 		}
+	}
+}
+
+// The files of shared/ are found at ../shared from the working directory (/srv/backend in the image): without them there is
+// no start, and the database is left alone.
+func TestTheStartIsRefusedWithoutTheSharedFiles(t *testing.T) {
+	data := t.TempDir()
+	t.Setenv("DATA_DIR", data)
+	t.Setenv("DATABASE_URL", "")
+	work := t.TempDir() // no ../shared next to it
+	t.Chdir(work)
+	err := serve(context.Background(), []string{"--port=18765"})
+	if err == nil || !strings.Contains(err.Error(), "shared") {
+		t.Fatalf("serve: %v", err)
+	}
+	if entries, _ := os.ReadDir(data); len(entries) != 0 {
+		t.Errorf("the data folder was touched: %v", entries)
+	}
+}
+
+func TestTheStartIsRefusedWithABrokenSharedFile(t *testing.T) {
+	root := t.TempDir()
+	if err := os.MkdirAll(filepath.Join(root, "shared"), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.MkdirAll(filepath.Join(root, "backend"), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	source, err := shared.Find(".")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, file := range []string{"buildings", "stickers", "outfits", "furniture"} {
+		raw, err := os.ReadFile(filepath.Join(source, file+".json"))
+		if err != nil {
+			t.Fatal(err)
+		}
+		if file == "outfits" {
+			raw = []byte("[{")
+		}
+		if err := os.WriteFile(filepath.Join(root, "shared", file+".json"), raw, 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	t.Setenv("DATA_DIR", t.TempDir())
+	t.Setenv("DATABASE_URL", "")
+	t.Chdir(filepath.Join(root, "backend"))
+	if err := serve(context.Background(), []string{"--port=18765"}); err == nil || !strings.Contains(err.Error(), "outfits.json") {
+		t.Fatalf("serve: %v", err)
 	}
 }

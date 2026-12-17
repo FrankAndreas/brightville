@@ -91,7 +91,7 @@ func TestAWildcardInTheMiddleOfANameStopsTheStart(t *testing.T) {
 		t.Setenv("ALLOWED_HOSTS", bad)
 		w := apitest.New(t)
 		t.Setenv("ALLOWED_HOSTS", bad)
-		if _, err := api.New(api.Deps{DB: w.DB, Auth: w.Auth}); err == nil {
+		if _, err := api.New(api.Deps{DB: w.DB, Auth: w.Auth, Shared: w.Shared}); err == nil {
 			t.Errorf("ALLOWED_HOSTS=%s was accepted", bad)
 		}
 	}

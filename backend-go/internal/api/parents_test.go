@@ -12,21 +12,114 @@ import (
 	"github.com/frankandreas/brightville/backend-go/internal/auth"
 )
 
-// The access rules of tests/test_parents.py that need no route of the later tasks, on the test routes: /api/players
-// (listing, settings, stars) comes with task 2, and so do test_a_parent_sees_everyone_who_may_play_children_first,
-// test_a_parent_sets_the_goal_the_play_time_and_the_stars, test_the_goal_reached_flag_follows_the_childs_own_goal,
-// test_a_parent_may_leave_the_stars_alone, test_settings_out_of_range_are_refused,
-// test_someone_unknown_cannot_be_set and test_someone_who_left_is_hidden_and_keeps_their_stars.
+// tests/test_parents.py.
 
 func TestChildrenCannotSeeOrChangeTheSettings(t *testing.T) {
 	w := apitest.New(t)
 	mia := w.As("Mia")
-	answer := mia.Get(apitest.PeopleRoute)
+	answer := mia.Get("/api/players")
 	if answer.Status != 403 || answer.Code() != "parents_only" {
 		t.Errorf("%d %s", answer.Status, answer.Body)
 	}
-	if got := mia.Put(apitest.PeopleRoute, map[string]any{"daily_goal": 1, "play_minutes": nil, "stars": 999}).Status; got != 403 {
+	if got := mia.Put("/api/players/2", map[string]any{"daily_goal": 1, "play_minutes": nil, "stars": 999}).Status; got != 403 {
 		t.Errorf("PUT: %d", got)
+	}
+}
+
+func TestAParentSeesEveryoneWhoMayPlayChildrenFirst(t *testing.T) {
+	w := apitest.New(t)
+	mia, papa := w.As("Mia"), w.As("Papa")
+	mia.Post("/api/visits", map[string]any{"building": "school", "stars": 4, "key": "v"})
+	answer := papa.Get("/api/players")
+	if got := answer.Names(); strings.Join(got, ",") != "Ben,Mia,Papa" {
+		t.Errorf("names: %v", got)
+	}
+	apitest.EqualJSON(t, mustJSON(t, answer.List()[1]), `{
+		"id": 2, "name": "Mia", "role": "CHILD", "color": "#ff66aa", "stars": 4, "day": "2026-11-12", "visits": 1,
+		"daily_goal": 2, "play_seconds": 0, "play_minutes": null, "savings": 0, "level": "kindergarten",
+		"owned": [], "furniture": []}`)
+}
+
+func TestAParentSetsTheGoalThePlayTimeAndTheStars(t *testing.T) {
+	w := apitest.New(t)
+	mia, papa := w.As("Mia"), w.As("Papa")
+	answer := papa.Put("/api/players/2", map[string]any{"daily_goal": 1, "play_minutes": 20, "stars": 12})
+	if answer.Status != 200 {
+		t.Fatalf("%d %s", answer.Status, answer.Body)
+	}
+	mia.Get("/api/state").EqualJSON(`{
+		"stars": 12, "day": "2026-11-12", "visits": 0, "daily_goal": 1, "play_seconds": 0, "play_minutes": 20,
+		"savings": 0, "level": "kindergarten"}`)
+	mia.Post("/api/visits", map[string]any{"building": "school", "stars": 1, "key": "v"})
+	if got := mia.Post("/api/plays", map[string]any{"building": "arcade", "key": "p"}).Status; got != 200 {
+		t.Errorf("play: %d", got)
+	}
+}
+
+func TestTheGoalReachedFlagFollowsTheChildsOwnGoal(t *testing.T) {
+	w := apitest.New(t)
+	mia, papa := w.As("Mia"), w.As("Papa")
+	papa.Put("/api/players/2", map[string]any{"daily_goal": 1, "play_minutes": nil, "stars": 0})
+	answer := mia.Post("/api/visits", map[string]any{"building": "school", "stars": 1, "key": "v"})
+	if answer.JSON()["goal_reached_now"] != true {
+		t.Errorf("%s", answer.Body)
+	}
+}
+
+func TestAParentMayLeaveTheStarsAlone(t *testing.T) {
+	w := apitest.New(t)
+	mia, papa := w.As("Mia"), w.As("Papa")
+	papa.Get("/api/players")
+	mia.Post("/api/visits", map[string]any{"building": "school", "stars": 6, "key": "v"})
+	answer := papa.Put("/api/players/2", map[string]any{"daily_goal": 3, "play_minutes": 10})
+	if answer.Status != 200 {
+		t.Fatalf("%d %s", answer.Status, answer.Body)
+	}
+	state := mia.Get("/api/state").JSON()
+	if state["stars"] != float64(6) || state["daily_goal"] != float64(3) {
+		t.Errorf("%v", state)
+	}
+}
+
+func TestSettingsOutOfRangeAreRefused(t *testing.T) {
+	w := apitest.New(t)
+	papa := w.As("Papa")
+	for _, body := range []map[string]any{
+		{"daily_goal": 0, "play_minutes": nil, "stars": 0},
+		{"daily_goal": 6, "play_minutes": nil, "stars": 0},
+		{"daily_goal": 2, "play_minutes": 4, "stars": 0},
+		{"daily_goal": 2, "play_minutes": 181, "stars": 0},
+		{"daily_goal": 2, "play_minutes": nil, "stars": -1},
+		{"daily_goal": 2, "play_minutes": nil, "stars": 10000},
+	} {
+		if got := papa.Put("/api/players/2", body).Status; got != 422 {
+			t.Errorf("%v: %d", body, got)
+		}
+	}
+}
+
+func TestSomeoneUnknownCannotBeSet(t *testing.T) {
+	w := apitest.New(t)
+	papa := w.As("Papa")
+	if got := papa.Put("/api/players/77", map[string]any{"daily_goal": 2, "play_minutes": nil, "stars": 5}).Status; got != 404 {
+		t.Errorf("status %d", got)
+	}
+}
+
+func TestSomeoneWhoLeftIsHiddenAndKeepsTheirStars(t *testing.T) {
+	w := apitest.New(t)
+	mia, papa := w.As("Mia"), w.As("Papa")
+	mia.Post("/api/visits", map[string]any{"building": "school", "stars": 4, "key": "v"})
+	w.Hub.RemoveAccess("Mia")
+	if got := strings.Join(papa.Get("/api/players").Names(), ","); got != "Ben,Papa" {
+		t.Errorf("names %s", got)
+	}
+	if got := papa.Put("/api/players/2", map[string]any{"daily_goal": 2, "play_minutes": nil, "stars": 5}).Status; got != 404 {
+		t.Errorf("status %d", got)
+	}
+	w.Hub.GiveAccess("Mia")
+	if got := papa.Get("/api/players").List()[1].(map[string]any)["stars"]; got != float64(4) {
+		t.Errorf("stars %v", got)
 	}
 }
 
@@ -42,14 +135,14 @@ func TestTheParentsPageAsksTheHubForItsPeopleOnceAMinute(t *testing.T) {
 	}
 	now := time.Unix(1000, 0)
 	w.Auth.Now = func() time.Time { return now }
-	papa.Get(apitest.PeopleRoute)
-	papa.Get(apitest.PeopleRoute)
-	papa.Put(apitest.PeopleRoute, map[string]any{"daily_goal": 2, "play_minutes": nil, "stars": 5})
+	papa.Get("/api/players")
+	papa.Get("/api/players/2/diary")
+	papa.Put("/api/players/2", map[string]any{"daily_goal": 2, "play_minutes": nil, "stars": 5})
 	if asked != 1 {
 		t.Fatalf("the hub was asked %d times", asked)
 	}
 	now = now.Add(auth.PeopleSeconds * time.Second)
-	papa.Get(apitest.PeopleRoute)
+	papa.Get("/api/players")
 	if asked != 2 {
 		t.Errorf("the hub was asked %d times after a minute", asked)
 	}
@@ -58,7 +151,9 @@ func TestTheParentsPageAsksTheHubForItsPeopleOnceAMinute(t *testing.T) {
 func TestWhileTheHubDoesNotAnswerTheParentsSeeThePeopleAsLastKnown(t *testing.T) {
 	w := apitest.New(t)
 	papa := w.As("Papa")
-	papa.Get(apitest.PeopleRoute).EqualJSON(`["Ben", "Mia", "Papa"]`)
+	if got := len(papa.Get("/api/players").List()); got != 3 {
+		t.Fatalf("%d people", got)
+	}
 	w.Auth.Forget()
 	// Papa's login still counts (the hub client's grace), but the list of people can't be asked for
 	w.Client.Transport = func(path string, headers map[string]string) (int, []byte, error) {
@@ -67,20 +162,19 @@ func TestWhileTheHubDoesNotAnswerTheParentsSeeThePeopleAsLastKnown(t *testing.T)
 		}
 		return w.Hub.Transport(path, headers)
 	}
-	answer := papa.Get(apitest.PeopleRoute)
+	answer := papa.Get("/api/players")
 	if answer.Status != http.StatusOK {
 		t.Errorf("%d %s", answer.Status, answer.Body)
 	}
-	answer.EqualJSON(`["Ben", "Mia", "Papa"]`)
+	if got := strings.Join(answer.Names(), ","); got != "Ben,Mia,Papa" {
+		t.Errorf("names %s", got)
+	}
 }
 
 func TestAChildMadeParentInTheHubGetsIn(t *testing.T) {
 	w := apitest.New(t)
-	mia := w.As("Mia")
-	mia.Get("/api/me")
 	w.Hub.SetRole("Mia", "PARENT")
-	if got := w.As("Mia").Get(apitest.PeopleRoute).Status; got != 200 {
+	if got := w.As("Mia").Get("/api/players").Status; got != 200 {
 		t.Errorf("status %d", got)
 	}
-	_ = mia
 }

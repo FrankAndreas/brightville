@@ -5,6 +5,7 @@ package api
 import (
 	"context"
 	"database/sql"
+	"errors"
 	"net/http"
 
 	"github.com/danielgtaylor/huma/v2"
@@ -12,6 +13,10 @@ import (
 
 	"github.com/frankandreas/brightville/backend-go/internal/auth"
 	"github.com/frankandreas/brightville/backend-go/internal/config"
+	"github.com/frankandreas/brightville/backend-go/internal/room"
+	"github.com/frankandreas/brightville/backend-go/internal/shared"
+	"github.com/frankandreas/brightville/backend-go/internal/stickers"
+	"github.com/frankandreas/brightville/backend-go/internal/wardrobe"
 )
 
 // Deps is what the handlers need. Its fields come with the parts that use them.
@@ -19,24 +24,38 @@ type Deps struct {
 	DB *sql.DB
 	// Auth says who is playing (nil: a new one for DB, asked of the hub as the HUB_* settings say).
 	Auth *auth.Auth
+	// Shared is the data of the shared/ folder (shared.Load), read once at the start.
+	Shared *shared.Data
 }
 
 type server struct {
 	Deps
-	api huma.API
+	api      huma.API
+	wardrobe *wardrobe.Wardrobe
+	room     *room.Room
+	stickers *stickers.Stickers
 }
 
 // New returns the API handler, with everything main.py puts around the routes. It fails when ALLOWED_HOSTS has a name
 // Starlette's TrustedHostMiddleware refuses (a wildcard anywhere but at the start, as "*.example.com").
 func New(deps Deps) (http.Handler, error) {
+	if deps.Shared == nil {
+		return nil, errors.New("api: the data of the shared folder is missing")
+	}
 	if deps.Auth == nil {
 		deps.Auth = auth.New(deps.DB, newClient())
 	}
 	mux := http.NewServeMux()
 	s := &server{Deps: deps, api: humago.New(mux, newConfig())}
+	s.wardrobe = &wardrobe.Wardrobe{DB: deps.DB, Data: deps.Shared}
+	s.room = &room.Room{DB: deps.DB, Data: deps.Shared}
+	s.stickers = &stickers.Stickers{DB: deps.DB, Data: deps.Shared, Wardrobe: s.wardrobe}
 	s.api.UseMiddleware(keepRequest, s.onlyKnownKeys)
 	s.registerHealth()
 	s.registerLogin()
+	s.registerGame()
+	s.registerPlayers()
+	s.registerShops()
 	return edge(unrouted(mux), config.AllowedHosts())
 }
 

@@ -270,3 +270,52 @@ func TestTheModeIsNotedOnceAndTheFirstOneStays(t *testing.T) {
 		}
 	}
 }
+
+// tests/test_wardrobe.py: test_migration_notes_savings
+func TestMigrationNotesSavings(t *testing.T) {
+	dir := t.TempDir()
+	t.Setenv("DATA_DIR", dir)
+	t.Setenv("DATABASE_URL", "")
+	old := older(t, dir, 6, 6)
+	if _, err := old.Exec("INSERT INTO players (person_id, stars) VALUES (2, 140)"); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := old.Exec("PRAGMA user_version = 6"); err != nil {
+		t.Fatal(err)
+	}
+	old.Close()
+	conn := connect(t)
+	var savings int
+	if err := conn.QueryRow("SELECT savings FROM players WHERE person_id = 2").Scan(&savings); err != nil || savings != 140 {
+		t.Errorf("savings = %d (%v), want 140", savings, err)
+	}
+}
+
+// tests/test_room.py: test_migration_adds_the_tables
+func TestMigrationAddsTheTables(t *testing.T) {
+	dir := t.TempDir()
+	t.Setenv("DATA_DIR", dir)
+	t.Setenv("DATABASE_URL", "")
+	old := older(t, dir, 7, 7)
+	if _, err := old.Exec("PRAGMA user_version = 7"); err != nil {
+		t.Fatal(err)
+	}
+	old.Close()
+	conn := connect(t)
+	rows, err := conn.Query("SELECT name FROM sqlite_master WHERE type = 'table'")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer rows.Close()
+	tables := map[string]bool{}
+	for rows.Next() {
+		var name string
+		if err := rows.Scan(&name); err != nil {
+			t.Fatal(err)
+		}
+		tables[name] = true
+	}
+	if !tables["furniture"] || !tables["rooms"] {
+		t.Errorf("tables: %v", tables)
+	}
+}

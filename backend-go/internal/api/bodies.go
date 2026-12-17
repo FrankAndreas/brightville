@@ -10,7 +10,13 @@ import (
 
 	"github.com/danielgtaylor/huma/v2"
 	"github.com/danielgtaylor/huma/v2/adapters/humago"
+
+	"github.com/frankandreas/brightville/backend-go/internal/pyjson"
 )
+
+// refuseUnknown is the schema extension of an object that takes no other keys than its own: onlyKnownKeys leaves the
+// others in the body, so the validation refuses them (Pydantic's extra="forbid").
+const refuseUnknown = "x-refuse-unknown"
 
 // onlyKnownKeys is for the whole API: it drops every key of a JSON body that isn't exactly a property's name, before
 // the body is validated and decoded, so both see the same. The Python backend ignored such keys, and so does this one. Go's JSON would take
@@ -105,30 +111,35 @@ func keepKnown(registry huma.Registry, schema *huma.Schema, value json.RawMessag
 	}
 	switch {
 	case value[0] == '{' && schema.Type == huma.TypeObject:
-		var members map[string]json.RawMessage
-		if json.Unmarshal(value, &members) != nil {
+		// In the order they came (a map of changes is applied in it), of a key sent twice the last value at the first's place
+		members, ok := pyjson.Members(value)
+		if !ok {
 			return value
 		}
 		out := []byte{'{'}
 		others, _ := schema.AdditionalProperties.(*huma.Schema)
-		for name, member := range members {
-			property, ok := schema.Properties[name]
-			if !ok && others == nil {
+		keepAll := schema.Extensions[refuseUnknown] == true
+		for _, member := range members {
+			property, ok := schema.Properties[member.Key]
+			switch {
+			case !ok && keepAll:
+				// A body that has no keys but its own (Pydantic's extra="forbid"): the validation refuses the others
+				property = nil
+			case !ok && others == nil:
 				continue
-			}
-			if !ok {
+			case !ok:
 				// A map: any key is one
 				property = others
 			}
 			if len(out) > 1 {
 				out = append(out, ',')
 			}
-			key, err := json.Marshal(name)
+			key, err := json.Marshal(member.Key)
 			if err != nil {
 				return value
 			}
 			out = append(append(out, key...), ':')
-			out = append(out, keepKnown(registry, property, member)...)
+			out = append(out, keepKnown(registry, property, member.Value)...)
 		}
 		return append(out, '}')
 	case value[0] == '[' && schema.Type == huma.TypeArray:
