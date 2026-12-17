@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { BODY_COLORS, DEFAULT_LOOK, GLASSES, HAIR_COLORS, HAIR_STYLES, isLook, randomLook } from './look'
 
 describe('her look', () => {
-  it('offers the same choices the server takes (backend/app/wardrobe.py LOOK_OPTIONS)', () => {
+  it('offers the same choices the server takes (backend/internal/wardrobe/wardrobe.go LookOptions)', () => {
     expect(BODY_COLORS).toEqual(['#ff9a3c', '#4f8fe8', '#4bd37b', '#e86fb0', '#a58bf0', '#f2c230', '#3cc8c8', '#ff6b6b'])
     expect(HAIR_STYLES).toEqual(['none', 'spiky', 'ponytail', 'buns', 'curly', 'short', 'messy'])
     expect(HAIR_COLORS).toEqual(['#6b3b1f', '#222222', '#f2c94c', '#d4572a', '#4f8fe8', '#ff8fc8'])

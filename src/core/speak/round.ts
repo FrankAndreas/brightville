@@ -11,7 +11,7 @@ const MAX_TRANSLATE = 5
 const TRANSLATE_BOX = 3
 const MAX_TEXT = 60
 
-/** His record per item, as the server keeps it (backend/app/speak.py) */
+/** His record per item, as the server keeps it (backend/internal/speak/speak.go) */
 export type SpeakProgress = Record<string, { right: number; last_right: string | null; last_asked: string | null }>
 
 export interface SpeakItem {
@@ -81,7 +81,7 @@ export function buildSpeakRound(
   ], rand)
 }
 
-/** Lays one round's answers over the record, as the server does (backend/app/speak.py) */
+/** Lays one round's answers over the record, as the server does (backend/internal/speak/speak.go) */
 export function laySpeak(
   progress: SpeakProgress, item: { lang: string; answers: { item: string; right: boolean }[] }, today: string,
 ): SpeakProgress {

@@ -14,7 +14,7 @@ export const KINDS: { id: DateKind; name: string }[] = [
   { id: 'spelling', name: 'Tage und Monate' },
 ]
 
-/** His record per kind `<lang>:<kind>`, as the server keeps it (backend/app/dates.py) */
+/** His record per kind `<lang>:<kind>`, as the server keeps it (backend/internal/dates/dates.go) */
 export type DatesProgress = Record<string, { recent: boolean[] }>
 
 const PER_KIND = 2

@@ -39,7 +39,7 @@ These were tested with automated tests and in a desktop browser, but not where t
 - **The vocabulary trainer on the iPad:** typing with the on-screen keyboard up (the field must stay visible), the French accent buttons keeping the keyboard open, the English and French voices (Safari loads its voices late: the first word may stay silent), and pasting a list from a school PDF. The movement coach: whether "left arm up" is his own left on the iPad's front camera, the trap timing (4 s, 0.6 s to lower the arms), the Yoga hint after 6 s, and whether counting every rep aloud keeps up with a fast workout. Dictation and listening: whether the doors open once Safari's voices arrive, how the two voices of a dialogue sound (or the lower pitch when there is only one), and 🐢 at rate 0.6.
 - **A Cinema film played to its end** (only tested with the player's messages).
 - **The DSM reverse proxy's upload limit** for paintings: if paintings keep showing ⏳ on the NAS, see the troubleshooting table in `docs/deploy-nas.md`.
-- **The Go backend on the NAS.** Tested against Python (the same tests, a contract check with the database swapped both ways, memory), but not yet run by the family. The trial, with a checklist and the way back, is in `docs/deploy-nas.md` ("Trying the Go backend"). After it: Go becomes `backend/` and Python is deleted, as in the other family apps.
+- **The Go backend: done.** It runs on the NAS since December 2026 and replaced the Python one in the repository (`backend/` is Go; the way back is `image: …/backend:sha-7d6810a`, in `docs/deploy-nas.md`). Follow-up: once the NAS's `compose.yaml` names `backend:latest`, stop publishing the `backend-go` image in `.github/workflows/ci.yml`. Not every part was tried on the NAS yet.
 
 ## Reviews
 

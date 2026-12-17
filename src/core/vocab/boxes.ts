@@ -1,6 +1,6 @@
 import boxes from '../../../shared/vocab/boxes.json'
 
-/** The days until a word is due again by the box it moves into; the server reads the same file (backend/app/vocab.py) */
+/** The days until a word is due again by the box it moves into; the server reads the same file (backend/internal/vocab/vocab.go) */
 const DAYS: number[] = boxes.days
 const MAX_BOX: number = boxes.maxBox
 

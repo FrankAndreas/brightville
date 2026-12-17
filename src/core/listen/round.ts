@@ -2,7 +2,7 @@ import type { Scene } from './scenes'
 
 export const LISTEN_ROUND = 5
 
-/** His record per scene key, as the server keeps it (backend/app/listen.py) */
+/** His record per scene key, as the server keeps it (backend/internal/listen/listen.go) */
 export type ListenProgress = Record<string, { right: number; last_right: string | null; last_asked: string }>
 
 /** A scene of a round, with its four answers in the order shown (`order[i]`: the index of the answer shown i-th) */

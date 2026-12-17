@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import stickers from '../../shared/stickers.json'
 import { OUTFITS, PLACES, forLevel, giftFor, levelOf, outfitDef, pay, shelfOpen, shopMoney } from './outfits'
 
-// The same cases as tests/test_outfit_rules.py: page and server must agree
+// The same cases as backend/internal/shop/shop_test.go: page and server must agree
 const RANGES = { 1: [15, 25], 2: [40, 60], 3: [90, 120] } as const
 
 describe('the outfit catalogue', () => {

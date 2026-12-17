@@ -6,7 +6,7 @@ type Answer = ReadingResultsIn['answers'][number]
 
 /**
  * The Oberstufe's reading record for the child playing: per text how often he read it and how he did last time.
- * Kept by the server (backend/app/reading.py); a visit counts here at once and waits on the device (under
+ * Kept by the server (backend/internal/reading/reading.go); a visit counts here at once and waits on the device (under
  * brightville.reading.<id>) until the server has it (stores/rounds.ts).
  */
 export const useReadingStore = defineRoundStore<ReadingProgress, Answer>('reading', {

@@ -27,7 +27,7 @@ function deviceDay(): string {
 
 /**
  * Schreiben: her words and sentences, how well she knows each letter and how many new letters are left today. The
- * server keeps them (backend/app/writing.py); each counted write and each finished introduction shows here at once,
+ * server keeps them (backend/internal/writing/writing.go); each counted write and each finished introduction shows here at once,
  * waits on the device until the server has it, and is sent again with the next load if it was lost.
  */
 export const useWritingStore = defineStore('writing', () => {

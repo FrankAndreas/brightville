@@ -50,7 +50,7 @@ export interface ServerState {
 /** A child's level, set by the parents */
 export type Level = 'kindergarten' | 'oberstufe'
 
-/** The Oberstufe's vocabulary (backend/app/vocab.py): his lists, how well he knows each word, his results the server has */
+/** The Oberstufe's vocabulary (backend/internal/vocab/vocab.go): his lists, how well he knows each word, his results the server has */
 export interface VocabState {
   lists: VocabList[]
   progress: Progress
@@ -72,7 +72,7 @@ export interface VocabResultsIn {
   answers: { word: string; right: boolean }[]
 }
 
-/** The Oberstufe's listening scenes (backend/app/listen.py): his record per scene, his results the server has */
+/** The Oberstufe's listening scenes (backend/internal/listen/listen.go): his record per scene, his results the server has */
 export interface ListenState {
   progress: ListenProgress
   seen?: string[]
@@ -85,7 +85,7 @@ export interface ListenResultsIn {
   answers: { scene: string; right: boolean }[]
 }
 
-/** The Oberstufe's speaking (backend/app/speak.py): his record per item, his results the server has */
+/** The Oberstufe's speaking (backend/internal/speak/speak.go): his record per item, his results the server has */
 export interface SpeakState {
   progress: SpeakProgress
   seen?: string[]
@@ -98,7 +98,7 @@ export interface SpeakResultsIn {
   answers: { item: string; right: boolean }[]
 }
 
-/** The Oberstufe's grammar (backend/app/grammar.py): his record per topic, his results the server has */
+/** The Oberstufe's grammar (backend/internal/grammar/grammar.go): his record per topic, his results the server has */
 export interface GrammarState {
   progress: GrammarProgress
   seen?: string[]
@@ -111,7 +111,7 @@ export interface GrammarResultsIn {
   answers: { item: string; right: boolean }[]
 }
 
-/** The Oberstufe's reading room (backend/app/reading.py): his record per text, his visits the server has */
+/** The Oberstufe's reading room (backend/internal/reading/reading.go): his record per text, his visits the server has */
 export interface ReadingState {
   progress: ReadingProgress
   seen?: string[]
@@ -124,7 +124,7 @@ export interface ReadingResultsIn {
   answers: { text: string; right: number }[]
 }
 
-/** The Oberstufe's dates and times (backend/app/dates.py): his record per task kind, his rounds the server has */
+/** The Oberstufe's dates and times (backend/internal/dates/dates.go): his record per task kind, his rounds the server has */
 export interface DatesState {
   progress: DatesProgress
   seen?: string[]
@@ -137,7 +137,7 @@ export interface DatesResultsIn {
   answers: { kind: string; right: boolean }[]
 }
 
-/** Her look and her add-ons (backend/app/wardrobe.py) */
+/** Her look and her add-ons (backend/internal/wardrobe/wardrobe.go) */
 export interface WardrobeState {
   /** null until she chose one */
   look: Look | null
@@ -158,14 +158,14 @@ export interface Rules {
 /** For the parents' page; `owned`: the add-ons a player has (stage 7), `furniture`: her furniture (stage 8) */
 export type PlayerRow = Person & ServerState & { owned?: string[]; furniture?: string[] }
 
-/** Schreiben (backend/app/writing.py): her words and sentences, the letters she has met, new letters left today */
+/** Schreiben (backend/internal/writing/writing.go): her words and sentences, the letters she has met, new letters left today */
 export interface WritingState {
   texts: string[]
   letters: Letters
   new_left_today: number
 }
 
-/** The Lehrplan ladders (backend/app/school.py), and one visit's first-try answers per ladder at the steps asked */
+/** The Lehrplan ladders (backend/internal/school/school.go), and one visit's first-try answers per ladder at the steps asked */
 export type { Ladder, Ladders } from '@/core/ladders'
 /** Her ladders, and the keys of her latest results the server has (so a device can let them go) */
 export type SchoolState = Ladders & { seen: string[] }
@@ -180,7 +180,7 @@ export interface WriteIn {
   clean: boolean
 }
 
-/** Her room (backend/app/room.py): what stands on each spot, her furniture, and whether anything (in either shop) was
+/** Her room (backend/internal/room/room.go): what stands on each spot, her furniture, and whether anything (in either shop) was
  * bought today */
 export interface RoomState {
   placed: Partial<Record<Spot, string>>

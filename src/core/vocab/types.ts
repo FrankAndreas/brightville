@@ -12,7 +12,7 @@ export interface VocabWord {
   source: string
 }
 
-/** One of his lists, as the server keeps it (backend/app/vocab.py) */
+/** One of his lists, as the server keeps it (backend/internal/vocab/vocab.go) */
 export interface VocabList {
   id: number
   lang: Lang

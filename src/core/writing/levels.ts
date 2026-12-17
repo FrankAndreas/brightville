@@ -1,7 +1,7 @@
 import { GLYPHS } from './letters'
 
 // How well she knows each letter, and her words and sentences: the same rules as the server
-// (backend/app/writing.py), so the page can go on while the server is away. The server is the truth.
+// (backend/internal/writing/writing.go), so the page can go on while the server is away. The server is the truth.
 
 /** How much of the letter is shown: the whole path, dots along it, only where to start, or nothing */
 export type Help = 'full' | 'dots' | 'start' | 'none'

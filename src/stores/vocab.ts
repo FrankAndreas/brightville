@@ -14,7 +14,7 @@ const localDay = () => {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 }
 
-/** A list change that the server refused, in its words (backend/app/vocab.py) */
+/** A list change that the server refused, in its words (backend/internal/vocab/vocab.go) */
 export type ListRefusal = 'too-many' | 'too-long' | 'empty' | 'bad-lang' | 'unknown'
 
 const refused = (e: unknown) => e instanceof ApiError && e.status >= 400 && e.status < 500 && e.status !== 401 && e.status !== 403
@@ -30,7 +30,7 @@ function lay(progress: Progress, item: VocabResultsIn, today: string): Progress 
 
 /**
  * The Oberstufe's vocabulary for the child playing: his lists and how well he knows each word. The server keeps them
- * (backend/app/vocab.py); a round's answers move his words here at once, wait on the device until the server has them
+ * (backend/internal/vocab/vocab.go); a round's answers move his words here at once, wait on the device until the server has them
  * (under brightville.vocab.<id>), and are sent again with the next load if they were lost. The lists and progress last
  * known are kept too, so the School works while the server is away; changing a list needs the server.
  */

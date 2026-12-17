@@ -29,7 +29,7 @@ function lay(ladders: Ladders, item: SchoolResultsIn): Ladders {
 
 /**
  * The Lehrplan 21 ladders for the child playing, all of them (shared/ladders.json): the School's Zählen and Rechnen and
- * one for each other learning building. The server keeps them (backend/app/school.py, its API still says "school"); a
+ * one for each other learning building. The server keeps them (backend/internal/school/school.go, its API still says "school"); a
  * visit's answers move her steps here at once, wait on the device until the server has them (under the key
  * brightville.school.<id>, kept as it was), and are sent again with the next load if they were lost.
  */

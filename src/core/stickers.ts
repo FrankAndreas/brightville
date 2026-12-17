@@ -1,6 +1,6 @@
 import catalogue from '../../shared/stickers.json'
 
-/** A sticker as the page shows it; the server decides who has earned it (backend/app/stickers.py). */
+/** A sticker as the page shows it; the server decides who has earned it (backend/internal/stickers/stickers.go). */
 export interface StickerDef {
   id: string
   emoji: string

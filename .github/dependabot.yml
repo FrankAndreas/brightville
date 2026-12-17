@@ -61,9 +61,9 @@ updates:
       docker-non-major:
         update-types: ["minor", "patch"]
 
-  # Go modules of the Go backend
+  # Go modules of the backend
   - package-ecosystem: "gomod"
-    directory: "/backend-go"
+    directory: "/backend"
     schedule:
       interval: "weekly"
       day: "monday"
@@ -81,9 +81,9 @@ updates:
       go-non-major:
         update-types: ["minor", "patch"]
 
-  # Docker: the Go backend's image (its Dockerfile is not in the root folder)
+  # Docker: the backend's image (its Dockerfile is not in the root folder)
   - package-ecosystem: "docker"
-    directory: "/backend-go"
+    directory: "/backend"
     schedule:
       interval: "weekly"
       day: "monday"

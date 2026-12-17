@@ -1,6 +1,6 @@
 import type { ReadingText } from './texts'
 
-/** His record per text `<lang>:<topic>:<id>`, as the server keeps it (backend/app/reading.py) */
+/** His record per text `<lang>:<topic>:<id>`, as the server keeps it (backend/internal/reading/reading.go) */
 export type ReadingProgress = Record<string, { reads: number; last_read: string; last_right: number }>
 
 /** Stars: two per question right, two more for all four */

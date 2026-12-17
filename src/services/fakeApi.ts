@@ -1,4 +1,4 @@
-// A stand-in for the server in tests: the same rules in memory (backend/app/game.py), for one person.
+// A stand-in for the server in tests: the same rules in memory (backend/internal/game/game.go), for one person.
 import buildings from '../../shared/buildings.json'
 import { DEFAULT_LOOK } from '@/core/look'
 import { furnitureDef, furnitureShelfOpen, type Spot } from '@/core/furniture'
@@ -201,7 +201,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       }
       return copy(api.wardrobe_)
     }),
-    // The server's rules (backend/app/wardrobe.py buy), in the same order
+    // The server's rules (backend/internal/wardrobe/wardrobe.go buy), in the same order
     buy: (item, key) => run(`buy ${item}`, () => {
       if (replay(key, item)) return { state: { ...state }, wardrobe: copy(api.wardrobe_) }
       const def = outfitDef(item)
@@ -232,7 +232,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       }
       return roomCopy()
     }),
-    // The server's rules (backend/app/room.py buy through shop.purchase), in the same order
+    // The server's rules (backend/internal/room/room.go buy through shop.Pay), in the same order
     buyFurniture: (item, key) => run(`buyFurniture ${item}`, () => {
       if (replay(key, item)) return { state: { ...state }, room: roomCopy() }
       const def = furnitureDef(item)
@@ -252,7 +252,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       return { state: { ...state }, room: roomCopy() }
     }),
     writing: () => run('writing', () => writingCopy()),
-    // The server's rules (backend/app/writing.py record)
+    // The server's rules (backend/internal/writing/writing.go record)
     sendWrites: writes => run(`sendWrites ${writes.length}`, () => {
       for (const w of writes) {
         const now = api.writing_.letters[w.glyph]
@@ -275,7 +275,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
     }),
     playerWriting: id => run(`playerWriting ${id}`, () => writingCopy()),
     school: () => run('school', () => schoolCopy()),
-    // The server's rules (backend/app/school.py record)
+    // The server's rules (backend/internal/school/school.go record)
     schoolResults: r => run(`schoolResults ${r.key}`, () => {
       if (schoolKeys.has(r.key)) return schoolCopy()
       schoolKeys.add(r.key)
@@ -306,7 +306,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       api.vocab_.lists = api.vocab_.lists.filter(l => l.id !== id)
       return vocabCopy()
     }),
-    // The server's rules (backend/app/vocab.py record)
+    // The server's rules (backend/internal/vocab/vocab.go record)
     vocabResults: r => run(`vocabResults ${r.key}`, () => {
       if (api.refuseVocab) throw new ApiError(422, 'refused')
       if (vocabKeys.has(r.key)) return vocabCopy()
@@ -323,7 +323,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       return copy
     }),
     listen: () => run('listen', () => listenCopy()),
-    // The server's rules (backend/app/listen.py record)
+    // The server's rules (backend/internal/listen/listen.go record)
     listenResults: r => run(`listenResults ${r.key}`, () => {
       if (api.refuseListen) throw new ApiError(422, 'refused')
       if (listenKeys.has(r.key)) return listenCopy()
@@ -340,7 +340,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       return listenCopy()
     }),
     speak: () => run('speak', () => speakCopy()),
-    // The server's rules (backend/app/speak.py record)
+    // The server's rules (backend/internal/speak/speak.go record)
     speakResults: r => run(`speakResults ${r.key}`, () => {
       if (speakKeys.has(r.key)) return speakCopy()
       speakKeys.add(r.key)
@@ -349,7 +349,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
     }),
     playerSpeak: id => run(`playerSpeak ${id}`, () => ({ progress: speakCopy().progress })),
     grammar: () => run('grammar', () => grammarCopy()),
-    // The server's rules (backend/app/grammar.py record)
+    // The server's rules (backend/internal/grammar/grammar.go record)
     grammarResults: r => run(`grammarResults ${r.key}`, () => {
       if (grammarKeys.has(r.key)) return grammarCopy()
       grammarKeys.add(r.key)
@@ -357,7 +357,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       return grammarCopy()
     }),
     reading: () => run('reading', () => readingCopy()),
-    // The server's rules (backend/app/reading.py record)
+    // The server's rules (backend/internal/reading/reading.go record)
     readingResults: r => run(`readingResults ${r.key}`, () => {
       if (readingKeys.has(r.key)) return readingCopy()
       readingKeys.add(r.key)
@@ -365,7 +365,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
       return readingCopy()
     }),
     dates: () => run('dates', () => datesCopy()),
-    // The server's rules (backend/app/dates.py record)
+    // The server's rules (backend/internal/dates/dates.go record)
     datesResults: r => run(`datesResults ${r.key}`, () => {
       if (datesKeys.has(r.key)) return datesCopy()
       datesKeys.add(r.key)
@@ -422,7 +422,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
   const listenCopy = (): ListenState => ({ progress: JSON.parse(JSON.stringify(api.listen_)), seen: [...listenKeys].reverse() })
   let lastList = 0
   const vocabCopy = (): VocabState => ({ ...JSON.parse(JSON.stringify(api.vocab_)), seen: [...vocabKeys].reverse() })
-  /** As backend/app/vocab.py check */
+  /** As backend/internal/vocab/vocab.go check */
   const checkList = (list: Omit<ListDraft, 'id'>): Omit<VocabList, 'id'> => {
     const name = list.name.trim()
     const words = list.words.map(w => ({ de: w.de.trim(), foreign: w.foreign.trim() }))
@@ -431,7 +431,7 @@ export function fakeApi(start: Partial<ServerState> = {}, me: Partial<Me> = {}):
     return { lang: list.lang, name, words }
   }
   const schoolCopy = (): SchoolState => ({ ...JSON.parse(JSON.stringify(api.school_)), seen: [...schoolKeys].reverse() })
-  // As backend/app/writing.py new_left_today
+  // As backend/internal/writing/writing.go newLeftToday
   const newLeft = (day = state.day) => {
     // The day's pace comes from the letters met before it
     const weak = Object.entries(api.writing_.letters)

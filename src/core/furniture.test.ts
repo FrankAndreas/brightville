@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { OUTFITS, shelfOpen } from './outfits'
 import { FURNITURE, SPOTS, furnitureDef, furnitureShelfOpen } from './furniture'
 
-// The same cases as tests/test_furniture_rules.py
+// The same cases as backend/internal/shop/shop_test.go
 const RANGES = { 1: [15, 25], 2: [40, 60], 3: [90, 120] } as const
 
 describe('the furniture catalogue', () => {

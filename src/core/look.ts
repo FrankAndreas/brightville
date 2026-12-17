@@ -1,7 +1,7 @@
 import type { Place } from './outfits'
 
 // How her wobbly character looks: chosen on the first visit, free, and changed again in the wardrobe.
-// The server takes exactly these choices (backend/app/wardrobe.py, LOOK_OPTIONS).
+// The server takes exactly these choices (backend/internal/wardrobe/wardrobe.go, LookOptions).
 
 export type HairStyle = 'none' | 'spiky' | 'ponytail' | 'buns' | 'curly' | 'short' | 'messy'
 export type Glasses = 'none' | 'round' | 'star' | 'heart' | 'sunglasses' | 'square'

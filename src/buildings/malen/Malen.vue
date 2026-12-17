@@ -41,7 +41,7 @@ const TOOL_BUTTONS: { id: Tool; icon: string; label: string }[] = [
 const DOTS: Record<Size, number> = { S: 10, M: 20, L: 32 }
 const MIN_SHAPE = 6 // px; a shape dragged less than this was just a tap
 const THUMB_WIDTH = 320
-// What the server takes at most (backend/app/paintings.py, MAX_IMAGE_BYTES), and the JPEG used above it
+// What the server takes at most (backend/internal/gallery/gallery.go, MaxImageBytes), and the JPEG used above it
 const MAX_IMAGE_BYTES = 6 * 1024 * 1024
 const JPEG_QUALITY = 0.92
 
