@@ -11,6 +11,7 @@ import (
 	"strings"
 
 	"github.com/frankandreas/brightville/backend-go/internal/apierr"
+	"github.com/frankandreas/brightville/backend-go/internal/memtrim"
 )
 
 // UploadsAtOnce is how many paintings may arrive at once: each needs some 30 MB while it is read and checked, so more
@@ -61,6 +62,9 @@ func UploadGate(limit int, next http.Handler) http.Handler {
 		case <-r.Context().Done():
 			return
 		}
+		// The text and pictures of this request are garbage soon after, also when it is refused before the handler
+		// (413, 422); give the memory back once it is out
+		defer memtrim.Soon()
 		next.ServeHTTP(w, r)
 	})
 }

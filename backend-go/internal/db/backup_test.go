@@ -236,3 +236,17 @@ func TestRestoreReplacesADamagedDatabaseAndKeepsACopy(t *testing.T) {
 		t.Errorf("the kept copy is not the damaged file (%v)", err)
 	}
 }
+
+func TestQuickCheckRefusesADamagedCopy(t *testing.T) {
+	path := withData(t)
+	if err := quickCheck(path); err != nil {
+		t.Fatalf("a good database: %v", err)
+	}
+	damaged := filepath.Join(t.TempDir(), "damaged.db")
+	if err := os.WriteFile(damaged, bytes.Repeat([]byte("garbage "), 1024), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if err := quickCheck(damaged); err == nil {
+		t.Error("a damaged file passed")
+	}
+}

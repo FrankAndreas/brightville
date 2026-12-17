@@ -35,6 +35,9 @@ func Backup(path, dest string, out io.Writer) error {
 	if _, err := conn.Exec("VACUUM INTO ?", copyPath); err != nil {
 		return fmt.Errorf("backup: %w", err)
 	}
+	if err := quickCheck(copyPath); err != nil {
+		return fmt.Errorf("backup: the copy is damaged: %w", err)
+	}
 	if dest != "-" {
 		if err := os.Rename(copyPath, dest); err != nil {
 			return fmt.Errorf("backup: %w", err)
@@ -48,6 +51,24 @@ func Backup(path, dest string, out io.Writer) error {
 	defer f.Close()
 	if _, err := io.Copy(out, f); err != nil {
 		return fmt.Errorf("backup: %w", err)
+	}
+	return nil
+}
+
+// quickCheck runs PRAGMA quick_check on the database file at path (as the update script's Python backup does), so a
+// damaged database never becomes the "good" nightly backup.
+func quickCheck(path string) error {
+	conn, err := sql.Open("sqlite3", "file:"+path+"?mode=ro")
+	if err != nil {
+		return err
+	}
+	defer conn.Close()
+	var found string
+	if err := conn.QueryRow("PRAGMA quick_check(1)").Scan(&found); err != nil {
+		return err
+	}
+	if found != "ok" {
+		return fmt.Errorf("%s", found)
 	}
 	return nil
 }

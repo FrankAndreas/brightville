@@ -15,7 +15,6 @@ import (
 	"github.com/frankandreas/brightville/backend-go/internal/films"
 	"github.com/frankandreas/brightville/backend-go/internal/gallery"
 	"github.com/frankandreas/brightville/backend-go/internal/game"
-	"github.com/frankandreas/brightville/backend-go/internal/memtrim"
 	"github.com/frankandreas/brightville/backend-go/internal/stickers"
 )
 
@@ -118,8 +117,6 @@ func (s *server) registerGallery() {
 		OperationID: "keep-painting", Method: http.MethodPut, Path: "/api/paintings/{painting_id}",
 		MaxBodyBytes: maxPaintingBody, BodyReadTimeout: paintingBodyTime,
 	}, false), func(ctx context.Context, in *keepInput) (*paintingOutput, error) {
-		// The text and pictures of this request are garbage soon after; give the memory back once it is out
-		defer memtrim.Soon()
 		kept, err := s.gallery.Keep(ctx, int64(auth.PersonFrom(ctx).ID), in.ID, in.Body.Image, in.Body.Thumb)
 		var refused *gallery.Refused
 		switch {

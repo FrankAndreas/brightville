@@ -106,7 +106,8 @@ type app struct {
 // serve answers the listener's requests until ctx ends. Then it takes no more, lets those running finish within grace
 // (Shutdown makes Serve return at once: it is Shutdown that is waited for), and closes the database last.
 func (a *app) serve(ctx context.Context, listener net.Listener, grace time.Duration) error {
-	srv := &http.Server{Handler: a.handler, ReadHeaderTimeout: 10 * time.Second}
+	srv := &http.Server{Handler: a.handler, ReadHeaderTimeout: 10 * time.Second,
+		IdleTimeout: 120 * time.Second}
 	served := make(chan error, 1)
 	go func() { served <- srv.Serve(listener) }()
 	var failed error
