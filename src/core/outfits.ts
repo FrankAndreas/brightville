@@ -2,7 +2,7 @@ import catalogue from '../../shared/outfits.json'
 import type { Level } from '@/services/api'
 
 // The add-ons for her character: sold on three shelves in the Kleiderladen, or given with a sticker. The server has
-// the same rules (backend/app/outfits.py) and decides; these let the page show what it will decide.
+// the same rules (backend/internal/shop/shop.go) and decides; these let the page show what it will decide.
 
 /** Where an add-on goes on the character: one at a time in each place */
 export type Place = 'head' | 'neck' | 'body' | 'back'

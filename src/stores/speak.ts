@@ -6,7 +6,7 @@ type Answer = SpeakResultsIn['answers'][number]
 
 /**
  * The Oberstufe's speaking record for the child playing: what he said right in the Trommelhaus. Kept by the server
- * (backend/app/speak.py); a round counts here at once and waits on the device (under brightville.speak.<id>) until the
+ * (backend/internal/speak/speak.go); a round counts here at once and waits on the device (under brightville.speak.<id>) until the
  * server has it (stores/rounds.ts).
  */
 export const useSpeakStore = defineRoundStore<SpeakProgress, Answer>('speak', {

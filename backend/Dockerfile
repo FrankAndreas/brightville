@@ -1,36 +1,40 @@
-# Built from the repository root (the backend reads shared/buildings.json):
+# Built from the repository root (the backend reads shared/buildings.json; CI builds every image with context "."):
 #   docker build -f backend/Dockerfile .
-# Stage 1: install runtime dependencies into a virtualenv
-FROM python:3.14-slim AS build
+# Stage 1: build the binary (cgo, for SQLite)
+FROM golang:1.27.5-trixie AS build
 
-ENV PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
-RUN python -m venv /venv
-COPY backend/requirements.txt /tmp/requirements.txt
-# pip is only needed to install; keep the bytecode pip compiles (faster startup)
-RUN /venv/bin/pip install -r /tmp/requirements.txt \
-    && /venv/bin/pip uninstall -y pip
+WORKDIR /src
+COPY backend/go.mod backend/go.sum ./
+RUN go mod download
+COPY backend/ .
+RUN CGO_ENABLED=1 go build -trimpath -ldflags="-s -w" -o /brightville ./cmd/brightville
 
-# Stage 2: runtime image with only the interpreter, the virtualenv and the app
-FROM python:3.14-slim
+# Stage 2: the binary on a small glibc base (the SQLite driver is cgo); ca-certificates for a hub behind https
+FROM debian:trixie-slim
 
-ENV PATH=/venv/bin:$PATH \
-    PYTHONDONTWRITEBYTECODE=1 \
-    PYTHONUNBUFFERED=1
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
 
-# Non-root user (999:999), and the database folder mounted as a volume.
+# Non-root user (999:999), and the database folder mounted as a volume:
+# DATABASE_URL's ./data resolves from the working directory.
 # Compose can run the container as another user instead (PUID/PGID, see docs/deploy-nas.md).
 RUN groupadd -r -g 999 appgroup && useradd -r -u 999 -g appgroup appuser && \
     mkdir -p /srv/backend/data && chown appuser:appgroup /srv/backend/data
 
-COPY --from=build /venv /venv
+COPY --from=build /brightville /usr/local/bin/brightville
+# The files the game's page and the backend both read, next to the working directory (../shared)
 COPY shared /srv/shared
-COPY backend/app /srv/backend/app
-# Precompile the app as well, since the runtime user doesn't write bytecode
-RUN python -m compileall -q /srv/backend/app
 
 WORKDIR /srv/backend
 USER appuser
 
+# glibc opens an arena per thread and keeps what a large upload used there; two are enough for one SQLite connection
+# (memory after two 6 MiB paintings: 43 MiB with trimming alone, 20 MiB with this)
+ENV MALLOC_ARENA_MAX=2
+
 EXPOSE 8000
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# No HEALTHCHECK here: compose decides ("brightville healthcheck" answers it, over HTTP)
+ENTRYPOINT ["brightville"]
+CMD ["serve"]

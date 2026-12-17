@@ -1,7 +1,7 @@
 // The Lehrplan 21 ladders: the School's Zählen (MA.1.A.2) and Rechnen (MA.1.A.3), the Reimhaus's Reimen (D.1.A.1)
 // the Musterwerkstatt's Muster (MA.1.B, MA.3), the Kalender's Zeit (MA.3), the Spielwelt's Raum (MA.2)
 // and the Trommelhaus's Rhythmus (MU).
-// The same rule as the server's (backend/app/school.py), so a visit moves her up at once and the buildings go on while
+// The same rule as the server's (backend/internal/school/school.go), so a visit moves her up at once and the buildings go on while
 // the server is away.
 
 export type Ladder = 'zaehlen' | 'rechnen' | 'reimen' | 'muster' | 'zeit' | 'raum' | 'rhythmus'

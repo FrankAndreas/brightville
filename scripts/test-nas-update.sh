@@ -3,8 +3,8 @@
 # wrong, and nights without news. Each case looks at the running image, the people in the database and the exit code.
 #   scripts/test-nas-update.sh [case...]      (default: all; the names are at the end of this file)
 # PART=2/3: only the second of three parts (they can run at once, each with a PORT of its own; all take about 20 minutes).
-# GO_IMAGE: the Go backend's image to use instead of building it (backend-go/Dockerfile); PYTHON_IMAGE: the Python one's
-# instead of building it (backend/Dockerfile); NAS_UPDATE: another script to test;
+# GO_IMAGE: the Go backend's image to use instead of building it from backend/; PYTHON_IMAGE: the Python one's instead of
+# the last one published (backend:sha-7d6810a, pulled unless already there); NAS_UPDATE: another script to test;
 # COMPOSE_V1=1: with docker-compose 1.29 (from its Docker image), as on an older DSM, instead of "docker compose". It can't
 # replace containers on Docker 25 or newer, so this needs an older one, such as the image docker:20.10-dind.
 #
@@ -56,8 +56,11 @@ take() { # <name> <image given or empty> <Dockerfile to build, from the reposito
     if [ -n "$2" ]; then docker tag "$2" "$run/$1"; else docker build -q -t "$run/$1" -f "$root/$3" "$root" >/dev/null; fi
 }
 echo "== Images"
-take python "${PYTHON_IMAGE:-}" backend/Dockerfile
-take go "${GO_IMAGE:-}" backend-go/Dockerfile
+# Python is no longer in the repository: its last image, as installations that still run it have it
+python_image="${PYTHON_IMAGE:-ghcr.io/frankandreas/brightville/backend:sha-7d6810a}"
+docker image inspect "$python_image" >/dev/null 2>&1 || docker pull -q "$python_image" >/dev/null
+take python "$python_image" ""
+take go "${GO_IMAGE:-}" backend/Dockerfile
 # The frontend's nginx with its real settings, without the page
 nginx="$(sed -n 's/^FROM \(nginx[^ ]*\).*/\1/p' "$root/Dockerfile")"
 mkdir "$tmp/nginx"
@@ -99,11 +102,12 @@ EOF
 done
 
 # --- the healthcheck -------------------------------------------------------------------------------------------------
-# The repository's compose file and docs/deploy-nas.md give the line that fits both backends ("Trying the Go backend"),
-# which these cases use as the installations do
+# The repository's compose file asks "brightville healthcheck" only, which the former Python image can't answer. The cases
+# that start from Python (or go back to it) take the line docs/deploy-nas.md gives for the way back, which fits both
+own_test='test: [ "CMD", "brightville", "healthcheck" ]'
 both_test=$(grep -o 'test: \[ "CMD-SHELL", "brightville healthcheck .*' "$root/docs/deploy-nas.md" || true)
-if [ -z "$both_test" ] || ! grep -qF "$both_test" "$root/docker-compose.yml"; then
-    echo "the healthcheck line isn't the same in docs/deploy-nas.md and docker-compose.yml, or is missing" >&2
+if [ -z "$both_test" ] || ! grep -qF "$own_test" "$root/docker-compose.yml"; then
+    echo "the healthcheck lines aren't in docs/deploy-nas.md and docker-compose.yml as this script expects" >&2
     exit 1
 fi
 
@@ -238,9 +242,10 @@ start() { # <image> <name>: the game with this backend image under this name, An
     rm -rf "${app:?}"/* "$app/.env" "$tmp/fault" "$tmp/calls"
     cp "$script" "$app/nas-update.sh"
     # The repository's compose file, with names, ports and a faster healthcheck of this run; the game without a hub
-    sed -e "s|ghcr.io/frankandreas/brightville/|$run/|" \
+    text="$(sed -e "s|ghcr.io/frankandreas/brightville/|$run/|" \
         -e '/^    build:/,/^    container_name:/{/container_name/!d}' -e 's/interval: 30s/interval: 2s/' \
-        "$root/docker-compose.yml" > "$app/compose.yaml"
+        "$root/docker-compose.yml")"
+    printf '%s\n' "${text//"$own_test"/"$both_test"}" > "$app/compose.yaml"
     printf 'PUID=%s\nPGID=%s\nPORT=127.0.0.1:%s\nLOCAL_MODE=1\nCONTAINER_PREFIX=%s\n' \
         "$(id -u)" "$(id -g)" "$port" "$run" > "$app/.env"
     mkdir -p "$app/data"

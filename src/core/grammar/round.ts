@@ -11,7 +11,7 @@ const SURE_FROM = 8
 /** A topic counts as weak only after this many tries */
 const WEAK_AFTER = 5
 
-/** His record per topic `<lang>:<topic>`, as the server keeps it (backend/app/grammar.py) */
+/** His record per topic `<lang>:<topic>`, as the server keeps it (backend/internal/grammar/grammar.go) */
 export type GrammarProgress = Record<string, { recent: boolean[]; missed: string[] }>
 type TopicRecord = GrammarProgress[string] | undefined
 
@@ -85,7 +85,7 @@ const RECENT = 20
 const MISSED = 20
 
 /**
- * Lays one round's first answers over the record, as the server does (backend/app/grammar.py): per topic the last 20
+ * Lays one round's first answers over the record, as the server does (backend/internal/grammar/grammar.go): per topic the last 20
  * (newest last); a missed item is kept to come back first, a right one leaves. Items of the other language, or not
  * shaped `<lang>:<topic>:<id>`, are skipped.
  */

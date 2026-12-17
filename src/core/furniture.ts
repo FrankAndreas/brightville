@@ -2,7 +2,7 @@ import catalogue from '../../shared/furniture.json'
 import { shelfOpenIn } from './outfits'
 
 // Her room's furniture (stage 8): sold on three shelves in the Möbelhaus, each piece on its own spot in her room.
-// The server has the same rules (backend/app/furniture.py) and decides. Ids are forever and never a clothes id.
+// The server has the same rules (backend/internal/shop/shop.go) and decides. Ids are forever and never a clothes id.
 
 /** Where a piece of furniture stands: one piece per spot */
 export type Spot = 'bild' | 'vorhang' | 'lampe' | 'bett' | 'teppich' | 'pflanze' | 'spielzeug'

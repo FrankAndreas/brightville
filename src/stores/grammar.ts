@@ -8,7 +8,7 @@ type Answer = GrammarResultsIn['answers'][number]
 
 /**
  * The Oberstufe's grammar record for the child playing: per topic his last first answers and the items he missed.
- * Kept by the server (backend/app/grammar.py); a round counts here at once and waits on the device (under
+ * Kept by the server (backend/internal/grammar/grammar.go); a round counts here at once and waits on the device (under
  * brightville.grammar.<id>) until the server has it (stores/rounds.ts).
  */
 export const useGrammarStore = defineRoundStore<GrammarProgress, Answer>('grammar', {

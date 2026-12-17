@@ -4,7 +4,7 @@ import { defineRoundStore } from './rounds'
 
 type Answer = ListenResultsIn['answers'][number]
 
-/** Lays one round's answers over the record, as the server does (backend/app/listen.py) */
+/** Lays one round's answers over the record, as the server does (backend/internal/listen/listen.go) */
 function lay(progress: ListenProgress, item: { lang: string; answers: Answer[] }, today: string): ListenProgress {
   const next = { ...progress }
   for (const a of item.answers) {
@@ -21,7 +21,7 @@ function lay(progress: ListenProgress, item: { lang: string; answers: Answer[] }
 
 /**
  * The Oberstufe's listening record for the child playing: which scenes he understood. Kept by the server
- * (backend/app/listen.py); a round counts here at once and waits on the device (under brightville.listen.<id>) until
+ * (backend/internal/listen/listen.go); a round counts here at once and waits on the device (under brightville.listen.<id>) until
  * the server has it (stores/rounds.ts).
  */
 export const useListenStore = defineRoundStore<ListenProgress, Answer>('listen', {

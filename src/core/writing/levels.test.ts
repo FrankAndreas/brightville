@@ -9,7 +9,7 @@ function run(start: LetterState, writes: boolean[]): LetterState {
   return writes.reduce((now, clean) => applyWrite(now, clean, at), start)
 }
 
-describe('applyWrite (the server rule, backend/app/writing.py apply)', () => {
+describe('applyWrite (the server rule, backend/internal/writing/writing.go Apply)', () => {
   it('moves up a level after three clean writes in a row', () => {
     expect(run(s(1), [true, true])).toEqual({ level: 1, streak: 2, practised_at: at })
     expect(run(s(1), [true, true, true])).toEqual({ level: 2, streak: 0, practised_at: at })

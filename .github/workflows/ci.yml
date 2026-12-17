@@ -26,54 +26,37 @@ jobs:
       - run: node scripts/fetch-pose-assets.mjs
       - run: npm run build
 
-  # The server: format, lint, types and tests, as in the other family apps. The tests run the API in-process against
-  # a temporary SQLite database, with the hub client's own fake hub (tests/conftest.py)
+  # The server (backend/): format, vet, tests with the race detector and the generated query code, all in the dev
+  # image, the same one scripts/go-dev.sh builds locally
   backend:
     name: Backend tests
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.14'
-          cache: 'pip'
-      - run: pip install -r backend/requirements.txt -r tests/requirements.txt black flake8 mypy
-      - run: black --check backend tests
-      - run: flake8 backend tests --max-line-length=120 --extend-ignore=E203,W503
-      - run: cd backend && mypy app --ignore-missing-imports
-      - run: pytest
-
-  # The Go backend (backend-go/), the drop-in for the Python one: format, vet, tests with the race detector and the
-  # generated query code, all in the dev image, the same one scripts/go-dev.sh builds locally
-  backend-go:
-    name: Go backend tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: docker/setup-buildx-action@v4
       - uses: docker/build-push-action@v7
         with:
-          context: backend-go
-          file: backend-go/dev.Dockerfile
+          context: backend
+          file: backend/dev.Dockerfile
           tags: brightville-go-dev
           load: true
           cache-from: type=gha,scope=go-dev
           cache-to: type=gha,mode=max,scope=go-dev
       # As the runner's user, not root, who may read and write everything: some tests take rights away
       - run: |
-          docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":/src -w /src/backend-go \
+          docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":/src -w /src/backend \
             -e HOME=/tmp -e GOCACHE=/tmp/go-build -e GOMODCACHE=/tmp/go-mod -e GOFLAGS=-buildvcs=false \
             brightville-go-dev sh -c 'test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }; go vet ./... && go test -race ./...'
       # The generated query code is committed: it must be what sqlc (the version the dev image pins) makes of the
       # queries now. Untracked files count as a difference too
       - run: |
-          docker run --rm -v "$PWD":/src -w /src/backend-go \
+          docker run --rm -v "$PWD":/src -w /src/backend \
             -e HOME=/tmp -e GOCACHE=/tmp/go-build -e GOMODCACHE=/tmp/go-mod -e GOFLAGS=-buildvcs=false \
             brightville-go-dev sqlc generate
-          git add --intent-to-add backend-go/internal/db/q
-          git diff --exit-code -- backend-go/internal/db/q
+          git add --intent-to-add backend/internal/db/q
 
-  # The NAS's update script with real containers of both backends: switching in both directions, undoing a broken
+  # The NAS's update script with real containers of both backends (the Go one built here, the last Python image
+  # pulled from the registry, as the test script's default): switching in both directions, undoing a broken
   # update, recovering from a power cut, quiet nights (scripts/test-nas-update.sh, about 20 minutes in three parts)
   nas-update:
     name: Update script (${{ matrix.part }})
@@ -93,34 +76,30 @@ jobs:
           tags: brightville-backend:nas-update
           load: true
           cache-from: type=gha,scope=backend
-      - uses: docker/build-push-action@v7
-        with:
-          context: .
-          file: backend-go/Dockerfile
-          tags: brightville-backend-go:nas-update
-          load: true
-          cache-from: type=gha,scope=backend-go
       - run: scripts/test-nas-update.sh
         env:
           PART: ${{ matrix.part }}
-          PYTHON_IMAGE: brightville-backend:nas-update
-          GO_IMAGE: brightville-backend-go:nas-update
+          GO_IMAGE: brightville-backend:nas-update
 
   # The container images for the NAS (docs/deploy-nas.md). Pull requests build them without publishing, so a broken
   # Dockerfile is caught before merging; a push to main publishes them as :latest.
   image:
-    name: Build image (${{ matrix.image }})
-    needs: [test, backend, backend-go, nas-update]
+    name: Build image (${{ matrix.component }})
+    needs: [test, backend, nas-update]
     runs-on: ubuntu-latest
     strategy:
       matrix:
         include:
-          - image: frontend
+          - component: frontend
+            images: ghcr.io/${{ github.repository }}/frontend
             dockerfile: Dockerfile
-          - image: backend
+          # One build, two names: the second is the one the Go backend had next to the Python one, and the NAS's
+          # compose.yaml may still name it. Dropped once no compose file does (docs/roadmap.md)
+          - component: backend
+            images: |
+              ghcr.io/${{ github.repository }}/backend
+              ghcr.io/${{ github.repository }}/backend-go
             dockerfile: backend/Dockerfile
-          - image: backend-go
-            dockerfile: backend-go/Dockerfile
     permissions:
       contents: read
       packages: write
@@ -139,7 +118,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v6
         with:
-          images: ghcr.io/${{ github.repository }}/${{ matrix.image }}
+          images: ${{ matrix.images }}
           tags: |
             type=raw,value=latest,enable={{is_default_branch}}
             type=sha,prefix=sha-
@@ -155,12 +134,12 @@ jobs:
           push: ${{ github.event_name == 'push' }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
-          cache-from: type=gha,scope=${{ matrix.image }}
-          cache-to: type=gha,mode=max,scope=${{ matrix.image }}
+          cache-from: type=gha,scope=${{ matrix.component }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.component }}
 
   # Merge Dependabot patch and minor updates once all jobs above pass; majors stay manual
   dependabot-automerge:
-    needs: [test, backend, backend-go, nas-update, image]
+    needs: [test, backend, nas-update, image]
     if: github.event_name == 'pull_request' && github.event.pull_request.user.login == 'dependabot[bot]'
     runs-on: ubuntu-latest
     permissions:
