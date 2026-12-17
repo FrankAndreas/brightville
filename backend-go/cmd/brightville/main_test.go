@@ -157,3 +157,36 @@ func TestTheStartIsRefusedWithABrokenSharedFile(t *testing.T) {
 		t.Fatalf("serve: %v", err)
 	}
 }
+
+func TestBackupAndRestoreCommandsCopyTheDatabaseOfDATABASE_URL(t *testing.T) {
+	dir := t.TempDir()
+	t.Setenv("DATABASE_URL", "sqlite:///"+filepath.Join(dir, "own.db"))
+	path, _ := db.Path()
+	conn, err := db.Open(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := db.Setup(conn); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := db.ClaimMode(context.Background(), conn, "hub"); err != nil {
+		t.Fatal(err)
+	}
+	conn.Close()
+	var copied strings.Builder
+	if err := backup([]string{"-"}, &copied); err != nil {
+		t.Fatal(err)
+	}
+	if !strings.HasPrefix(copied.String(), "SQLite format 3\x00") {
+		t.Fatalf("not an SQLite file: %q", copied.String()[:min(16, copied.Len())])
+	}
+	if err := restore([]string{"-"}, strings.NewReader(copied.String())); err != nil {
+		t.Fatal(err)
+	}
+	if err := restore([]string{"-"}, strings.NewReader("no database")); err == nil {
+		t.Error("restored something that is no database")
+	}
+	if backup(nil, io.Discard) == nil || restore([]string{"a", "b"}, nil) == nil {
+		t.Error("a wrong number of arguments was taken")
+	}
+}

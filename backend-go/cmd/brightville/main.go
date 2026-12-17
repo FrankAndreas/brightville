@@ -1,4 +1,5 @@
-// Command brightville is Brightville's backend: serve (default; --port for another port than 8000) and healthcheck.
+// Command brightville is Brightville's backend: serve (default; --port for another port than 8000), healthcheck, and
+// backup <path|-> and restore <path|-> (a consistent copy of the database and back, for the update script).
 package main
 
 import (
@@ -7,6 +8,7 @@ import (
 	"errors"
 	"flag"
 	"fmt"
+	"io"
 	"log/slog"
 	"net"
 	"net/http"
@@ -36,8 +38,12 @@ func main() {
 		err = serve(ctx, os.Args[2:])
 	case "healthcheck":
 		err = healthcheck(os.Args[2:])
+	case "backup":
+		err = backup(os.Args[2:], os.Stdout)
+	case "restore":
+		err = restore(os.Args[2:], os.Stdin)
 	default:
-		err = fmt.Errorf("unknown command %q (serve, healthcheck)", cmd)
+		err = fmt.Errorf("unknown command %q (serve, healthcheck, backup, restore)", cmd)
 	}
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "brightville:", err)
@@ -118,6 +124,30 @@ func (a *app) serve(ctx context.Context, listener net.Listener, grace time.Durat
 		failed = nil
 	}
 	return errors.Join(failed, a.conn.Close())
+}
+
+// backup writes a consistent copy of the database to the path given, or to out for "-" (the update script's backup).
+func backup(args []string, out io.Writer) error {
+	if len(args) != 1 {
+		return errors.New("usage: brightville backup <path|->")
+	}
+	path, err := db.Path()
+	if err != nil {
+		return err
+	}
+	return db.Backup(path, args[0], out)
+}
+
+// restore puts a backup back, from the path given or from in for "-"; the server must be stopped.
+func restore(args []string, in io.Reader) error {
+	if len(args) != 1 {
+		return errors.New("usage: brightville restore <path|->")
+	}
+	path, err := db.Path()
+	if err != nil {
+		return err
+	}
+	return db.Restore(path, args[0], in)
 }
 
 // serveAddr reads serve's options: the port, 8000 unless --port says otherwise (as uvicorn's).
