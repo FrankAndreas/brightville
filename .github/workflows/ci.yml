@@ -93,12 +93,8 @@ jobs:
           - component: frontend
             images: ghcr.io/${{ github.repository }}/frontend
             dockerfile: Dockerfile
-          # One build, two names: the second is the one the Go backend had next to the Python one, and the NAS's
-          # compose.yaml may still name it. Dropped once no compose file does (docs/roadmap.md)
           - component: backend
-            images: |
-              ghcr.io/${{ github.repository }}/backend
-              ghcr.io/${{ github.repository }}/backend-go
+            images: ghcr.io/${{ github.repository }}/backend
             dockerfile: backend/Dockerfile
     permissions:
       contents: read

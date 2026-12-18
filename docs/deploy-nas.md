@@ -110,8 +110,7 @@ A version that doesn't get healthy within 5 minutes is rolled back at once, also
 Only needed when the script says so (its own rollback failed too, and `db-backups/UNDO-FAILED.txt` exists). First
 **disable the scheduled task**, otherwise the next night installs the same version again. The failure message names the
 image ids from before the update and the database backup. The image from before is always kept as
-`<the image named in compose.yaml>:previous`: while compose.yaml still names `…/backend-go:latest`, that is
-`…/backend-go:previous`.
+`<the image named in compose.yaml>:previous`.
 
 ```bash
 cd /volume1/docker/brightville
@@ -132,7 +131,7 @@ cd /volume1/docker/brightville
    sudo docker-compose stop backend
    gzip -dc db-backups/<the backup from the message> | sudo docker run --rm -i -u <PUID>:<PGID> \
        -v "$PWD/data:/srv/backend/data" --entrypoint brightville \
-       ghcr.io/frankandreas/brightville/backend-go:latest restore -
+       ghcr.io/frankandreas/brightville/backend:latest restore -
    ```
 4. Start, then delete the marker so the script runs again:
    ```bash
@@ -152,7 +151,7 @@ It shows how the NAS's `nas-update.sh` differs from the repository's, uploads it
 
 ## The backend image is Go
 
-The backend is written in Go and has been since December 2026. `ghcr.io/frankandreas/brightville/backend` and `…/backend-go` are **the same image**: CI builds `backend/Dockerfile` once and publishes it under both names (`latest` and `sha-…`). The NAS may keep naming `backend-go:latest` in its `compose.yaml` for now; nothing needs to change there. The healthcheck line is `test: [ "CMD", "brightville", "healthcheck" ]` (the compose file in the repository has it) and `GOMEMLIMIT=64MiB` sits in the `environment` list. It needs about 15 MB at rest; Python needed about 60 MB.
+The backend is written in Go and has been since December 2026. The image is `ghcr.io/frankandreas/brightville/backend` (`latest` and `sha-…`). From December 2026 until the switch was done it was also published as `…/backend-go`; that name gets no more updates, so a `compose.yaml` that still names it must change to `…/backend:latest`. The healthcheck line is `test: [ "CMD", "brightville", "healthcheck" ]` (the compose file in the repository has it) and `GOMEMLIMIT=64MiB` sits in the `environment` list. It needs about 15 MB at rest; Python needed about 60 MB.
 
 **The way back to Python** is still open, because nothing was converted: Go and Python use the same database file and the same `data/` folder. The last Python image is `ghcr.io/frankandreas/brightville/backend:sha-7d6810a`. Put it in the `image` line of the `backend` part, and swap the healthcheck for this line, which fits both backends (Python has `python3`, not `brightville`):
 
