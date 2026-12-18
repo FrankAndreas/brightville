@@ -10,8 +10,7 @@
 
 services:
   backend:
-    # Go. A NAS compose.yaml may still name .../backend-go:latest: the same image (docs/deploy-nas.md, "The backend
-    # image is Go")
+    # Go (docs/deploy-nas.md, "The backend image is Go")
     image: ghcr.io/frankandreas/brightville/backend:latest
     build:
       context: .
