@@ -24,6 +24,10 @@ updates:
       # Non-major updates in one PR, majors on their own
       non-major:
         update-types: ["minor", "patch"]
+      # All security fixes in one PR: CI's npm audit fails as long as one of the holes is left
+      npm-security:
+        applies-to: "security-updates"
+        patterns: ["*"]
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
