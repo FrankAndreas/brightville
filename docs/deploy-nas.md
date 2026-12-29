@@ -24,7 +24,7 @@ Who is playing comes from the family hub's login (family-hub's README, "For apps
    sudo chown -R 1031:100 data    # the IDs from step 1, or 999:999
    sudo chmod 700 data
    ```
-3. **Create `.env`**:
+3. **Create `.env`** (`.env.example` in the repo explains every setting):
    ```bash
    printf '%s\n' 'PUID=1031' 'PGID=100' 'PORT=8087' \
      'HUB_URL=http://<NAS_IP>:8086' 'HUB_PUBLIC_URL=https://home.local.<domain>' \
