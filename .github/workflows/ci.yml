@@ -57,6 +57,15 @@ jobs:
             brightville-go-dev sqlc generate
           git add --intent-to-add backend/internal/db/q
 
+  # The script that brings the compose file to the NAS, with a folder in the NAS's place
+  deploy-script:
+    name: Deploy script
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: shellcheck --severity=warning scripts/deploy-nas.sh scripts/test-deploy-nas.sh
+      - run: scripts/test-deploy-nas.sh
+
   # The NAS's update script with real containers of both backends (the Go one built here, the last Python image
   # pulled from the registry, as the test script's default): switching in both directions, undoing a broken
   # update, recovering from a power cut, quiet nights (scripts/test-nas-update.sh, about 20 minutes in three parts)
